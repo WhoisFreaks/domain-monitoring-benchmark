@@ -1,0 +1,1747 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 254,
+   "currentPage": 1,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZm9udGF3ZXNvZS5jb20iLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "faintawesome.net",
+     "createDate": "2021-06-29",
+     "expiryDate": "2022-06-29",
+     "lastSeen": "2022-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fanawesome.com",
+     "createDate": "2014-12-12",
+     "expiryDate": "2015-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "fandawesome.com",
+     "createDate": "2021-10-28",
+     "expiryDate": "2022-10-28",
+     "lastSeen": "2022-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "fansawesome.com",
+     "createDate": "2021-08-19",
+     "expiryDate": "2022-08-19",
+     "lastSeen": "2021-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "fantawesome.com",
+     "createDate": "2017-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2025-02-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "fantawsome.com",
+     "createDate": "2022-07-07",
+     "expiryDate": "2023-07-07",
+     "lastSeen": "2023-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "faontawesome.com",
+     "createDate": "2022-05-19",
+     "expiryDate": "2023-05-19",
+     "lastSeen": "2023-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fartawesome.com",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fastawesome.com",
+     "createDate": "2021-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fastawesome.net",
+     "createDate": "2014-11-19",
+     "expiryDate": "2015-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "fatawesome.com",
+     "createDate": "2007-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fattawesome.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "feltawesome.com",
+     "createDate": "2026-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiatawesome.com",
+     "createDate": "2015-04-29",
+     "expiryDate": "2017-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "finawesome.com",
+     "createDate": "2013-04-07",
+     "expiryDate": "2027-04-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "finawesome.us",
+     "createDate": "2015-04-22",
+     "expiryDate": "2016-04-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "findawesome.com",
+     "createDate": "2009-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "findawesome.gifts",
+     "createDate": "2020-09-24",
+     "expiryDate": "2021-09-24",
+     "lastSeen": "2020-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "fineawesome.buzz",
+     "createDate": "2023-02-28",
+     "expiryDate": "2024-02-28",
+     "lastSeen": "2024-05-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "fineawesome.com",
+     "createDate": "2020-12-03",
+     "expiryDate": "2021-12-03",
+     "lastSeen": "2020-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fineawesome.fun",
+     "createDate": "2022-05-06",
+     "expiryDate": "2023-05-06",
+     "lastSeen": "2023-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fineawesome.pages.dev",
+     "lastSeen": "2026-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fineawesome.site",
+     "createDate": "2022-10-26",
+     "expiryDate": "2023-10-26",
+     "lastSeen": "2023-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fingawesome.app",
+     "createDate": "2019-04-23",
+     "expiryDate": "2020-04-23",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "fingawesome.co",
+     "createDate": "2023-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2025-02-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fingawesome.com",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fingawesome.net",
+     "createDate": "2009-11-28",
+     "expiryDate": "2015-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fingawesome.org",
+     "createDate": "2009-11-28",
+     "expiryDate": "2015-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fintawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fitawesome.com",
+     "createDate": "2010-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fitawesome.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "fitawesome.online",
+     "createDate": "2016-04-15",
+     "expiryDate": "2017-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fitawesome.org",
+     "createDate": "2013-12-17",
+     "expiryDate": "2014-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fitnawesome.com",
+     "createDate": "2024-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fitnawesome.in",
+     "createDate": "2025-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fknawesome.com",
+     "createDate": "2025-01-18",
+     "expiryDate": "2028-01-18",
+     "lastSeen": "2025-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "fknawesome.dev",
+     "createDate": "2024-05-21",
+     "expiryDate": "2025-05-21",
+     "lastSeen": "2025-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "fknawesome.email",
+     "createDate": "2024-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2025-07-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "fknawesome.io",
+     "createDate": "2024-06-26",
+     "expiryDate": "2025-06-26",
+     "lastSeen": "2025-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "fknawesome.net",
+     "createDate": "2024-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fknawesome.site",
+     "createDate": "2024-06-26",
+     "expiryDate": "2025-06-26",
+     "lastSeen": "2025-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "fknawesome.sydney",
+     "createDate": "2019-11-29",
+     "expiryDate": "2020-11-29",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "fknawesome.tools",
+     "createDate": "2024-06-26",
+     "expiryDate": "2025-06-26",
+     "lastSeen": "2025-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "fkngawesome.com",
+     "createDate": "2023-01-12",
+     "expiryDate": "2024-01-12",
+     "lastSeen": "2024-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "fkntawesome.com",
+     "createDate": "2023-08-15",
+     "expiryDate": "2024-08-15",
+     "lastSeen": "2024-09-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "flatawesome.com",
+     "createDate": "2017-04-17",
+     "expiryDate": "2018-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flatawesome.net",
+     "createDate": "2018-02-20",
+     "expiryDate": "2021-02-20",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fn-awesome.com",
+     "createDate": "2024-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fnawesome.com",
+     "createDate": "2008-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fnawesome.life",
+     "createDate": "2020-01-16",
+     "expiryDate": "2021-01-16",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fntawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "foamawesome.com",
+     "createDate": "2021-07-16",
+     "expiryDate": "2028-07-16",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "foawesome.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "fobtawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "fog-awesome.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "fomtawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fonawesome.com",
+     "createDate": "2022-04-06",
+     "expiryDate": "2025-04-06",
+     "lastSeen": "2025-05-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fonbetawesome.ru",
+     "createDate": "2023-05-16",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-05-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "fonbetawesome.store",
+     "createDate": "2023-05-16",
+     "expiryDate": "2024-05-16",
+     "lastSeen": "2024-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "fondawesome.com",
+     "createDate": "2021-07-21",
+     "expiryDate": "2022-07-21",
+     "lastSeen": "2022-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "foneawesome.com",
+     "createDate": "2021-07-30",
+     "expiryDate": "2022-07-30",
+     "lastSeen": "2022-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fonrawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "font-awesome.cn",
+     "createDate": "2025-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.com",
+     "createDate": "2013-11-14",
+     "expiryDate": "2026-11-14",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.info",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2023-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.ir",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.net",
+     "createDate": "2018-11-16",
+     "expiryDate": "2019-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.org",
+     "createDate": "2020-09-20",
+     "expiryDate": "2021-09-20",
+     "lastSeen": "2020-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awesome.pages.dev",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "font-awsome.com",
+     "createDate": "2020-11-17",
+     "expiryDate": "2023-11-17",
+     "lastSeen": "2023-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaawesome.com",
+     "createDate": "2020-05-01",
+     "expiryDate": "2023-05-01",
+     "lastSeen": "2023-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaawsome.com",
+     "createDate": "2021-05-17",
+     "expiryDate": "2022-05-17",
+     "lastSeen": "2021-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaeesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaewesome.co.uk",
+     "createDate": "2021-03-16",
+     "expiryDate": "2022-03-16",
+     "lastSeen": "2022-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaewsome.com",
+     "createDate": "2022-10-12",
+     "expiryDate": "2023-10-12",
+     "lastSeen": "2023-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontanwesome.com",
+     "createDate": "2018-07-16",
+     "expiryDate": "2025-07-16",
+     "lastSeen": "2025-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaqesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaresme.com",
+     "createDate": "2026-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontasome.com",
+     "createDate": "2024-11-19",
+     "expiryDate": "2025-11-19",
+     "lastSeen": "2026-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontausome.com",
+     "createDate": "2023-01-16",
+     "expiryDate": "2025-01-16",
+     "lastSeen": "2024-01-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawasome.com",
+     "createDate": "2021-01-14",
+     "expiryDate": "2026-01-14",
+     "lastSeen": "2026-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawaysome.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawe-some.ru",
+     "createDate": "2024-10-31",
+     "expiryDate": "2025-12-01",
+     "lastSeen": "2024-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaweaome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweasome.com",
+     "createDate": "2023-10-05",
+     "expiryDate": "2024-10-05",
+     "lastSeen": "2024-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawedome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweeome.com",
+     "createDate": "2024-09-03",
+     "expiryDate": "2025-09-03",
+     "lastSeen": "2024-09-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweesome.com",
+     "createDate": "2023-04-03",
+     "expiryDate": "2024-04-03",
+     "lastSeen": "2023-04-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweone.com",
+     "createDate": "2024-06-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2025-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawersome.com",
+     "createDate": "2023-11-13",
+     "expiryDate": "2024-11-13",
+     "lastSeen": "2023-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesame.at",
+     "lastSeen": "2026-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesame.com",
+     "createDate": "2025-09-13",
+     "expiryDate": "2028-09-13",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaweseom.com",
+     "createDate": "2021-03-25",
+     "expiryDate": "2022-03-25",
+     "lastSeen": "2022-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontaweseome.com",
+     "createDate": "2022-08-15",
+     "expiryDate": "2023-08-15",
+     "lastSeen": "2022-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesime.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesme.com",
+     "createDate": "2023-03-10",
+     "expiryDate": "2024-03-10",
+     "lastSeen": "2024-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweso.me",
+     "createDate": "2012-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesoe.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-31",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 254,
+   "currentPage": 2,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZm9ueWF3ZXNvbWUuY29tIiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "fontawesoem.com",
+     "createDate": "2023-05-23",
+     "expiryDate": "2024-05-23",
+     "lastSeen": "2023-05-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesom.com",
+     "createDate": "2018-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.app",
+     "createDate": "2025-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.cc",
+     "createDate": "2019-08-22",
+     "expiryDate": "2027-08-22",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.cloud",
+     "createDate": "2024-01-24",
+     "expiryDate": "2025-01-24",
+     "lastSeen": "2025-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.club",
+     "createDate": "2023-02-01",
+     "expiryDate": "2024-02-01",
+     "lastSeen": "2024-04-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.cm",
+     "createDate": "2021-12-10",
+     "expiryDate": "2023-12-10",
+     "lastSeen": "2023-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.cn",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.co",
+     "createDate": "2026-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.com",
+     "createDate": "2012-10-18",
+     "expiryDate": "2031-10-18",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.com.cn",
+     "createDate": "2015-08-22",
+     "expiryDate": "2030-08-22",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.de",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.dev",
+     "createDate": "2024-03-05",
+     "expiryDate": "2025-03-05",
+     "lastSeen": "2025-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.digital",
+     "createDate": "2021-01-26",
+     "expiryDate": "2022-01-26",
+     "lastSeen": "2021-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.dk",
+     "createDate": "2016-12-26",
+     "expiryDate": "2020-12-31",
+     "lastSeen": "2020-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.eu",
+     "lastSeen": "2023-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.graphics",
+     "createDate": "2018-02-22",
+     "expiryDate": "2019-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.in",
+     "createDate": "2025-02-27",
+     "expiryDate": "2026-02-27",
+     "lastSeen": "2025-12-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.info",
+     "createDate": "2013-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.io",
+     "createDate": "2013-05-06",
+     "expiryDate": "2032-05-06",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.ir",
+     "lastSeen": "2022-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.live",
+     "createDate": "2021-03-08",
+     "expiryDate": "2022-03-08",
+     "lastSeen": "2022-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.my.id",
+     "createDate": "2026-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.net",
+     "createDate": "2026-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.net.cn",
+     "createDate": "2026-11-12",
+     "expiryDate": "2027-11-12",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.no",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.nom.es",
+     "lastSeen": "2024-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.online",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.org",
+     "createDate": "2013-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.org.cn",
+     "createDate": "2026-11-12",
+     "expiryDate": "2027-11-12",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.ovh",
+     "createDate": "2017-10-25",
+     "expiryDate": "2018-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.page",
+     "createDate": "2021-01-28",
+     "expiryDate": "2022-01-28",
+     "lastSeen": "2022-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.pages.dev",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.pics",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.pl",
+     "createDate": "2023-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.pro",
+     "createDate": "2026-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.ru",
+     "createDate": "2015-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.shop",
+     "createDate": "2025-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2026-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.site",
+     "createDate": "2022-12-14",
+     "expiryDate": "2023-12-14",
+     "lastSeen": "2024-01-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.store",
+     "createDate": "2025-05-09",
+     "expiryDate": "2026-05-09",
+     "lastSeen": "2026-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesome.top",
+     "createDate": "2025-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.vip",
+     "createDate": "2019-10-16",
+     "expiryDate": "2020-10-16",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.website",
+     "createDate": "2022-06-19",
+     "expiryDate": "2023-06-19",
+     "lastSeen": "2023-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome.xyz",
+     "createDate": "2022-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome3d.com",
+     "createDate": "2019-10-17",
+     "expiryDate": "2020-10-17",
+     "lastSeen": "2019-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome5.com",
+     "createDate": "2023-07-20",
+     "expiryDate": "2024-07-20",
+     "lastSeen": "2024-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome5.pages.dev",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesome6.ru",
+     "createDate": "2020-06-04",
+     "expiryDate": "2021-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomee.xyz",
+     "createDate": "2022-05-17",
+     "expiryDate": "2023-05-17",
+     "lastSeen": "2023-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomeio.com",
+     "createDate": "2014-07-18",
+     "expiryDate": "2015-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomen.info",
+     "createDate": "2017-08-23",
+     "expiryDate": "2018-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomer.com",
+     "createDate": "2013-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomes.com",
+     "createDate": "2019-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomes.pages.dev",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomest.com",
+     "createDate": "2015-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2025-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomr.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesoms.com",
+     "createDate": "2024-06-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2025-07-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesomse.com",
+     "createDate": "2021-06-01",
+     "expiryDate": "2022-06-01",
+     "lastSeen": "2022-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesomw.com",
+     "createDate": "2022-05-20",
+     "expiryDate": "2024-05-20",
+     "lastSeen": "2024-07-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontaweson.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawesone.com",
+     "createDate": "2023-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesoome.com",
+     "createDate": "2023-09-07",
+     "expiryDate": "2024-09-07",
+     "lastSeen": "2024-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesopme.com",
+     "createDate": "2020-05-01",
+     "expiryDate": "2021-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesorne.com",
+     "createDate": "2025-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawespme.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawessome.com",
+     "createDate": "2021-07-22",
+     "expiryDate": "2022-07-22",
+     "lastSeen": "2021-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawesum.com",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawiasome.com",
+     "createDate": "2023-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2024-06-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawosome.com",
+     "createDate": "2022-04-21",
+     "expiryDate": "2023-04-21",
+     "lastSeen": "2023-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawrsome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawseome.com",
+     "createDate": "2021-01-22",
+     "expiryDate": "2022-01-22",
+     "lastSeen": "2022-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawsesome.com",
+     "createDate": "2022-02-25",
+     "expiryDate": "2024-02-24",
+     "lastSeen": "2023-03-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontawsom.com",
+     "createDate": "2019-08-12",
+     "expiryDate": "2020-08-12",
+     "lastSeen": "2019-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawsome.com",
+     "createDate": "2013-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawsome.eu",
+     "createDate": "2025-11-07",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawsome.io",
+     "createDate": "2026-11-15",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawssome.com",
+     "createDate": "2019-01-26",
+     "expiryDate": "2020-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontawwsome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "fonteawesome.com",
+     "createDate": "2021-12-27",
+     "expiryDate": "2022-12-27",
+     "lastSeen": "2023-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontofawesome.com",
+     "createDate": "2011-02-23",
+     "expiryDate": "2024-02-23",
+     "lastSeen": "2024-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontpawesome.com",
+     "createDate": "2021-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2023-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontpawsome.com",
+     "createDate": "2021-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2023-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fonts-awesome.com",
+     "createDate": "2019-11-11",
+     "expiryDate": "2020-11-11",
+     "lastSeen": "2019-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontsawesome.com",
+     "createDate": "2024-02-20",
+     "expiryDate": "2026-02-20",
+     "lastSeen": "2026-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontsawesome.ir",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontsawesome.online",
+     "createDate": "2023-10-30",
+     "expiryDate": "2024-10-30",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontsawesome.org",
+     "createDate": "2023-04-26",
+     "expiryDate": "2024-04-26",
+     "lastSeen": "2024-07-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontsawesomes.com",
+     "createDate": "2020-10-12",
+     "expiryDate": "2021-10-12",
+     "lastSeen": "2020-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontsawesomes.org",
+     "createDate": "2019-12-14",
+     "expiryDate": "2020-12-14",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontsawsome.com",
+     "createDate": "2022-07-23",
+     "expiryDate": "2025-07-23",
+     "lastSeen": "2024-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontswaesome.com",
+     "createDate": "2023-01-16",
+     "expiryDate": "2024-01-16",
+     "lastSeen": "2024-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontswesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontwaesome.com",
+     "createDate": "2024-06-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2024-06-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontwasome.com",
+     "createDate": "2025-06-23",
+     "expiryDate": "2026-06-23",
+     "lastSeen": "2025-06-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontwawesome.com",
+     "createDate": "2025-01-25",
+     "expiryDate": "2026-01-25",
+     "lastSeen": "2025-01-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontweasome.com",
+     "createDate": "2022-02-08",
+     "expiryDate": "2023-02-08",
+     "lastSeen": "2023-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fontwesome.com",
+     "createDate": "2022-05-02",
+     "expiryDate": "2026-05-02",
+     "lastSeen": "2025-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontyawesome.com",
+     "createDate": "2024-09-03",
+     "expiryDate": "2025-09-03",
+     "lastSeen": "2024-09-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "fontzawesome.xyz",
+     "createDate": "2024-06-21",
+     "expiryDate": "2025-06-21",
+     "lastSeen": "2025-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "fonyawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-05-31",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 254,
+   "currentPage": 3,
+   "totalPages": 3,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "foodawesome.cc",
+     "createDate": "2024-12-07",
+     "expiryDate": "2025-12-07",
+     "lastSeen": "2026-02-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "foodawesome.com",
+     "createDate": "2017-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "foodawesome.in",
+     "createDate": "2016-05-06",
+     "expiryDate": "2026-05-06",
+     "lastSeen": "2026-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "foodawesome.net",
+     "createDate": "2023-05-16",
+     "expiryDate": "2024-05-16",
+     "lastSeen": "2024-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "foodawesome.site",
+     "createDate": "2022-10-26",
+     "expiryDate": "2023-10-26",
+     "lastSeen": "2023-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "footyawesome.shop",
+     "createDate": "2023-09-15",
+     "expiryDate": "2024-09-15",
+     "lastSeen": "2024-10-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "fopawesome.website",
+     "createDate": "2024-09-19",
+     "expiryDate": "2025-09-19",
+     "lastSeen": "2025-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "forawesome.com",
+     "createDate": "2006-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "forawesome.fun",
+     "createDate": "2022-05-06",
+     "expiryDate": "2023-05-06",
+     "lastSeen": "2023-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "forawesome.net",
+     "createDate": "2007-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "forawesome.org",
+     "createDate": "2017-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "formawesome.com",
+     "createDate": "2015-01-06",
+     "expiryDate": "2028-01-06",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "forntawesome.com",
+     "createDate": "2025-04-22",
+     "expiryDate": "2026-04-22",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fort-awesome.com",
+     "createDate": "2023-03-07",
+     "expiryDate": "2025-03-07",
+     "lastSeen": "2024-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "fort-awesome.eu",
+     "createDate": "2008-08-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fort-awesome.net",
+     "createDate": "2006-01-31",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fort-awesome.org",
+     "createDate": "2003-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.co",
+     "createDate": "2025-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "fortawesome.co.uk",
+     "createDate": "2016-02-02",
+     "expiryDate": "2028-02-02",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.com",
+     "createDate": "2000-02-28",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.in",
+     "createDate": "2022-11-29",
+     "expiryDate": "2023-11-29",
+     "lastSeen": "2024-01-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "fortawesome.info",
+     "createDate": "2007-07-27",
+     "expiryDate": "2028-07-27",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.io",
+     "createDate": "2026-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.net",
+     "createDate": "2022-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.online",
+     "createDate": "2016-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.org",
+     "createDate": "2002-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.party",
+     "createDate": "2016-03-27",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.site",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "fortawesome.tk",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.uk",
+     "createDate": "2015-10-09",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.us",
+     "createDate": "2025-05-13",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawesome.xyz",
+     "createDate": "2015-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fortawsome.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "forthawesome.work",
+     "createDate": "2026-07-17",
+     "expiryDate": "2027-07-17",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "fossawesome.com",
+     "createDate": "2026-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fotawesome.com",
+     "createDate": "2022-06-17",
+     "expiryDate": "2023-06-17",
+     "lastSeen": "2023-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fotnawesome.com",
+     "createDate": "2022-03-18",
+     "expiryDate": "2023-03-18",
+     "lastSeen": "2023-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "fotoawesome.com",
+     "createDate": "2021-09-22",
+     "expiryDate": "2022-09-22",
+     "lastSeen": "2022-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "foundawesome.com",
+     "createDate": "2013-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "foundawesome.org",
+     "createDate": "2012-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fountawesome.com",
+     "createDate": "2025-05-20",
+     "expiryDate": "2026-05-20",
+     "lastSeen": "2025-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "foxawesome.com",
+     "createDate": "2019-09-15",
+     "expiryDate": "2020-09-15",
+     "lastSeen": "2019-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "fpntawesome.com",
+     "createDate": "2023-03-15",
+     "expiryDate": "2024-03-15",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "front-awesome.com",
+     "createDate": "2020-07-17",
+     "expiryDate": "2025-07-17",
+     "lastSeen": "2024-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "frontawesom.com",
+     "createDate": "2022-06-06",
+     "expiryDate": "2023-06-06",
+     "lastSeen": "2023-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "frontawesome.com",
+     "createDate": "2024-01-16",
+     "expiryDate": "2025-01-16",
+     "lastSeen": "2025-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "frontawesome.com.br",
+     "createDate": "2021-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "frontawesome.io",
+     "createDate": "2020-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "frontawsome.com",
+     "createDate": "2020-06-11",
+     "expiryDate": "2022-06-11",
+     "lastSeen": "2022-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "ftawesome.com",
+     "createDate": "2022-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-08-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "ftawesome.org",
+     "createDate": "2006-05-18",
+     "expiryDate": "2014-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "funawesome.com",
+     "createDate": "2014-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fundawesome.com",
+     "createDate": "2013-10-16",
+     "expiryDate": "2014-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "funtoawesome.com",
+     "createDate": "2017-01-16",
+     "expiryDate": "2018-01-16",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

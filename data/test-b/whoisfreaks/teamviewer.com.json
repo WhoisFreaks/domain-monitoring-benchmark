@@ -1,0 +1,5625 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 1,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhaXZpZXdlci5jb20iLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "t-eamviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-eamviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-eamviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-eamviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-eamviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-eamviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t3amviewer.org",
+     "createDate": "2023-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "t3eamviewer.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3eamviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t3eamviewer.org",
+     "createDate": "2023-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-11-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t4amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4amviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4eamviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t4eamviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4eamviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "taamviewer.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "taamviewer.de",
+     "expiryDate": "2026-09-03",
+     "lastSeen": "2026-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "taamviewer.eu",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "taamviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "taamviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "taeamviewer.com",
+     "createDate": "2013-04-01",
+     "expiryDate": "2026-04-01",
+     "lastSeen": "2026-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "taemviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "taemviewer.com",
+     "createDate": "2007-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "taemviewer.de",
+     "lastSeen": "2024-07-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "taemviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "taemviewer.link",
+     "createDate": "2023-01-16",
+     "expiryDate": "2024-01-16",
+     "lastSeen": "2024-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "taemviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "taemviewer.online",
+     "createDate": "2023-01-16",
+     "expiryDate": "2024-01-16",
+     "lastSeen": "2024-02-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "taemviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "taemviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2025-08-18",
+     "lastSeen": "2023-08-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "tcamviewer.com",
+     "createDate": "2012-05-07",
+     "expiryDate": "2014-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "tdamviewer.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2024-07-28",
+     "lastSeen": "2024-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "tdamviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "tdamviewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "tdeamviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "tdeamviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "tdeamviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "te-amviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "te-amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te-amviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "te-amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "te-amviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "te-amviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "te1amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te1amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "te1amviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "te1mviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te1mviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "te1mviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "te2amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te2amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "te2amviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "te2mviewer.biz",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-27",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "te2mviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te2mviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "te2mviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "te3amviewer.com",
+     "createDate": "2015-05-27",
+     "expiryDate": "2016-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "te3amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "te3amviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "te4amviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "te4amviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2018-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "te4amviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea-mviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-mviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-mviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-mviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea-mviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-mviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2022-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-viewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea-viewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea-viewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea1mviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2017-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea1mviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea1mviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea2mviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "tea2mviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "tea2mviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2018-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.com",
+     "createDate": "2009-03-27",
+     "expiryDate": "2028-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaamviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaamviewer.us",
+     "createDate": "2018-08-10",
+     "expiryDate": "2020-08-10",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaaviewer.com",
+     "createDate": "2024-11-26",
+     "expiryDate": "2025-11-26",
+     "lastSeen": "2026-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teabviewer.com",
+     "createDate": "2021-12-23",
+     "expiryDate": "2022-12-23",
+     "lastSeen": "2023-02-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teacmviewer.com",
+     "createDate": "2015-08-19",
+     "expiryDate": "2016-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaemviewer.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2023-07-28",
+     "lastSeen": "2023-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaeviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2017-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaeviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaeviewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaimviewer.com",
+     "createDate": "2017-01-08",
+     "expiryDate": "2018-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teaimviewer.online",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaimviewer.store",
+     "createDate": "2023-01-22",
+     "expiryDate": "2025-01-22",
+     "lastSeen": "2024-02-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaimviewer.tech",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaimviewer.website",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaiviewer.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 2,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbW12aWV3ZXIuYml6IiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "teaiviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teaiviewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teajmviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teajmviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teajmviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teajviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teajviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teajviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teakmviewer.com",
+     "createDate": "2024-04-23",
+     "expiryDate": "2025-04-23",
+     "lastSeen": "2024-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "teakmviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teakmviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teakviewer.com",
+     "createDate": "2026-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teakviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teakviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "tealmviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "tealmviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "tealmviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "tealviewer.com",
+     "createDate": "2010-02-17",
+     "expiryDate": "2026-02-17",
+     "lastSeen": "2026-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "tealviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "tealviewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.buzz",
+     "createDate": "2023-01-19",
+     "expiryDate": "2024-01-19",
+     "lastSeen": "2024-03-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.center",
+     "createDate": "2021-05-11",
+     "expiryDate": "2022-05-11",
+     "lastSeen": "2022-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.co",
+     "createDate": "2026-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.co.uk",
+     "createDate": "2024-11-11",
+     "expiryDate": "2026-11-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.com",
+     "createDate": "2007-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.com.cn",
+     "createDate": "2026-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.de",
+     "createDate": "2023-09-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.eu",
+     "createDate": "2023-07-18",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.info",
+     "createDate": "2023-11-29",
+     "expiryDate": "2024-11-29",
+     "lastSeen": "2024-12-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.io",
+     "createDate": "2026-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.ir",
+     "lastSeen": "2022-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.net",
+     "createDate": "2024-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.nl",
+     "createDate": "2016-08-18",
+     "lastSeen": "2023-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.one",
+     "createDate": "2021-07-29",
+     "expiryDate": "2022-07-29",
+     "lastSeen": "2022-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.org",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.pro",
+     "createDate": "2026-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.ru",
+     "createDate": "2022-05-05",
+     "expiryDate": "2024-06-05",
+     "lastSeen": "2023-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.site",
+     "lastSeen": "2024-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.space",
+     "createDate": "2022-12-09",
+     "expiryDate": "2023-12-09",
+     "lastSeen": "2024-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.store",
+     "createDate": "2022-05-05",
+     "expiryDate": "2023-05-05",
+     "lastSeen": "2023-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.top",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "team-viewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2025-08-18",
+     "lastSeen": "2023-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "team-viewer.us",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "team0viewer.com",
+     "createDate": "2019-10-25",
+     "expiryDate": "2020-10-25",
+     "lastSeen": "2019-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "team4viewer.com",
+     "createDate": "2021-09-03",
+     "expiryDate": "2022-09-03",
+     "lastSeen": "2022-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "team6iewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "team6iewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "team6iewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamaviewer.com",
+     "createDate": "2012-10-02",
+     "expiryDate": "2014-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teambiewer.com",
+     "createDate": "2007-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teambiewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teambiewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teambiewer.us",
+     "createDate": "2017-12-11",
+     "expiryDate": "2020-12-11",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "teambviewer.com",
+     "createDate": "2020-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teambviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teambviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamciewer.com",
+     "createDate": "2009-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamciewer.net",
+     "createDate": "2023-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-10-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamciewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamcviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamcviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamcviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamdiewer.com",
+     "createDate": "2007-07-03",
+     "expiryDate": "2024-07-03",
+     "lastSeen": "2024-08-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamdviewer.com",
+     "createDate": "2013-09-25",
+     "expiryDate": "2014-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teameiewer.com",
+     "createDate": "2021-06-13",
+     "expiryDate": "2023-06-13",
+     "lastSeen": "2023-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teameviewer.com",
+     "createDate": "2026-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamfiewer.com",
+     "createDate": "2019-12-19",
+     "expiryDate": "2026-12-19",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamfiewer.de",
+     "createDate": "2010-01-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamfiewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamfiewer.org",
+     "createDate": "2023-09-13",
+     "expiryDate": "2024-09-13",
+     "lastSeen": "2024-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamfviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamfviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamfviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamgiewer.com",
+     "createDate": "2018-12-03",
+     "expiryDate": "2024-12-03",
+     "lastSeen": "2025-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamgiewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2018-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamgiewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamgviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamgviewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamgviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamivewer.biz",
+     "createDate": "2023-09-13",
+     "expiryDate": "2024-09-13",
+     "lastSeen": "2024-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamivewer.com",
+     "createDate": "2023-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamivewer.de",
+     "lastSeen": "2023-08-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamivewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamivewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamivewer.nl",
+     "createDate": "2023-09-17",
+     "lastSeen": "2023-12-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamivewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamivewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2025-08-18",
+     "lastSeen": "2023-08-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamiviewer.com",
+     "createDate": "2011-06-20",
+     "expiryDate": "2024-06-20",
+     "lastSeen": "2024-09-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamjviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamjviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamjviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamkviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamkviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamkviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamliewer.com",
+     "createDate": "2024-03-19",
+     "expiryDate": "2025-03-19",
+     "lastSeen": "2024-03-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamlviewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamlviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamlviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teammviewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 3,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpNGV3ZXIub3JnIiwiY3VycmVudFBhZ2UiOjN9",
+   "domains": [
+    {
+     "domainName": "teammviewer.com",
+     "createDate": "2009-03-31",
+     "expiryDate": "2030-03-31",
+     "lastSeen": "2025-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teammviewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teammviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teammviewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teammviewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamniewer.com",
+     "createDate": "2025-01-25",
+     "expiryDate": "2026-01-25",
+     "lastSeen": "2026-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamnviewer.com",
+     "createDate": "2012-10-17",
+     "expiryDate": "2014-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamnviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamnviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamoviewer.com",
+     "createDate": "2024-12-17",
+     "expiryDate": "2025-12-17",
+     "lastSeen": "2024-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "teampiewer.com",
+     "createDate": "2023-03-26",
+     "expiryDate": "2024-03-26",
+     "lastSeen": "2024-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "teampviewer.com",
+     "createDate": "2014-12-09",
+     "expiryDate": "2015-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teampviewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teampviewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamriewer.com",
+     "createDate": "2010-08-09",
+     "expiryDate": "2025-08-09",
+     "lastSeen": "2025-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamriewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamriewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamrviewer.com",
+     "createDate": "2022-03-25",
+     "expiryDate": "2023-03-25",
+     "lastSeen": "2023-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.app",
+     "createDate": "2026-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.com",
+     "createDate": "2008-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.live",
+     "createDate": "2021-04-29",
+     "expiryDate": "2022-04-29",
+     "lastSeen": "2022-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.online",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.store",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.tech",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.website",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamsviewer.xyz",
+     "createDate": "2026-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamtiewer.com",
+     "createDate": "2018-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamtiewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamtiewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamtviewer.com",
+     "createDate": "2022-10-30",
+     "expiryDate": "2024-10-30",
+     "lastSeen": "2023-11-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamuiewer.com",
+     "createDate": "2023-05-29",
+     "expiryDate": "2024-05-29",
+     "lastSeen": "2024-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamuviewer.com",
+     "createDate": "2023-02-01",
+     "expiryDate": "2024-02-01",
+     "lastSeen": "2024-03-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv-iewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv-iewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv-iewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv-iewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv-iewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv-iewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.net",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2022-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.org",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv1ewer.uk",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv8ewer.com",
+     "createDate": "2023-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv8ewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv8ewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv8iewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv8iewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv8iewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv9ewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv9ewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2018-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv9ewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv9iewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamv9iewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamv9iewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvaewer.com",
+     "createDate": "2022-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvaewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvaewer.org",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvbiewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2017-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvbiewer.de",
+     "lastSeen": "2023-08-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvbiewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvbiewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvciewer.com",
+     "createDate": "2023-03-26",
+     "expiryDate": "2024-03-26",
+     "lastSeen": "2024-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvciewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvciewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamveewer.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamveewer.de",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamveiewer.com",
+     "createDate": "2009-10-09",
+     "expiryDate": "2026-10-09",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-17",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.ca",
+     "createDate": "2011-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.com",
+     "createDate": "2023-09-14",
+     "expiryDate": "2026-09-14",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.de",
+     "lastSeen": "2025-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.fun",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2023-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.link",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2023-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.net",
+     "createDate": "2023-02-11",
+     "expiryDate": "2024-02-11",
+     "lastSeen": "2023-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.online",
+     "createDate": "2024-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2025-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.org",
+     "createDate": "2024-02-25",
+     "expiryDate": "2025-02-25",
+     "lastSeen": "2024-02-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamveiwer.site",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2023-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.space",
+     "createDate": "2022-09-17",
+     "expiryDate": "2024-09-17",
+     "lastSeen": "2023-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.tech",
+     "createDate": "2023-01-14",
+     "expiryDate": "2025-01-14",
+     "lastSeen": "2024-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamveiwer.website",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2022-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvfiewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvfiewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvfiewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvgiewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2022-08-18",
+     "lastSeen": "2022-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvgiewer.net",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvgiewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2018-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvhewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi-ewer.biz",
+     "createDate": "2016-08-18",
+     "expiryDate": "2022-08-17",
+     "lastSeen": "2022-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi-ewer.info",
+     "createDate": "2016-08-18",
+     "expiryDate": "2022-08-18",
+     "lastSeen": "2022-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi-ewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvi3ewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2022-08-18",
+     "lastSeen": "2022-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi3ewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi3ewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamvi3wer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2020-04-08",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi3wer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2022-04-28",
+     "lastSeen": "2022-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi4ewer.net",
+     "createDate": "2017-04-08",
+     "expiryDate": "2023-04-08",
+     "lastSeen": "2022-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi4ewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2023-04-28",
+     "lastSeen": "2023-01-02",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 4,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpZXdlci5jb20uYWYiLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "teamvi8ewer.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2022-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvi9ewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamvidewer.org",
+     "createDate": "2017-04-28",
+     "expiryDate": "2024-04-28",
+     "lastSeen": "2023-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ac",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.academy",
+     "createDate": "2016-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ae",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.af",
+     "createDate": "2016-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.africa",
+     "createDate": "2018-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ag",
+     "createDate": "2010-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.agency",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ai",
+     "createDate": "2017-12-16",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.airforce",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.am",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.app",
+     "createDate": "2019-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.army",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.art",
+     "createDate": "2025-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.art.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.as",
+     "createDate": "2016-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.asia",
+     "createDate": "2010-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.associates",
+     "createDate": "2016-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.at",
+     "createDate": "2006-10-30",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.au",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.auction",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.audio",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ba",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bargains",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bayern",
+     "createDate": "2016-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.be",
+     "createDate": "2008-08-19",
+     "lastSeen": "2025-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.beauty",
+     "createDate": "2025-08-02",
+     "expiryDate": "2026-08-02",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.berlin",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.best",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bet",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bg",
+     "lastSeen": "2026-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bi",
+     "createDate": "2016-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bike",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bingo",
+     "createDate": "2025-11-01",
+     "expiryDate": "2026-11-01",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bio",
+     "createDate": "2023-10-01",
+     "expiryDate": "2024-10-01",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.biz",
+     "createDate": "2007-09-19",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.biz.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.biz.pl",
+     "createDate": "2025-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.biz.tr",
+     "createDate": "2017-10-05",
+     "expiryDate": "2025-10-04",
+     "lastSeen": "2025-01-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.black",
+     "createDate": "2023-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.blackfriday",
+     "createDate": "2025-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.blog",
+     "createDate": "2016-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.blue",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bo",
+     "createDate": "2011-12-12",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bs",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.business",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.buzz",
+     "createDate": "2025-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.by",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-28",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.bz",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ca",
+     "createDate": "2010-01-10",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cab",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cam",
+     "createDate": "2026-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.camera",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.camp",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cards",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.care",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.career",
+     "createDate": "2016-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.careers",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.casa",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cash",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cc",
+     "createDate": "2010-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.center",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ceo",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cf",
+     "lastSeen": "2023-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cfd",
+     "createDate": "2022-02-07",
+     "expiryDate": "2024-02-07",
+     "lastSeen": "2023-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.ch",
+     "createDate": "2006-10-30",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.chat",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cheap",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.city",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cl",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.claims",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.click",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cloud",
+     "createDate": "2023-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.club",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cm",
+     "createDate": "2018-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cn",
+     "createDate": "2006-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co",
+     "createDate": "2020-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.ag",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.at",
+     "createDate": "2016-07-07",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.com",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.cr",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.gg",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.hu",
+     "createDate": "2025-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.il",
+     "createDate": "2006-11-05",
+     "expiryDate": "2026-11-05",
+     "lastSeen": "2026-06-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.in",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.je",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.kr",
+     "createDate": "2013-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.ma",
+     "createDate": "2017-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.nl",
+     "createDate": "2023-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.nz",
+     "createDate": "2008-04-14",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.tt",
+     "createDate": "2016-11-30",
+     "expiryDate": "2028-11-30",
+     "lastSeen": "2025-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.uk",
+     "createDate": "2006-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.co.za",
+     "createDate": "2026-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.coach",
+     "createDate": "2025-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.codes",
+     "createDate": "2016-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com",
+     "createDate": "2004-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.af",
+     "lastSeen": "2025-12-14",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 5,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpZXdlci5nYSIsImN1cnJlbnRQYWdlIjo1fQ==",
+   "domains": [
+    {
+     "domainName": "teamviewer.com.ag",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.ar",
+     "createDate": "2021-06-03",
+     "expiryDate": "2024-06-03",
+     "lastSeen": "2024-05-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.bo",
+     "createDate": "2017-10-17",
+     "expiryDate": "2026-01-15",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.br",
+     "createDate": "2018-10-18",
+     "expiryDate": "2026-10-18",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.bz",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.cn",
+     "createDate": "2012-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.co",
+     "createDate": "2016-07-16",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.de",
+     "createDate": "2012-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.es",
+     "lastSeen": "2025-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.gr",
+     "createDate": "2018-06-11",
+     "expiryDate": "2028-05-11",
+     "lastSeen": "2026-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.hn",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.im",
+     "expiryDate": "2026-12-09",
+     "lastSeen": "2026-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.lc",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.mk",
+     "createDate": "2017-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.mt",
+     "createDate": "2017-10-17",
+     "lastSeen": "2025-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.mx",
+     "createDate": "2025-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.nf",
+     "createDate": "2016-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.pa",
+     "createDate": "2017-10-10",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.ph",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.pl",
+     "createDate": "2020-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.pt",
+     "createDate": "2017-01-06",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.ro",
+     "createDate": "2017-10-05",
+     "expiryDate": "2026-05-08",
+     "lastSeen": "2025-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.ru",
+     "createDate": "2019-07-14",
+     "expiryDate": "2022-07-14",
+     "lastSeen": "2025-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.sc",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2025-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.tr",
+     "createDate": "2010-02-04",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.tw",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.ua",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.vc",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.com.vn",
+     "createDate": "2016-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.community",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.company",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.computer",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.consulting",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cool",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.country",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.coupons",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.courses",
+     "createDate": "2025-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cr",
+     "createDate": "2016-11-28",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.credit",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cx",
+     "createDate": "2016-07-16",
+     "expiryDate": "2026-07-16",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cyou",
+     "createDate": "2026-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.cz",
+     "createDate": "2006-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dance",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.de",
+     "createDate": "2004-09-21",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.de.com",
+     "createDate": "2012-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.deals",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dental",
+     "createDate": "2018-11-26",
+     "expiryDate": "2025-11-26",
+     "lastSeen": "2025-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.design",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dev",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.digital",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.direct",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.directory",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.discount",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dj",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dk",
+     "createDate": "2006-10-30",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.dm",
+     "createDate": "2017-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.do",
+     "createDate": "2016-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.domains",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.download",
+     "createDate": "2019-11-07",
+     "expiryDate": "2026-11-07",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.earth",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ec",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.eco",
+     "createDate": "2025-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.edu.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.education",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ee",
+     "createDate": "2025-05-08",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.email",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.energy",
+     "createDate": "2025-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.engineer",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.engineering",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.enterprises",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.equipment",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.es",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.eu",
+     "createDate": "2006-10-30",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.eu.org",
+     "lastSeen": "2025-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.events",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.exchange",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.expert",
+     "createDate": "2016-07-17",
+     "expiryDate": "2027-07-17",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.express",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fail",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fan",
+     "createDate": "2019-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fans",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fi",
+     "createDate": "2025-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.finance",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.financial",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.firm.in",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fit",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fitness",
+     "createDate": "2025-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fm",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.football",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.forsale",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.foundation",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fr",
+     "createDate": "2006-11-06",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.frl",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fun",
+     "createDate": "2024-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fund",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.fyi",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ga",
+     "lastSeen": "2023-07-13",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 6,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpZXdlci5tZWRpYSIsImN1cnJlbnRQYWdlIjo2fQ==",
+   "domains": [
+    {
+     "domainName": "teamviewer.gallery",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.game",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gd",
+     "createDate": "2016-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.geek.nz",
+     "createDate": "2016-08-17",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gen.in",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gen.nz",
+     "createDate": "2016-08-17",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gg",
+     "createDate": "2017-10-05",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gift",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-03-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gifts",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gives",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gl",
+     "createDate": "2016-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.glass",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.global",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gmbh",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gold",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.golf",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gr",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.graphics",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gratis",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.green",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.group",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gs",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.guide",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.guru",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.gy",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.haus",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.health",
+     "createDate": "2018-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.healthcare",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.help",
+     "createDate": "2019-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hk",
+     "createDate": "2025-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hl.cn",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hm",
+     "createDate": "2017-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2025-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hn",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.homes",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.host",
+     "createDate": "2022-06-16",
+     "expiryDate": "2024-06-16",
+     "lastSeen": "2024-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.hosting",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.house",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.how",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hr",
+     "createDate": "2016-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ht",
+     "createDate": "2016-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.hu",
+     "createDate": "2006-11-06",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ia.br",
+     "createDate": "2025-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.icu",
+     "createDate": "2026-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.id",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ie",
+     "createDate": "2010-02-08",
+     "expiryDate": "2027-02-08",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.im",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.immo",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.in",
+     "createDate": "2006-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.in.th",
+     "createDate": "2018-09-25",
+     "expiryDate": "2028-09-24",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ind.in",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.industries",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.info",
+     "createDate": "2007-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.info.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.info.pl",
+     "createDate": "2025-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.info.tr",
+     "createDate": "2017-10-05",
+     "expiryDate": "2025-10-04",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ink",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.institute",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.international",
+     "createDate": "2016-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.investments",
+     "createDate": "2019-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.io",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ir",
+     "lastSeen": "2024-03-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.is",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.it",
+     "createDate": "2006-11-03",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.je",
+     "createDate": "2016-07-26",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.jetzt",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.jobs",
+     "createDate": "2011-12-08",
+     "expiryDate": "2026-12-08",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.jp",
+     "createDate": "2009-04-16",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.kaufen",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.kg",
+     "createDate": "2016-08-18",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.kr",
+     "createDate": "2013-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.kz",
+     "createDate": "2017-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.la",
+     "createDate": "2016-07-12",
+     "expiryDate": "2026-07-12",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.land",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lat",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lc",
+     "createDate": "2016-07-11",
+     "expiryDate": "2027-07-11",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.legal",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lgbt",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.li",
+     "createDate": "2011-01-03",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.life",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lighting",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.link",
+     "createDate": "2016-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.live",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.locker",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lol",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.love",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lt",
+     "createDate": "2024-05-29",
+     "expiryDate": "2026-05-30",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ltd",
+     "createDate": "2016-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lu",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.lv",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ly",
+     "createDate": "2017-10-11",
+     "expiryDate": "2027-10-11",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ma",
+     "createDate": "2016-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.management",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.maori.nz",
+     "createDate": "2016-08-17",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.market",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.marketing",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.markets",
+     "createDate": "2016-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.md",
+     "createDate": "2016-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.me",
+     "createDate": "2010-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.me.uk",
+     "createDate": "2011-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.media",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 7,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpZXdlci5yZSIsImN1cnJlbnRQYWdlIjo3fQ==",
+   "domains": [
+    {
+     "domainName": "teamviewer.mk",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mobi",
+     "createDate": "2007-03-19",
+     "expiryDate": "2027-03-19",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.moe",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mom",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.monster",
+     "createDate": "2021-11-02",
+     "expiryDate": "2022-11-02",
+     "lastSeen": "2022-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ms",
+     "createDate": "2011-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mt",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mu",
+     "createDate": "2011-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mw",
+     "createDate": "2023-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.mx",
+     "createDate": "2010-02-01",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.my",
+     "createDate": "2017-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.my.id",
+     "createDate": "2026-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.name",
+     "createDate": "2010-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.name.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.navy",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net",
+     "createDate": "2006-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.af",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.ag",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.au",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.cn",
+     "createDate": "2024-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.co",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.gg",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.hn",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.im",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.in",
+     "createDate": "2011-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.je",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.ma",
+     "createDate": "2017-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.mt",
+     "createDate": "2017-11-02",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.nz",
+     "createDate": "2016-07-31",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.ph",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.pl",
+     "createDate": "2018-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.sc",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.net.vc",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.network",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.news",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nf",
+     "createDate": "2016-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ninja",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nl",
+     "createDate": "2006-07-06",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.no",
+     "createDate": "2021-05-22",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nom.ag",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nom.co",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nom.ro",
+     "createDate": "2017-10-05",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2025-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nu",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.nz",
+     "createDate": "2017-05-08",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.one",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.onl",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.online",
+     "createDate": "2023-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ooo",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.or.at",
+     "createDate": "2016-11-29",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org",
+     "createDate": "2004-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.af",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.ag",
+     "createDate": "2017-10-05",
+     "expiryDate": "2026-10-05",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.cn",
+     "createDate": "2022-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2026-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.gg",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.hn",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.il",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.im",
+     "expiryDate": "2025-12-08",
+     "lastSeen": "2025-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.in",
+     "createDate": "2011-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.je",
+     "createDate": "2025-05-05",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.nz",
+     "createDate": "2016-08-16",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.ph",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.pl",
+     "createDate": "2025-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.ro",
+     "createDate": "2017-10-05",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.sc",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.uk",
+     "createDate": "2011-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.org.vc",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pa",
+     "createDate": "2024-05-13",
+     "expiryDate": "2027-05-14",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.page",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pages.dev",
+     "lastSeen": "2025-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.parts",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.party",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pe",
+     "lastSeen": "2026-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pe.kr",
+     "createDate": "2020-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ph",
+     "createDate": "2011-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.photo",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.photos",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pics",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pictures",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pink",
+     "createDate": "2016-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pizza",
+     "createDate": "2025-11-01",
+     "expiryDate": "2026-11-01",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pk",
+     "createDate": "2016-07-29",
+     "expiryDate": "2028-07-29",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pl",
+     "createDate": "2007-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.place",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.plumbing",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.plus",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pm",
+     "createDate": "2025-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.poker",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pr",
+     "createDate": "2017-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.press",
+     "createDate": "2019-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pro",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pro.fj",
+     "createDate": "2017-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ps",
+     "createDate": "2016-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pt",
+     "createDate": "2010-01-30",
+     "expiryDate": "2027-01-01",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.pw",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.quest",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.re",
+     "createDate": "2025-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 8,
+   "totalPages": 9,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidGVhbXZpZXdlci54aW4iLCJjdXJyZW50UGFnZSI6OH0=",
+   "domains": [
+    {
+     "domainName": "teamviewer.red",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.rent",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.repair",
+     "createDate": "2016-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.report",
+     "createDate": "2016-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.reviews",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.rip",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ro",
+     "createDate": "2008-04-23",
+     "expiryDate": "2026-10-08",
+     "lastSeen": "2025-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.rocks",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.rs",
+     "createDate": "2023-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ru",
+     "createDate": "2026-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ru.com",
+     "createDate": "2025-08-20",
+     "expiryDate": "2026-08-20",
+     "lastSeen": "2025-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.run",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sale",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sbs",
+     "createDate": "2025-10-23",
+     "expiryDate": "2026-10-23",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sc",
+     "createDate": "2011-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.school",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.school.nz",
+     "createDate": "2016-11-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.schule",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.science",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.se",
+     "createDate": "2006-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.services",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sexy",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sg",
+     "createDate": "2009-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sh",
+     "createDate": "2016-07-11",
+     "expiryDate": "2027-07-11",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.shop",
+     "createDate": "2016-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.show",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.si",
+     "createDate": "2008-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.site",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sk",
+     "createDate": "2006-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sklep.pl",
+     "createDate": "2019-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sl",
+     "createDate": "2016-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sld.do",
+     "createDate": "2016-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.so",
+     "createDate": "2011-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.soccer",
+     "createDate": "2025-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.social",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.software",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.solutions",
+     "createDate": "2016-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.space",
+     "createDate": "2023-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.st",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.store",
+     "createDate": "2016-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.studio",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.study",
+     "createDate": "2023-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.style",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.su",
+     "createDate": "2020-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sucks",
+     "createDate": "2024-04-10",
+     "expiryDate": "2025-04-10",
+     "lastSeen": "2025-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.supplies",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.supply",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.support",
+     "createDate": "2026-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.surf",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.sx",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.systems",
+     "createDate": "2016-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tc",
+     "createDate": "2017-10-05",
+     "expiryDate": "2026-10-05",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.team",
+     "createDate": "2016-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tech",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.technology",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tel",
+     "createDate": "2009-04-15",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tips",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tk",
+     "lastSeen": "2023-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tl",
+     "createDate": "2016-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tm",
+     "createDate": "2016-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.to",
+     "createDate": "2024-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.today",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tokyo",
+     "createDate": "2018-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tools",
+     "createDate": "2016-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.top",
+     "createDate": "2025-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.town",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.toys",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.training",
+     "createDate": "2015-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tt",
+     "createDate": "2017-10-09",
+     "expiryDate": "2029-10-09",
+     "lastSeen": "2026-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tv",
+     "createDate": "2009-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.tw",
+     "createDate": "2009-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ua",
+     "createDate": "2025-05-03",
+     "expiryDate": "2027-05-03",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ug",
+     "createDate": "2011-12-21",
+     "expiryDate": "2027-12-24",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.uk",
+     "createDate": "2016-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.uk.com",
+     "createDate": "2025-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.university",
+     "createDate": "2016-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.uno",
+     "createDate": "2021-04-29",
+     "expiryDate": "2022-04-29",
+     "lastSeen": "2022-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.us",
+     "createDate": "2006-10-30",
+     "expiryDate": "2026-10-29",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.uz",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.vc",
+     "createDate": "2016-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.vg",
+     "createDate": "2016-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.video",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.vip",
+     "createDate": "2023-04-21",
+     "expiryDate": "2024-04-21",
+     "lastSeen": "2024-06-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.vision",
+     "createDate": "2016-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.vn",
+     "createDate": "2021-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.vote",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.wang",
+     "createDate": "2017-07-19",
+     "expiryDate": "2020-07-19",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.watch",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.waw.pl",
+     "createDate": "2025-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.web.tr",
+     "createDate": "2017-10-05",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.website",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.wien",
+     "createDate": "2016-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.wiki",
+     "createDate": "2016-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.work",
+     "createDate": "2016-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.works",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.world",
+     "createDate": "2016-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.ws",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.wtf",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.www.ro",
+     "createDate": "2016-12-01",
+     "expiryDate": "2023-11-30",
+     "lastSeen": "2023-12-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.xin",
+     "createDate": "2016-09-21",
+     "expiryDate": "2024-09-21",
+     "lastSeen": "2024-11-29",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 804,
+   "currentPage": 9,
+   "totalPages": 9,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "teamviewer.xyz",
+     "createDate": "2023-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.yoga",
+     "createDate": "2025-11-01",
+     "expiryDate": "2026-11-01",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "teamviewer.zip",
+     "createDate": "2023-05-13",
+     "expiryDate": "2026-05-13",
+     "lastSeen": "2025-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "teamviewer.zone",
+     "createDate": "2016-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

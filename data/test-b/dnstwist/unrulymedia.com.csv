@@ -1,0 +1,4 @@
+fuzzer,domain,dns_a,dns_mx,dns_ns
+*original,unrulymedia.com,108.139.86.10,unrulymedia-com.mail.protection.outlook.com,ns-1103.awsdns-09.org
+subdomain,unrulymed.ia.com,13.248.169.48,,ns1.dan.com
+subdomain,unru.lymedia.com,15.223.21.1,mx1.ewebdevelopment.com,ns1.power-dns.com

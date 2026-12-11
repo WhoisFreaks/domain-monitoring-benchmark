@@ -1,0 +1,868 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 122,
+   "currentPage": 1,
+   "totalPages": 2,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGF1bmNoZHJha2x5LmNvbSIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "laaunchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lainchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lanchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lanuchdarkly.com",
+     "createDate": "2025-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2026-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "laqunchdarkly.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "lauanchdarkly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "laubchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lauchdarkly.com",
+     "createDate": "2024-08-31",
+     "expiryDate": "2025-08-31",
+     "lastSeen": "2025-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "laucnhdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "laumchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcdharkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcgdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launch-darkly.com",
+     "createDate": "2022-01-04",
+     "expiryDate": "2025-01-04",
+     "lastSeen": "2025-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchadrkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcharkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchbarkly.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaekly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaily.com",
+     "createDate": "1999-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaily.info",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaily.net",
+     "createDate": "1999-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdaily.xyz",
+     "createDate": "2026-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdakly.com",
+     "createDate": "2025-09-01",
+     "expiryDate": "2026-09-01",
+     "lastSeen": "2026-11-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdakrly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdankly.com",
+     "createDate": "2022-07-06",
+     "expiryDate": "2028-07-06",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarcly.com",
+     "createDate": "2025-09-10",
+     "expiryDate": "2026-09-10",
+     "lastSeen": "2026-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarily.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarjly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdark.com",
+     "createDate": "2025-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdark.ly",
+     "createDate": "2014-06-16",
+     "expiryDate": "2027-08-03",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdark.net",
+     "createDate": "2022-11-20",
+     "expiryDate": "2023-11-20",
+     "lastSeen": "2023-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdark.xyz",
+     "createDate": "2021-08-05",
+     "expiryDate": "2022-08-05",
+     "lastSeen": "2022-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkily.com",
+     "createDate": "2022-08-21",
+     "expiryDate": "2025-08-21",
+     "lastSeen": "2025-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkiy.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkky.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkl.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkley.com",
+     "createDate": "2020-08-17",
+     "expiryDate": "2025-08-17",
+     "lastSeen": "2025-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklg.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarklt.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarklu.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.ai",
+     "createDate": "2023-03-26",
+     "expiryDate": "2029-03-26",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.app",
+     "createDate": "2018-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.at",
+     "lastSeen": "2026-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.be",
+     "createDate": "2021-08-11",
+     "lastSeen": "2024-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.ca",
+     "createDate": "2025-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.cn",
+     "createDate": "2016-12-21",
+     "expiryDate": "2027-12-21",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.cn.com",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.co",
+     "createDate": "2018-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.co.uk",
+     "createDate": "2019-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.com",
+     "createDate": "2014-07-15",
+     "expiryDate": "2030-07-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.com.au",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.com.cn",
+     "createDate": "2016-12-21",
+     "expiryDate": "2025-12-21",
+     "lastSeen": "2025-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.de",
+     "createDate": "2023-01-08",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.design",
+     "createDate": "2018-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.dev",
+     "createDate": "2019-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.es",
+     "createDate": "2025-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2026-11-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.eu",
+     "createDate": "2026-02-22",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.foundation",
+     "createDate": "2019-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.fr",
+     "createDate": "2025-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2026-11-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.ga",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.in",
+     "createDate": "2021-08-11",
+     "expiryDate": "2027-08-11",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.info",
+     "createDate": "2018-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.ink",
+     "createDate": "2026-11-15",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.io",
+     "createDate": "2018-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.it",
+     "createDate": "2026-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.net",
+     "createDate": "2018-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.online",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.org",
+     "createDate": "2018-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.pages.dev",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.shop",
+     "createDate": "2018-02-16",
+     "expiryDate": "2027-02-16",
+     "lastSeen": "2026-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.si",
+     "createDate": "2026-09-29",
+     "expiryDate": "2027-09-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.tech",
+     "createDate": "2025-06-19",
+     "expiryDate": "2026-06-19",
+     "lastSeen": "2026-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkly.tv",
+     "createDate": "2022-12-23",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.uk",
+     "createDate": "2023-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.us",
+     "createDate": "2018-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarkly.xyz",
+     "createDate": "2026-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarklyai.com",
+     "createDate": "2025-03-04",
+     "expiryDate": "2026-03-04",
+     "lastSeen": "2026-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarklyhq.com",
+     "createDate": "2024-09-25",
+     "expiryDate": "2025-09-25",
+     "lastSeen": "2025-11-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklyk.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklym.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklys.com",
+     "createDate": "2025-09-07",
+     "expiryDate": "2026-09-07",
+     "lastSeen": "2026-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklyus.com",
+     "createDate": "2025-03-16",
+     "expiryDate": "2026-03-16",
+     "lastSeen": "2026-05-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarklyy.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarky.com",
+     "createDate": "2024-08-31",
+     "expiryDate": "2025-08-31",
+     "lastSeen": "2025-10-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarkyl.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarlky.com",
+     "createDate": "2025-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2026-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarlly.com",
+     "createDate": "2024-06-28",
+     "expiryDate": "2025-06-28",
+     "lastSeen": "2024-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdarly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarrkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdarskly.com",
+     "createDate": "2023-07-17",
+     "expiryDate": "2026-07-17",
+     "lastSeen": "2026-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdartly.com",
+     "createDate": "2024-08-19",
+     "expiryDate": "2025-08-19",
+     "lastSeen": "2025-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchdatkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchddarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdorkly.com",
+     "createDate": "2021-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdrakly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 122,
+   "currentPage": 2,
+   "totalPages": 2,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "launchdrkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchdsrkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchduckly.com",
+     "createDate": "2023-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchearkly.com",
+     "createDate": "2023-04-06",
+     "expiryDate": "2024-04-06",
+     "lastSeen": "2023-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchearly.com",
+     "createDate": "2022-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchfarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2023-06-18",
+     "lastSeen": "2023-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchfdarkly.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "launchhdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchsarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launchsdarkly.com",
+     "createDate": "2025-08-26",
+     "expiryDate": "2026-08-26",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "launcjdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launhcdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launhdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launnchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launvhdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "launxhdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lauunchdarkly.com",
+     "createDate": "2025-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "laynchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "llaunchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lsunchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2022-06-18",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "luanchdarkly.com",
+     "createDate": "2021-06-18",
+     "expiryDate": "2023-06-18",
+     "lastSeen": "2023-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "lunchdarkly.com",
+     "createDate": "2023-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

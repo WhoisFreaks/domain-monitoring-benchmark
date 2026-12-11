@@ -1,0 +1,8 @@
+fuzzer,domain,dns_a,dns_aaaa,dns_mx,dns_ns
+*original,launchdarkly.com,15.197.167.90,,alt1.aspmx.l.google.com,ns-1368.awsdns-43.org
+omission,lunchdarkly.com,,,,ns-1043.awsdns-02.org
+repetition,lauunchdarkly.com,208.91.197.132,,,
+subdomain,launch.darkly.com,!ServFail,!ServFail,,!ServFail
+subdomain,launchda.rkly.com,13.248.169.48,,,ns1.afternic.com
+subdomain,launchdar.kly.com,8.135.69.93,,,
+vowel-swap,launchdorkly.com,192.64.119.232,,eforward1.registrar-servers.com,dns1.registrar-servers.com

@@ -1,0 +1,6 @@
+fuzzer,domain,dns_a,dns_aaaa,dns_mx,dns_ns
+*original,themoviedb.org,108.139.60.122,2600:9000:2355:2400:e:5373:440:93a1,themoviedb-org.mail.protection.outlook.com,ns-1186.awsdns-20.org
+insertion,themoviesdb.org,104.21.57.194,2606:4700:3031::ac43:a5d4,,hassan.ns.cloudflare.com
+omission,themovedb.org,103.224.182.242,,park-mx.above.com,ns11.abovedomains.com
+subdomain,the.moviedb.org,13.248.169.48,,,ns1.afternic.com
+subdomain,themovi.edb.org,91.195.241.232,,localhost,sl1.sedo.com

@@ -1,0 +1,3168 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 453,
+   "currentPage": 1,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoicGF0aGVvbi54eXoiLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "p-atreon.com",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "p4treon.com",
+     "createDate": "2025-02-17",
+     "expiryDate": "2026-02-17",
+     "lastSeen": "2026-05-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "pa5reon.com",
+     "createDate": "2023-08-15",
+     "expiryDate": "2025-08-15",
+     "lastSeen": "2024-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "pa6reon.com",
+     "createDate": "2021-08-24",
+     "expiryDate": "2022-08-24",
+     "lastSeen": "2021-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "paatreon.com",
+     "createDate": "2020-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "pacreon.com",
+     "createDate": "2020-11-23",
+     "expiryDate": "2024-11-23",
+     "lastSeen": "2025-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "pactreon.com",
+     "createDate": "2020-12-11",
+     "expiryDate": "2030-12-11",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "pactreon.org",
+     "createDate": "2020-12-11",
+     "expiryDate": "2030-12-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "padreon.com",
+     "createDate": "2019-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "padtreon.com",
+     "createDate": "2021-04-01",
+     "expiryDate": "2022-04-01",
+     "lastSeen": "2022-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "paereon.com",
+     "createDate": "2023-06-07",
+     "expiryDate": "2024-06-07",
+     "lastSeen": "2024-08-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "paetreon.com",
+     "createDate": "2015-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "pafreon.com",
+     "createDate": "2021-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "pagreon.com",
+     "createDate": "2026-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "paireon.com",
+     "createDate": "2020-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "paitreon.com",
+     "createDate": "2023-05-12",
+     "expiryDate": "2028-05-12",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "palreon.com",
+     "createDate": "2026-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "paltreon.com",
+     "createDate": "2020-10-26",
+     "expiryDate": "2025-10-26",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "paltreon.online",
+     "createDate": "2025-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "paltreon.org",
+     "createDate": "2025-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "panreon.com",
+     "createDate": "2021-12-06",
+     "expiryDate": "2024-12-06",
+     "lastSeen": "2025-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "panreon.cz",
+     "createDate": "2026-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "pantreon.com",
+     "createDate": "2008-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "papreon.com",
+     "createDate": "2022-09-28",
+     "expiryDate": "2025-09-28",
+     "lastSeen": "2025-11-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "paptreon.com",
+     "createDate": "2020-11-04",
+     "expiryDate": "2021-11-04",
+     "lastSeen": "2020-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "paqtreon.com",
+     "createDate": "2024-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "parreon.com",
+     "createDate": "2016-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.ai",
+     "createDate": "2025-04-07",
+     "expiryDate": "2027-04-07",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.ch",
+     "createDate": "2026-10-09",
+     "lastSeen": "2026-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.co",
+     "createDate": "2020-07-28",
+     "expiryDate": "2022-07-28",
+     "lastSeen": "2022-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "parteon.co.uk",
+     "createDate": "2026-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.com",
+     "createDate": "2005-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.cz",
+     "isDropped": true
+    },
+    {
+     "domainName": "parteon.de",
+     "createDate": "2025-04-06",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.ee",
+     "createDate": "2026-10-02",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.eu",
+     "createDate": "2026-10-02",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.lt",
+     "createDate": "2026-10-02",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.net",
+     "createDate": "2025-04-06",
+     "expiryDate": "2027-04-06",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.nl",
+     "createDate": "2005-03-21",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.online",
+     "createDate": "2023-11-03",
+     "expiryDate": "2024-11-03",
+     "lastSeen": "2024-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "parteon.pl",
+     "createDate": "2023-12-19",
+     "expiryDate": "2026-12-19",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "parteon.ru",
+     "createDate": "2026-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "partreon.co",
+     "createDate": "2023-04-22",
+     "expiryDate": "2024-04-22",
+     "lastSeen": "2024-06-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "partreon.com",
+     "createDate": "2014-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "partreon.tech",
+     "createDate": "2022-03-30",
+     "expiryDate": "2023-03-30",
+     "lastSeen": "2023-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "partreon.xyz",
+     "createDate": "2021-08-12",
+     "expiryDate": "2022-08-12",
+     "lastSeen": "2022-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "pastreon.com",
+     "createDate": "2022-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "pat-reon.com",
+     "createDate": "2021-05-11",
+     "expiryDate": "2025-05-11",
+     "lastSeen": "2025-06-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "pat4eon.com",
+     "createDate": "2023-06-09",
+     "expiryDate": "2024-06-09",
+     "lastSeen": "2024-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "pat5eon.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2022-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "pat6reon.com",
+     "createDate": "2021-05-26",
+     "expiryDate": "2022-05-26",
+     "lastSeen": "2022-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "pataeon.com",
+     "createDate": "2020-04-30",
+     "expiryDate": "2028-04-30",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patareon.com",
+     "createDate": "2020-01-06",
+     "expiryDate": "2027-01-06",
+     "lastSeen": "2026-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patcreon.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2021-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patdeon.com",
+     "createDate": "2015-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patdreon.com",
+     "createDate": "2022-03-15",
+     "expiryDate": "2023-03-15",
+     "lastSeen": "2023-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateeon.com",
+     "createDate": "2017-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patereon.co",
+     "createDate": "2024-12-19",
+     "expiryDate": "2025-12-19",
+     "lastSeen": "2026-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patereon.com",
+     "createDate": "2018-10-24",
+     "expiryDate": "2027-10-24",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.ai",
+     "createDate": "2026-03-12",
+     "expiryDate": "2028-03-12",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.click",
+     "createDate": "2026-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.co",
+     "createDate": "2024-10-15",
+     "expiryDate": "2025-10-15",
+     "lastSeen": "2024-10-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "pateron.co.uk",
+     "createDate": "2022-05-10",
+     "expiryDate": "2023-05-10",
+     "lastSeen": "2022-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.com",
+     "createDate": "2013-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.family",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.id",
+     "createDate": "2020-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.net",
+     "createDate": "2024-06-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.org",
+     "createDate": "2024-11-29",
+     "expiryDate": "2025-11-29",
+     "lastSeen": "2026-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "pateron.ru",
+     "createDate": "2026-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patfeon.com",
+     "createDate": "2023-05-10",
+     "expiryDate": "2024-05-10",
+     "lastSeen": "2024-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "patgreon.com",
+     "createDate": "2024-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.ai",
+     "createDate": "2023-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.app",
+     "createDate": "2021-03-12",
+     "expiryDate": "2031-03-12",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.at",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.be",
+     "createDate": "2025-10-23",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.ch",
+     "createDate": "2008-04-22",
+     "lastSeen": "2025-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.cn",
+     "createDate": "2007-05-29",
+     "expiryDate": "2027-06-29",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.co.uk",
+     "createDate": "2026-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.com",
+     "createDate": "1996-03-26",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.com.cn",
+     "createDate": "2007-05-29",
+     "expiryDate": "2027-06-29",
+     "lastSeen": "2026-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.es",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.eu",
+     "createDate": "2021-10-25",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.fr",
+     "createDate": "2000-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.in",
+     "createDate": "2008-04-21",
+     "expiryDate": "2024-04-21",
+     "lastSeen": "2024-06-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "patheon.info",
+     "createDate": "2014-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.io",
+     "createDate": "2022-01-23",
+     "expiryDate": "2026-01-23",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.it",
+     "createDate": "1999-05-25",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.jp",
+     "createDate": "2021-02-02",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.kr",
+     "createDate": "2021-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.life",
+     "createDate": "2019-08-15",
+     "expiryDate": "2020-08-15",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.net",
+     "createDate": "1999-02-02",
+     "expiryDate": "2028-02-02",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.nl",
+     "createDate": "2018-08-10",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.org",
+     "createDate": "2002-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.sbs",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.tw",
+     "createDate": "2008-04-21",
+     "expiryDate": "2024-04-21",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "patheon.uk",
+     "createDate": "2025-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.us",
+     "createDate": "2008-04-21",
+     "expiryDate": "2024-04-20",
+     "lastSeen": "2024-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patheon.world",
+     "createDate": "2024-01-20",
+     "expiryDate": "2025-01-20",
+     "lastSeen": "2024-06-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "patheon.xyz",
+     "createDate": "2022-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 453,
+   "currentPage": 2,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoicGF0cmVvbi5idXp6IiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "pathreon.co",
+     "createDate": "2023-04-20",
+     "expiryDate": "2024-04-20",
+     "lastSeen": "2024-06-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "pathreon.com",
+     "createDate": "2019-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patieon.com",
+     "createDate": "2019-01-31",
+     "expiryDate": "2026-01-31",
+     "lastSeen": "2026-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patkeon.com",
+     "createDate": "2020-12-22",
+     "expiryDate": "2022-12-22",
+     "lastSeen": "2023-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patkeon.eu.org",
+     "lastSeen": "2025-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patkeon.info",
+     "createDate": "2023-12-25",
+     "expiryDate": "2024-12-25",
+     "lastSeen": "2025-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patleon.com",
+     "createDate": "2024-12-19",
+     "expiryDate": "2026-12-19",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patleon.org",
+     "createDate": "2019-12-19",
+     "expiryDate": "2022-12-19",
+     "lastSeen": "2023-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patleon.pl",
+     "createDate": "2025-03-13",
+     "expiryDate": "2026-04-12",
+     "lastSeen": "2026-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "patneon.com",
+     "createDate": "2025-04-15",
+     "expiryDate": "2026-04-15",
+     "lastSeen": "2025-04-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "patoeon.com",
+     "createDate": "2021-05-11",
+     "expiryDate": "2022-05-11",
+     "lastSeen": "2022-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patr-eon.com",
+     "createDate": "2021-12-06",
+     "expiryDate": "2022-12-06",
+     "lastSeen": "2021-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patr-on.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "patr3eon.com",
+     "createDate": "2021-12-07",
+     "expiryDate": "2022-12-07",
+     "lastSeen": "2021-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patr3on.com",
+     "createDate": "2026-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patr4eon.com",
+     "createDate": "2022-04-25",
+     "expiryDate": "2024-04-25",
+     "lastSeen": "2023-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "patr4on.com",
+     "createDate": "2021-04-16",
+     "expiryDate": "2022-04-16",
+     "lastSeen": "2022-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patraeon.com",
+     "createDate": "2020-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patraon.com",
+     "createDate": "2019-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrcon.com",
+     "createDate": "2016-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrdon.com",
+     "createDate": "2023-12-29",
+     "expiryDate": "2024-12-29",
+     "lastSeen": "2025-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre0n.com",
+     "createDate": "2020-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre0on.com",
+     "createDate": "2022-08-15",
+     "expiryDate": "2023-08-15",
+     "lastSeen": "2023-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre3on.com",
+     "createDate": "2021-05-26",
+     "expiryDate": "2022-05-26",
+     "lastSeen": "2022-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre4on.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2022-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre9n.com",
+     "createDate": "2026-01-31",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patre9on.com",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2022-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrean.com",
+     "createDate": "2015-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-02-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrean.pro",
+     "createDate": "2026-02-18",
+     "expiryDate": "2029-02-18",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrean.xyz",
+     "createDate": "2017-04-03",
+     "expiryDate": "2018-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreaon.com",
+     "createDate": "2014-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrebon.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2023-01-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrebon.fr",
+     "createDate": "2022-02-25",
+     "expiryDate": "2025-02-25",
+     "lastSeen": "2024-02-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrecn.com",
+     "createDate": "2019-02-18",
+     "expiryDate": "2020-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrecon.com",
+     "createDate": "2015-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patredn.com",
+     "createDate": "2020-04-08",
+     "expiryDate": "2028-04-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patredon.com",
+     "createDate": "2018-10-18",
+     "expiryDate": "2019-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreen.com",
+     "createDate": "2007-11-20",
+     "expiryDate": "2026-11-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreen.net",
+     "createDate": "2020-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreen.org",
+     "createDate": "2020-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreen.pl",
+     "createDate": "2019-11-11",
+     "expiryDate": "2023-12-11",
+     "lastSeen": "2023-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreeon.com",
+     "createDate": "2014-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreeon.net",
+     "createDate": "2019-02-18",
+     "expiryDate": "2020-02-18",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreeon.us",
+     "createDate": "2019-02-18",
+     "expiryDate": "2020-02-18",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrehn.ca",
+     "createDate": "2018-10-01",
+     "expiryDate": "2023-10-01",
+     "lastSeen": "2023-11-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrein.co",
+     "createDate": "2022-09-15",
+     "expiryDate": "2023-09-15",
+     "lastSeen": "2023-11-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrein.com",
+     "createDate": "2015-03-04",
+     "expiryDate": "2028-03-04",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrein.net",
+     "createDate": "2025-05-26",
+     "expiryDate": "2026-05-26",
+     "lastSeen": "2026-08-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreion.com",
+     "createDate": "2016-11-30",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrejon.com",
+     "createDate": "2025-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2025-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrekn.com",
+     "createDate": "2023-08-12",
+     "expiryDate": "2024-08-12",
+     "lastSeen": "2024-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrekon.com",
+     "createDate": "2021-05-26",
+     "expiryDate": "2022-05-26",
+     "lastSeen": "2022-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrekon.live",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreln.com",
+     "createDate": "2019-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrelon.com",
+     "createDate": "2020-11-23",
+     "expiryDate": "2021-11-23",
+     "lastSeen": "2020-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patremon.com",
+     "createDate": "2018-04-13",
+     "expiryDate": "2020-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patremon.live",
+     "createDate": "2025-04-09",
+     "expiryDate": "2026-04-09",
+     "lastSeen": "2026-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrenn.com",
+     "createDate": "2013-08-29",
+     "expiryDate": "2028-08-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreno.com",
+     "createDate": "2017-07-17",
+     "expiryDate": "2027-07-17",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreno.fr",
+     "createDate": "2019-06-06",
+     "expiryDate": "2025-06-06",
+     "lastSeen": "2025-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrenon.com",
+     "createDate": "2018-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreo0n.com",
+     "createDate": "2021-01-25",
+     "expiryDate": "2022-01-25",
+     "lastSeen": "2022-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreo9n.com",
+     "createDate": "2021-05-26",
+     "expiryDate": "2022-05-26",
+     "lastSeen": "2022-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoa.com",
+     "createDate": "2021-06-05",
+     "expiryDate": "2022-06-05",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoan.com",
+     "createDate": "2020-08-18",
+     "expiryDate": "2026-08-18",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreob.com",
+     "createDate": "2018-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreobn.com",
+     "createDate": "2020-08-24",
+     "expiryDate": "2021-08-24",
+     "lastSeen": "2020-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreod.com",
+     "createDate": "2015-01-12",
+     "expiryDate": "2016-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoen.com",
+     "createDate": "2022-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreof.com",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2023-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreog.com",
+     "createDate": "2026-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoh.com",
+     "createDate": "2021-03-05",
+     "expiryDate": "2026-03-05",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreohn.com",
+     "createDate": "2024-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoin.com",
+     "createDate": "2023-06-24",
+     "expiryDate": "2024-06-24",
+     "lastSeen": "2024-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoj.com",
+     "createDate": "2020-05-06",
+     "expiryDate": "2024-05-06",
+     "lastSeen": "2024-06-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreojn.com",
+     "createDate": "2021-06-05",
+     "expiryDate": "2022-06-05",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreokn.com",
+     "createDate": "2021-05-26",
+     "expiryDate": "2022-05-26",
+     "lastSeen": "2022-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreol.com",
+     "createDate": "2017-09-14",
+     "expiryDate": "2025-09-14",
+     "lastSeen": "2025-10-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreom.com",
+     "createDate": "2015-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreomn.com",
+     "createDate": "2020-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.agency",
+     "createDate": "2021-02-13",
+     "expiryDate": "2022-02-13",
+     "lastSeen": "2022-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ai",
+     "createDate": "2019-08-16",
+     "expiryDate": "2029-08-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.app",
+     "createDate": "2018-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ar",
+     "createDate": "2019-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.asia",
+     "createDate": "2025-04-09",
+     "expiryDate": "2026-04-09",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.at",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.au",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.autos",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.band",
+     "createDate": "2019-05-18",
+     "expiryDate": "2020-05-18",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.bar",
+     "createDate": "2023-06-14",
+     "expiryDate": "2024-06-14",
+     "lastSeen": "2024-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.be",
+     "createDate": "2023-06-07",
+     "lastSeen": "2023-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.beauty",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.best",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.biz",
+     "createDate": "2017-09-15",
+     "expiryDate": "2018-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.blog",
+     "createDate": "2016-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.boats",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.bond",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.br.com",
+     "createDate": "2025-08-23",
+     "expiryDate": "2026-08-23",
+     "lastSeen": "2025-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.business",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.buzz",
+     "createDate": "2023-06-14",
+     "expiryDate": "2024-06-14",
+     "lastSeen": "2024-08-27",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 453,
+   "currentPage": 3,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoicGF0cmVvbi5tb2UiLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "patreon.ca",
+     "createDate": "2014-08-11",
+     "expiryDate": "2027-08-11",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cam",
+     "createDate": "2025-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.careers",
+     "createDate": "2021-05-25",
+     "expiryDate": "2022-05-25",
+     "lastSeen": "2022-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cash",
+     "createDate": "2021-02-10",
+     "expiryDate": "2022-02-10",
+     "lastSeen": "2022-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cc",
+     "createDate": "2022-12-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cfd",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.ch",
+     "createDate": "2015-05-27",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-10-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.charity",
+     "createDate": "2018-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.chat",
+     "createDate": "2023-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.christmas",
+     "createDate": "2025-07-14",
+     "expiryDate": "2027-07-14",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ci",
+     "createDate": "2023-07-29",
+     "expiryDate": "2024-07-29",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.city",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cl",
+     "createDate": "2015-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.click",
+     "createDate": "2023-10-20",
+     "expiryDate": "2024-10-20",
+     "lastSeen": "2024-12-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.cloud",
+     "createDate": "2026-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.club",
+     "createDate": "2023-11-25",
+     "expiryDate": "2024-11-25",
+     "lastSeen": "2024-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cm",
+     "createDate": "2017-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cn",
+     "createDate": "2013-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co",
+     "createDate": "2015-03-16",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.bw",
+     "createDate": "2015-07-14",
+     "expiryDate": "2027-07-14",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.il",
+     "createDate": "2018-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.in",
+     "createDate": "2023-02-02",
+     "expiryDate": "2026-02-02",
+     "lastSeen": "2026-04-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.co.ke",
+     "createDate": "2015-07-14",
+     "expiryDate": "2025-07-14",
+     "lastSeen": "2025-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.kr",
+     "createDate": "2015-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.nz",
+     "createDate": "2018-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.uk",
+     "createDate": "2013-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.co.za",
+     "createDate": "2023-05-28",
+     "expiryDate": "2027-05-28",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com",
+     "createDate": "2013-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.ar",
+     "createDate": "2015-06-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.au",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.br",
+     "createDate": "2014-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.cn",
+     "createDate": "2014-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2025-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.hk",
+     "createDate": "2015-06-02",
+     "expiryDate": "2026-06-23",
+     "lastSeen": "2025-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.im",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.in",
+     "createDate": "2024-03-06",
+     "expiryDate": "2025-03-06",
+     "lastSeen": "2025-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.com.mx",
+     "createDate": "2015-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.my",
+     "createDate": "2018-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.pl",
+     "createDate": "2024-04-26",
+     "expiryDate": "2025-05-26",
+     "lastSeen": "2025-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.com.tr",
+     "createDate": "2015-08-14",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.com.ua",
+     "createDate": "2025-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.company",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cool",
+     "createDate": "2018-08-22",
+     "expiryDate": "2027-08-22",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.cyou",
+     "createDate": "2023-10-21",
+     "expiryDate": "2024-10-21",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.cz",
+     "createDate": "2024-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.de",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.desi",
+     "createDate": "2023-05-11",
+     "expiryDate": "2024-05-11",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.design",
+     "createDate": "2018-12-17",
+     "expiryDate": "2023-12-17",
+     "lastSeen": "2024-01-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.dev",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.digital",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2022-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.dk",
+     "createDate": "2019-06-06",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.earth",
+     "createDate": "2018-02-22",
+     "expiryDate": "2020-02-22",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.email",
+     "createDate": "2018-10-15",
+     "expiryDate": "2026-10-15",
+     "lastSeen": "2025-10-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.engineer",
+     "createDate": "2022-09-30",
+     "expiryDate": "2023-09-30",
+     "lastSeen": "2023-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.es",
+     "lastSeen": "2025-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.events",
+     "createDate": "2018-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fail",
+     "createDate": "2019-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fans",
+     "createDate": "2025-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fi",
+     "createDate": "2023-07-27",
+     "expiryDate": "2025-07-27",
+     "lastSeen": "2025-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fit",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2022-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.forum",
+     "createDate": "2023-10-20",
+     "expiryDate": "2024-10-20",
+     "lastSeen": "2024-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fr",
+     "createDate": "2015-04-28",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.free",
+     "createDate": "2025-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.fun",
+     "createDate": "2026-01-16",
+     "expiryDate": "2028-01-16",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.games",
+     "createDate": "2021-11-23",
+     "expiryDate": "2022-11-23",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.gay",
+     "createDate": "2021-11-09",
+     "expiryDate": "2022-11-09",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ge",
+     "createDate": "2023-04-08",
+     "expiryDate": "2024-04-09",
+     "lastSeen": "2024-04-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.gift",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.gq",
+     "lastSeen": "2025-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.gr",
+     "createDate": "2015-09-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.group",
+     "createDate": "2018-02-15",
+     "expiryDate": "2019-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.hair",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.help",
+     "createDate": "2025-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.homes",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.hu",
+     "createDate": "2026-08-29",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.icu",
+     "createDate": "2023-10-21",
+     "expiryDate": "2024-10-21",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.id",
+     "lastSeen": "2025-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ie",
+     "createDate": "2018-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.im",
+     "expiryDate": "2028-11-21",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.in",
+     "createDate": "2014-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.info",
+     "createDate": "2016-11-14",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ink",
+     "createDate": "2023-03-28",
+     "expiryDate": "2025-03-28",
+     "lastSeen": "2025-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.international",
+     "createDate": "2018-02-22",
+     "expiryDate": "2020-02-22",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.io",
+     "createDate": "2015-06-08",
+     "expiryDate": "2025-06-08",
+     "lastSeen": "2025-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ir",
+     "lastSeen": "2024-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.it",
+     "createDate": "2015-04-28",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.jp",
+     "createDate": "2015-06-02",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.kz",
+     "createDate": "2022-11-08",
+     "lastSeen": "2024-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.lat",
+     "createDate": "2023-08-05",
+     "expiryDate": "2024-08-05",
+     "lastSeen": "2024-09-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.life",
+     "createDate": "2022-07-04",
+     "expiryDate": "2023-07-04",
+     "lastSeen": "2023-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.link",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.live",
+     "createDate": "2018-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.llc",
+     "createDate": "2018-07-09",
+     "expiryDate": "2026-07-09",
+     "lastSeen": "2025-07-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.lol",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.love",
+     "createDate": "2023-05-11",
+     "expiryDate": "2024-05-11",
+     "lastSeen": "2024-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.lt",
+     "createDate": "2023-05-08",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.lu",
+     "createDate": "2020-09-09",
+     "expiryDate": "2027-09-09",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.me",
+     "createDate": "2015-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.me.uk",
+     "createDate": "2023-12-02",
+     "expiryDate": "2024-12-02",
+     "lastSeen": "2025-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.media",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.moe",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-05",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 453,
+   "currentPage": 4,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoicGF0cmVvbnouY29tIiwiY3VycmVudFBhZ2UiOjR9",
+   "domains": [
+    {
+     "domainName": "patreon.mom",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.monster",
+     "createDate": "2023-10-21",
+     "expiryDate": "2024-10-21",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.mx",
+     "createDate": "2015-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.my",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.name",
+     "createDate": "2019-09-07",
+     "expiryDate": "2028-09-07",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.net",
+     "createDate": "2014-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.net.cn",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.network",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.new",
+     "createDate": "2019-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.news",
+     "createDate": "2021-02-13",
+     "expiryDate": "2022-02-13",
+     "lastSeen": "2022-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ng",
+     "createDate": "2015-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.nl",
+     "createDate": "2014-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.no",
+     "createDate": "2018-05-11",
+     "lastSeen": "2026-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.nz",
+     "createDate": "2025-10-10",
+     "expiryDate": "2026-10-10",
+     "lastSeen": "2026-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.one",
+     "createDate": "2023-10-21",
+     "expiryDate": "2024-10-21",
+     "lastSeen": "2024-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.online",
+     "createDate": "2018-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.org",
+     "createDate": "2015-04-24",
+     "expiryDate": "2027-04-24",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.page",
+     "createDate": "2018-10-09",
+     "expiryDate": "2020-10-09",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.pe",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.pics",
+     "createDate": "2026-01-05",
+     "expiryDate": "2028-01-05",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.pl",
+     "createDate": "2018-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.pro",
+     "createDate": "2022-12-31",
+     "expiryDate": "2023-12-31",
+     "lastSeen": "2024-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.pt",
+     "createDate": "2019-01-23",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.pw",
+     "createDate": "2018-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.quest",
+     "createDate": "2023-10-21",
+     "expiryDate": "2024-10-21",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.radio",
+     "createDate": "2021-08-01",
+     "expiryDate": "2025-08-01",
+     "lastSeen": "2024-09-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.rest",
+     "createDate": "2023-06-14",
+     "expiryDate": "2024-06-14",
+     "lastSeen": "2024-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.reviews",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2023-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.rip",
+     "createDate": "2021-12-20",
+     "expiryDate": "2023-12-20",
+     "lastSeen": "2024-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ro",
+     "createDate": "2026-06-22",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.rsvp",
+     "createDate": "2023-08-18",
+     "expiryDate": "2024-08-18",
+     "lastSeen": "2024-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ru",
+     "createDate": "2015-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.sale",
+     "createDate": "2020-08-07",
+     "expiryDate": "2022-08-07",
+     "lastSeen": "2022-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.sbs",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.se",
+     "createDate": "2019-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.shop",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2024-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.show",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.si",
+     "createDate": "2025-12-12",
+     "expiryDate": "2027-12-12",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.site",
+     "createDate": "2025-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.sk",
+     "createDate": "2026-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.social",
+     "createDate": "2018-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.space",
+     "createDate": "2026-04-05",
+     "expiryDate": "2028-04-05",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.store",
+     "createDate": "2024-04-14",
+     "expiryDate": "2025-04-14",
+     "lastSeen": "2025-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.studio",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2022-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.su",
+     "createDate": "2024-11-11",
+     "expiryDate": "2025-11-11",
+     "lastSeen": "2025-11-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.sucks",
+     "createDate": "2021-01-26",
+     "expiryDate": "2022-01-26",
+     "lastSeen": "2021-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.support",
+     "createDate": "2018-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.tech",
+     "createDate": "2025-11-19",
+     "expiryDate": "2027-11-19",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.today",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2022-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.tokyo",
+     "createDate": "2023-10-22",
+     "expiryDate": "2024-10-22",
+     "lastSeen": "2023-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.top",
+     "createDate": "2024-06-10",
+     "expiryDate": "2025-06-10",
+     "lastSeen": "2025-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.tv",
+     "createDate": "2021-10-24",
+     "expiryDate": "2023-10-24",
+     "lastSeen": "2023-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.tw",
+     "createDate": "2017-12-30",
+     "expiryDate": "2027-12-30",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.ua",
+     "createDate": "2018-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.uk",
+     "createDate": "2018-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.uno",
+     "createDate": "2023-12-04",
+     "expiryDate": "2024-12-04",
+     "lastSeen": "2025-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.us",
+     "createDate": "2016-11-14",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.us.com",
+     "createDate": "2025-11-09",
+     "expiryDate": "2026-11-09",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.video",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2021-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.vip",
+     "createDate": "2022-11-08",
+     "expiryDate": "2023-11-08",
+     "lastSeen": "2024-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.website",
+     "createDate": "2025-09-05",
+     "expiryDate": "2026-09-05",
+     "lastSeen": "2026-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon.wiki",
+     "createDate": "2023-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.work",
+     "createDate": "2018-10-15",
+     "expiryDate": "2025-10-15",
+     "lastSeen": "2025-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.works",
+     "createDate": "2021-10-15",
+     "expiryDate": "2022-10-15",
+     "lastSeen": "2022-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.world",
+     "createDate": "2018-02-15",
+     "expiryDate": "2019-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.wtf",
+     "createDate": "2021-07-25",
+     "expiryDate": "2023-07-25",
+     "lastSeen": "2022-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.xin",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.xyz",
+     "createDate": "2024-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon.zone",
+     "createDate": "2019-12-25",
+     "expiryDate": "2020-12-25",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon0.com",
+     "createDate": "2025-05-28",
+     "expiryDate": "2026-05-28",
+     "lastSeen": "2026-07-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreon1.com",
+     "createDate": "2021-01-27",
+     "expiryDate": "2022-01-27",
+     "lastSeen": "2022-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreon3.com",
+     "createDate": "2024-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreona.com",
+     "createDate": "2022-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonb.com",
+     "createDate": "2021-04-09",
+     "expiryDate": "2022-04-09",
+     "lastSeen": "2022-05-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonc.com",
+     "createDate": "2020-06-15",
+     "expiryDate": "2022-06-15",
+     "lastSeen": "2022-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreone.com",
+     "createDate": "2026-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreone.info",
+     "createDate": "2017-07-07",
+     "expiryDate": "2018-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreong.com",
+     "createDate": "2025-01-28",
+     "expiryDate": "2026-01-28",
+     "lastSeen": "2026-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonh.com",
+     "createDate": "2024-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoni.com",
+     "createDate": "2020-09-01",
+     "expiryDate": "2023-09-01",
+     "lastSeen": "2023-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoni.net",
+     "createDate": "2023-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonj.com",
+     "createDate": "2023-08-17",
+     "expiryDate": "2024-08-17",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreonl.com",
+     "createDate": "2020-11-02",
+     "expiryDate": "2023-11-02",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonm.com",
+     "createDate": "2020-12-18",
+     "expiryDate": "2025-12-18",
+     "lastSeen": "2026-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonn.com",
+     "createDate": "2019-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreono.com",
+     "createDate": "2022-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-06-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreonp.com",
+     "createDate": "2019-01-26",
+     "expiryDate": "2020-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonq.com",
+     "createDate": "2026-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonr.com",
+     "createDate": "2021-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.app",
+     "createDate": "2026-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.com",
+     "createDate": "2015-03-04",
+     "expiryDate": "2028-03-04",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.es",
+     "lastSeen": "2024-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.net",
+     "createDate": "2019-02-22",
+     "expiryDate": "2020-02-22",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.online",
+     "createDate": "2023-07-04",
+     "expiryDate": "2024-07-04",
+     "lastSeen": "2024-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.org",
+     "createDate": "2018-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreons.xyz",
+     "createDate": "2020-07-29",
+     "expiryDate": "2022-07-29",
+     "lastSeen": "2021-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonu.com",
+     "createDate": "2018-09-22",
+     "expiryDate": "2023-09-22",
+     "lastSeen": "2023-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreonx.com",
+     "createDate": "2021-08-22",
+     "expiryDate": "2025-08-22",
+     "lastSeen": "2025-06-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "patreonz.com",
+     "createDate": "2026-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-01-19",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 453,
+   "currentPage": 5,
+   "totalPages": 5,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "patreoo.com",
+     "createDate": "2022-04-25",
+     "expiryDate": "2024-04-25",
+     "lastSeen": "2024-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoon.com",
+     "createDate": "2018-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreopn.com",
+     "createDate": "2022-11-02",
+     "expiryDate": "2024-11-02",
+     "lastSeen": "2024-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreor.com",
+     "createDate": "2020-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreor.forum",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreos.com",
+     "createDate": "2018-05-29",
+     "expiryDate": "2026-05-29",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreot.com",
+     "createDate": "2020-09-07",
+     "expiryDate": "2026-09-07",
+     "lastSeen": "2026-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreot.ru",
+     "createDate": "2022-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreow.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2026-01-24",
+     "lastSeen": "2026-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreown.com",
+     "createDate": "2022-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreoyn.com",
+     "createDate": "2021-10-12",
+     "expiryDate": "2022-10-12",
+     "lastSeen": "2021-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrepn.com",
+     "createDate": "2017-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrepon.com",
+     "createDate": "2017-04-17",
+     "expiryDate": "2018-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrern.xyz",
+     "createDate": "2021-11-30",
+     "expiryDate": "2023-11-30",
+     "lastSeen": "2022-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreron.com",
+     "createDate": "2016-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreson.com",
+     "createDate": "2019-11-18",
+     "expiryDate": "2025-11-18",
+     "lastSeen": "2026-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreton.com",
+     "createDate": "2020-06-25",
+     "expiryDate": "2021-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patreun.com",
+     "createDate": "2025-01-10",
+     "expiryDate": "2026-01-10",
+     "lastSeen": "2026-02-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrgeon.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "patrhon.com",
+     "createDate": "2024-05-03",
+     "expiryDate": "2026-05-03",
+     "lastSeen": "2026-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrieon.com",
+     "createDate": "2017-10-19",
+     "expiryDate": "2026-10-19",
+     "lastSeen": "2025-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.app.br",
+     "createDate": "2026-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.co",
+     "createDate": "2021-12-20",
+     "expiryDate": "2023-12-20",
+     "lastSeen": "2023-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.co.kr",
+     "createDate": "2019-03-13",
+     "expiryDate": "2026-03-13",
+     "lastSeen": "2026-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.co.uk",
+     "createDate": "2025-11-24",
+     "expiryDate": "2026-11-24",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.com",
+     "createDate": "2006-01-17",
+     "expiryDate": "2028-01-17",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.com.br",
+     "createDate": "2014-06-06",
+     "expiryDate": "2026-06-06",
+     "lastSeen": "2025-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.com.co",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.fr",
+     "createDate": "2026-02-19",
+     "expiryDate": "2029-02-19",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.legal",
+     "createDate": "2025-06-25",
+     "expiryDate": "2026-06-25",
+     "lastSeen": "2025-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.net",
+     "createDate": "2022-07-27",
+     "expiryDate": "2026-07-27",
+     "lastSeen": "2025-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.online",
+     "createDate": "2025-02-13",
+     "expiryDate": "2026-02-13",
+     "lastSeen": "2026-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.org",
+     "createDate": "2024-01-25",
+     "expiryDate": "2025-01-25",
+     "lastSeen": "2025-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.ru",
+     "createDate": "2022-05-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2025-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.shop",
+     "createDate": "2025-02-13",
+     "expiryDate": "2026-02-13",
+     "lastSeen": "2025-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.site",
+     "createDate": "2025-02-13",
+     "expiryDate": "2026-02-13",
+     "lastSeen": "2026-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.store",
+     "createDate": "2023-07-26",
+     "expiryDate": "2024-07-26",
+     "lastSeen": "2023-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrion.xyz",
+     "createDate": "2023-07-14",
+     "expiryDate": "2026-07-14",
+     "lastSeen": "2025-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroen.co.za",
+     "createDate": "2021-05-23",
+     "expiryDate": "2025-05-23",
+     "lastSeen": "2025-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroeon.com",
+     "createDate": "2017-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2023-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.ai",
+     "createDate": "2026-04-05",
+     "expiryDate": "2028-04-05",
+     "lastSeen": "2026-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.cc",
+     "createDate": "2021-09-27",
+     "expiryDate": "2025-09-27",
+     "lastSeen": "2025-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.co.id",
+     "createDate": "2008-02-26",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.com",
+     "createDate": "2002-03-25",
+     "expiryDate": "2025-03-25",
+     "lastSeen": "2023-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.id",
+     "createDate": "2022-09-19",
+     "expiryDate": "2026-09-19",
+     "lastSeen": "2024-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.my.id",
+     "createDate": "2021-04-16",
+     "expiryDate": "2024-04-16",
+     "lastSeen": "2024-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.online",
+     "createDate": "2023-04-23",
+     "expiryDate": "2024-04-23",
+     "lastSeen": "2023-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.org.za",
+     "createDate": "2021-06-05",
+     "expiryDate": "2025-06-05",
+     "lastSeen": "2024-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.pink",
+     "createDate": "2021-10-22",
+     "expiryDate": "2026-10-22",
+     "lastSeen": "2025-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "patroon.site",
+     "createDate": "2025-09-25",
+     "expiryDate": "2026-09-25",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "patroon.store",
+     "createDate": "2022-03-16",
+     "expiryDate": "2024-03-16",
+     "lastSeen": "2023-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrreon.com",
+     "createDate": "2018-12-07",
+     "expiryDate": "2025-12-07",
+     "lastSeen": "2025-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "patrseon.com",
+     "createDate": "2021-08-24",
+     "expiryDate": "2022-08-24",
+     "lastSeen": "2021-08-28",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

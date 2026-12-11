@@ -1,0 +1,5058 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 1,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpOHBrYXJ0LmNvbSIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "f-lipkart.com",
+     "createDate": "2021-10-22",
+     "expiryDate": "2022-10-22",
+     "lastSeen": "2022-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "f1ipkart.com",
+     "createDate": "2024-02-02",
+     "expiryDate": "2025-02-02",
+     "lastSeen": "2025-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "f1ipkart.shop",
+     "createDate": "2026-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "falipkart.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fclipkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fdlipkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "felipkart.com",
+     "createDate": "2025-02-07",
+     "expiryDate": "2026-02-07",
+     "lastSeen": "2026-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "felipkart.in",
+     "createDate": "2025-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-08-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "fflipkart.com",
+     "createDate": "2026-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "fglipkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fhipkart.com",
+     "createDate": "2015-07-12",
+     "expiryDate": "2016-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "fhlipkart.com",
+     "createDate": "2020-05-26",
+     "expiryDate": "2021-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiipkart.co",
+     "createDate": "2021-07-01",
+     "expiryDate": "2022-07-01",
+     "lastSeen": "2022-08-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "fiipkart.com",
+     "createDate": "2024-12-18",
+     "expiryDate": "2027-12-18",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiipkart.fun",
+     "createDate": "2024-07-11",
+     "expiryDate": "2025-07-11",
+     "lastSeen": "2025-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "fiipkart.in",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiipkart.live",
+     "createDate": "2025-04-29",
+     "expiryDate": "2026-04-29",
+     "lastSeen": "2026-05-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "fiipkart.net",
+     "createDate": "2014-02-24",
+     "expiryDate": "2015-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiipkart.online",
+     "createDate": "2024-02-13",
+     "expiryDate": "2025-02-13",
+     "lastSeen": "2025-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fiipkart.shop",
+     "createDate": "2024-06-15",
+     "expiryDate": "2025-06-15",
+     "lastSeen": "2025-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "fiipkart.site",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-05-24",
+     "lastSeen": "2025-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "fiipkart.store",
+     "createDate": "2026-05-14",
+     "expiryDate": "2027-05-14",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.art",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.asia",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.club",
+     "createDate": "2020-06-10",
+     "expiryDate": "2021-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.co",
+     "createDate": "2026-07-24",
+     "expiryDate": "2027-07-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.com",
+     "createDate": "2010-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.in",
+     "createDate": "2026-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.life",
+     "createDate": "2025-01-20",
+     "expiryDate": "2026-01-20",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.link",
+     "createDate": "2025-01-08",
+     "expiryDate": "2026-01-08",
+     "lastSeen": "2026-02-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "filipkart.live",
+     "createDate": "2020-12-17",
+     "expiryDate": "2021-12-17",
+     "lastSeen": "2022-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.news",
+     "createDate": "2024-12-22",
+     "expiryDate": "2025-12-22",
+     "lastSeen": "2026-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.one",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.online",
+     "createDate": "2021-10-20",
+     "expiryDate": "2022-10-20",
+     "lastSeen": "2022-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "filipkart.run",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.shop",
+     "createDate": "2025-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.site",
+     "createDate": "2024-06-10",
+     "expiryDate": "2025-06-10",
+     "lastSeen": "2025-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.store",
+     "createDate": "2026-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.world",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filipkart.xyz",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.asia",
+     "createDate": "2026-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.biz",
+     "createDate": "2016-07-21",
+     "expiryDate": "2017-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.buzz",
+     "createDate": "2019-11-09",
+     "expiryDate": "2020-11-09",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.cloud",
+     "createDate": "2024-06-23",
+     "expiryDate": "2026-06-23",
+     "lastSeen": "2025-06-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "filpkart.club",
+     "createDate": "2020-02-07",
+     "expiryDate": "2021-02-07",
+     "lastSeen": "2020-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.co",
+     "createDate": "2024-03-12",
+     "expiryDate": "2025-03-12",
+     "lastSeen": "2025-04-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "filpkart.co.in",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.com",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.digital",
+     "createDate": "2020-05-28",
+     "expiryDate": "2022-05-28",
+     "lastSeen": "2021-05-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.guru",
+     "createDate": "2020-05-03",
+     "expiryDate": "2021-05-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.in",
+     "createDate": "2026-09-07",
+     "expiryDate": "2027-09-07",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.info",
+     "createDate": "2016-07-21",
+     "expiryDate": "2017-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.kids",
+     "createDate": "2026-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.life",
+     "createDate": "2023-09-08",
+     "expiryDate": "2024-09-08",
+     "lastSeen": "2024-11-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "filpkart.live",
+     "createDate": "2025-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.net",
+     "createDate": "2025-12-11",
+     "expiryDate": "2026-12-11",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.online",
+     "createDate": "2026-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.org",
+     "createDate": "2016-07-21",
+     "expiryDate": "2017-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.pro",
+     "createDate": "2019-08-09",
+     "expiryDate": "2021-08-09",
+     "lastSeen": "2020-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.red",
+     "createDate": "2020-02-07",
+     "expiryDate": "2021-02-07",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.sale",
+     "createDate": "2025-01-23",
+     "expiryDate": "2026-01-23",
+     "lastSeen": "2026-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.shop",
+     "createDate": "2026-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.space",
+     "createDate": "2025-07-16",
+     "expiryDate": "2026-07-16",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.store",
+     "createDate": "2025-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.today",
+     "createDate": "2019-10-04",
+     "expiryDate": "2020-10-04",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.top",
+     "createDate": "2017-02-26",
+     "expiryDate": "2021-02-26",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.vip",
+     "createDate": "2017-02-26",
+     "expiryDate": "2021-02-26",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.world",
+     "createDate": "2019-10-22",
+     "expiryDate": "2020-10-22",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "filpkart.xyz",
+     "createDate": "2025-01-27",
+     "expiryDate": "2026-01-27",
+     "lastSeen": "2026-03-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "fjipkart.com",
+     "createDate": "2014-11-15",
+     "expiryDate": "2015-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fkipkart.com",
+     "createDate": "2026-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fkipkart.in",
+     "createDate": "2022-07-28",
+     "expiryDate": "2023-07-28",
+     "lastSeen": "2023-10-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "fklipkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fl1pkart.com",
+     "createDate": "2022-05-10",
+     "expiryDate": "2023-05-10",
+     "lastSeen": "2023-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "fl1pkart.in",
+     "createDate": "2026-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "fl1pkart.xyz",
+     "createDate": "2023-11-23",
+     "expiryDate": "2024-11-23",
+     "lastSeen": "2025-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "fl8ipkart.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fl8pkart.com",
+     "createDate": "2021-06-19",
+     "expiryDate": "2022-06-19",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "fl9ipkart.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fl9pkart.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "flaipkart.com",
+     "createDate": "2023-04-27",
+     "expiryDate": "2024-04-27",
+     "lastSeen": "2024-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flapkart.com",
+     "createDate": "2026-08-29",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flapkart.in",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flapkart.online",
+     "createDate": "2024-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2025-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "flapkart.org",
+     "createDate": "2023-11-17",
+     "expiryDate": "2024-11-17",
+     "lastSeen": "2024-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flapkart.shop",
+     "createDate": "2026-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flapkart.store",
+     "createDate": "2024-01-24",
+     "expiryDate": "2026-01-24",
+     "lastSeen": "2025-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "fleipkart.com",
+     "createDate": "2020-06-15",
+     "expiryDate": "2021-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flepkart.com",
+     "createDate": "2011-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flepkart.in",
+     "createDate": "2026-08-07",
+     "expiryDate": "2027-08-07",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flepkart.shop",
+     "createDate": "2024-11-02",
+     "expiryDate": "2025-11-02",
+     "lastSeen": "2025-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flepkart.xyz",
+     "createDate": "2021-11-21",
+     "expiryDate": "2022-11-21",
+     "lastSeen": "2023-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flfipkart.com",
+     "createDate": "2019-05-21",
+     "expiryDate": "2020-05-21",
+     "lastSeen": "2019-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flgpkart.com",
+     "createDate": "2016-07-11",
+     "expiryDate": "2017-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "fli-kart.com",
+     "createDate": "2017-11-30",
+     "expiryDate": "2018-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "fli-pkart.com",
+     "createDate": "2018-08-31",
+     "expiryDate": "2019-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "fli0kart.com",
+     "createDate": "2019-06-30",
+     "expiryDate": "2022-06-30",
+     "lastSeen": "2022-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "fli0pkart.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "fli8pkart.com",
+     "createDate": "2021-07-23",
+     "expiryDate": "2022-07-23",
+     "lastSeen": "2022-07-06",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 2,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcC1rYXJ0Lm5ldCIsImN1cnJlbnRQYWdlIjoyfQ==",
+   "domains": [
+    {
+     "domainName": "fli9kart.com",
+     "createDate": "2023-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-07-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "fli9pkart.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliakart.com",
+     "createDate": "2014-08-14",
+     "expiryDate": "2015-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliakart.shop",
+     "createDate": "2024-06-05",
+     "expiryDate": "2025-06-05",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliapkart.com",
+     "createDate": "2023-07-20",
+     "expiryDate": "2024-07-20",
+     "lastSeen": "2024-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flibkart.com",
+     "createDate": "2024-10-21",
+     "expiryDate": "2025-10-21",
+     "lastSeen": "2025-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "flibkart.in",
+     "createDate": "2025-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-06-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flibkart.net",
+     "createDate": "2025-06-21",
+     "expiryDate": "2026-06-21",
+     "lastSeen": "2026-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "flibkart.online",
+     "createDate": "2025-06-21",
+     "expiryDate": "2026-06-21",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flibkart.shop",
+     "createDate": "2025-05-30",
+     "expiryDate": "2026-05-30",
+     "lastSeen": "2026-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flibkart.store",
+     "createDate": "2026-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.app",
+     "createDate": "2026-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.club",
+     "createDate": "2020-07-24",
+     "expiryDate": "2021-07-24",
+     "lastSeen": "2020-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.cn",
+     "createDate": "2023-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.co",
+     "createDate": "2026-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.co.uk",
+     "createDate": "2005-01-24",
+     "expiryDate": "2021-01-24",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.com",
+     "createDate": "2002-08-20",
+     "expiryDate": "2028-08-20",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.in",
+     "createDate": "2016-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.net",
+     "createDate": "2014-10-10",
+     "expiryDate": "2015-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.online",
+     "createDate": "2023-09-27",
+     "expiryDate": "2025-09-27",
+     "lastSeen": "2025-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.org",
+     "createDate": "2023-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.pictures",
+     "createDate": "2017-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.pk",
+     "createDate": "2025-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2025-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.ru",
+     "createDate": "2021-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flickart.shop",
+     "createDate": "2023-10-08",
+     "expiryDate": "2024-10-08",
+     "lastSeen": "2024-11-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flickart.site",
+     "createDate": "2024-08-16",
+     "expiryDate": "2025-08-16",
+     "lastSeen": "2025-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flickart.store",
+     "createDate": "2024-03-18",
+     "expiryDate": "2025-03-18",
+     "lastSeen": "2025-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flickart.us",
+     "createDate": "2015-04-10",
+     "expiryDate": "2016-04-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "flickart.xyz",
+     "createDate": "2026-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flicpkart.com",
+     "createDate": "2012-02-07",
+     "expiryDate": "2015-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flidkart.com",
+     "createDate": "2024-01-30",
+     "expiryDate": "2025-01-30",
+     "lastSeen": "2025-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flidkart.in",
+     "createDate": "2023-09-09",
+     "expiryDate": "2024-09-09",
+     "lastSeen": "2024-11-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flidkart.shop",
+     "createDate": "2024-08-04",
+     "expiryDate": "2025-08-04",
+     "lastSeen": "2024-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliekart.com",
+     "createDate": "2022-10-02",
+     "expiryDate": "2023-10-02",
+     "lastSeen": "2023-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliekart.shop",
+     "createDate": "2024-07-08",
+     "expiryDate": "2025-07-08",
+     "lastSeen": "2025-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliepkart.com",
+     "createDate": "2026-07-28",
+     "expiryDate": "2027-07-28",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliepkart.info",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliepkart.live",
+     "createDate": "2024-07-14",
+     "expiryDate": "2025-07-14",
+     "lastSeen": "2025-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliepkart.shop",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flifkart.co",
+     "createDate": "2024-12-19",
+     "expiryDate": "2025-12-19",
+     "lastSeen": "2026-02-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "flifkart.com",
+     "createDate": "2011-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flifkart.in",
+     "createDate": "2015-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flifkart.shop",
+     "createDate": "2025-07-30",
+     "expiryDate": "2026-07-30",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flifpkart.com",
+     "createDate": "2019-01-31",
+     "expiryDate": "2021-01-31",
+     "lastSeen": "2021-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "fligkart.com",
+     "createDate": "2015-10-06",
+     "expiryDate": "2016-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flihpkart.com",
+     "createDate": "2021-10-17",
+     "expiryDate": "2022-10-17",
+     "lastSeen": "2021-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliikart.com",
+     "createDate": "2024-03-01",
+     "expiryDate": "2025-03-01",
+     "lastSeen": "2025-04-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliipkart.christmas",
+     "createDate": "2023-12-16",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2025-01-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliipkart.com",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.in",
+     "createDate": "2025-08-11",
+     "expiryDate": "2026-08-11",
+     "lastSeen": "2026-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliipkart.live",
+     "createDate": "2024-05-20",
+     "expiryDate": "2025-05-20",
+     "lastSeen": "2025-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.net",
+     "createDate": "2020-02-21",
+     "expiryDate": "2021-02-21",
+     "lastSeen": "2020-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.online",
+     "createDate": "2024-05-25",
+     "expiryDate": "2026-05-25",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.shop",
+     "createDate": "2026-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.store",
+     "createDate": "2024-09-27",
+     "expiryDate": "2025-09-27",
+     "lastSeen": "2025-12-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliipkart.uno",
+     "createDate": "2020-07-13",
+     "expiryDate": "2021-07-13",
+     "lastSeen": "2020-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliipkart.xyz",
+     "createDate": "2024-01-16",
+     "expiryDate": "2026-01-16",
+     "lastSeen": "2025-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "flijkart.com",
+     "createDate": "2016-08-04",
+     "expiryDate": "2017-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flijpkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flikkart.com",
+     "createDate": "2025-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flikkart.in",
+     "createDate": "2026-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flikkart.online",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flikkart.shop",
+     "createDate": "2024-08-19",
+     "expiryDate": "2025-08-19",
+     "lastSeen": "2025-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flikkart.store",
+     "createDate": "2026-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flikkart.xyz",
+     "createDate": "2025-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flikpart.com",
+     "createDate": "2009-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flikpart.in",
+     "createDate": "2024-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2026-01-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flikpart.shop",
+     "createDate": "2023-09-26",
+     "expiryDate": "2024-09-26",
+     "lastSeen": "2024-11-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "flikpkart.com",
+     "createDate": "2011-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flilkart.com",
+     "createDate": "2024-04-26",
+     "expiryDate": "2025-04-26",
+     "lastSeen": "2025-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flilpkart.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flimkart.com",
+     "createDate": "2014-06-20",
+     "expiryDate": "2015-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flimkart.in",
+     "createDate": "2022-07-28",
+     "expiryDate": "2023-07-28",
+     "lastSeen": "2023-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "flimkart.shop",
+     "createDate": "2024-05-11",
+     "expiryDate": "2025-05-11",
+     "lastSeen": "2025-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flinkart.com",
+     "createDate": "2006-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flinkart.de",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flinkart.dk",
+     "createDate": "2022-01-31",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flinkart.se",
+     "createDate": "2010-01-13",
+     "expiryDate": "2023-01-13",
+     "lastSeen": "2022-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "flinkart.shop",
+     "createDate": "2024-05-12",
+     "expiryDate": "2025-05-12",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "fliokart.com",
+     "createDate": "2011-02-25",
+     "expiryDate": "2028-02-25",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliokart.in",
+     "createDate": "2026-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliokart.site",
+     "createDate": "2026-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliopkart.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-art.ch",
+     "createDate": "2005-07-06",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-art.co.uk",
+     "createDate": "2017-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-art.com",
+     "createDate": "2026-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-art.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-art.ru",
+     "createDate": "2020-09-15",
+     "expiryDate": "2022-10-16",
+     "lastSeen": "2022-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-kart.asia",
+     "createDate": "2015-06-20",
+     "expiryDate": "2016-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.cloud",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.club",
+     "createDate": "2022-05-27",
+     "expiryDate": "2023-05-27",
+     "lastSeen": "2023-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.co.in",
+     "createDate": "2023-06-25",
+     "expiryDate": "2024-06-25",
+     "lastSeen": "2024-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-kart.com",
+     "createDate": "2024-10-29",
+     "expiryDate": "2026-10-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-kart.eu",
+     "createDate": "2024-05-16",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.in",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.info",
+     "createDate": "2020-09-21",
+     "expiryDate": "2021-09-21",
+     "lastSeen": "2020-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.live",
+     "createDate": "2021-08-10",
+     "expiryDate": "2022-08-10",
+     "lastSeen": "2022-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.ml",
+     "lastSeen": "2023-08-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-kart.net",
+     "createDate": "2024-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 3,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcGNrYXJ0LmluZm8iLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "flip-kart.online",
+     "createDate": "2025-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-07-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip-kart.org",
+     "createDate": "2015-03-03",
+     "expiryDate": "2016-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.rest",
+     "createDate": "2026-05-30",
+     "expiryDate": "2027-05-30",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.shop",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.tech",
+     "createDate": "2017-09-27",
+     "expiryDate": "2018-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.uk",
+     "createDate": "2024-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.work",
+     "createDate": "2021-11-29",
+     "expiryDate": "2022-11-29",
+     "lastSeen": "2023-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip-kart.xyz",
+     "createDate": "2021-09-08",
+     "expiryDate": "2022-09-08",
+     "lastSeen": "2022-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip0kart.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip2art.com",
+     "createDate": "2025-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip2kart.co.in",
+     "createDate": "2025-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2026-09-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip2kart.com",
+     "createDate": "2025-07-09",
+     "expiryDate": "2026-07-09",
+     "lastSeen": "2026-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip2kart.in",
+     "createDate": "2020-11-09",
+     "expiryDate": "2022-11-09",
+     "lastSeen": "2022-08-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip2kart.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "flip4art.com",
+     "createDate": "2007-04-05",
+     "expiryDate": "2028-04-05",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flip4kart.com",
+     "createDate": "2014-10-10",
+     "expiryDate": "2015-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipaart.com",
+     "createDate": "2014-09-23",
+     "expiryDate": "2015-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipaart.live",
+     "createDate": "2025-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipakart.com",
+     "createDate": "2010-09-04",
+     "expiryDate": "2027-09-04",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipakart.in",
+     "createDate": "2020-03-01",
+     "expiryDate": "2021-03-01",
+     "lastSeen": "2020-03-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipakart.online",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipakart.shop",
+     "createDate": "2024-12-10",
+     "expiryDate": "2025-12-10",
+     "lastSeen": "2026-01-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipakrt.com",
+     "createDate": "2010-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipakrt.in",
+     "createDate": "2025-11-14",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipakrt.info",
+     "createDate": "2010-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipbart.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.6g.in",
+     "createDate": "2023-11-16",
+     "expiryDate": "2024-11-16",
+     "lastSeen": "2024-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.ae",
+     "lastSeen": "2026-08-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.africa",
+     "createDate": "2022-02-25",
+     "expiryDate": "2023-02-25",
+     "lastSeen": "2023-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.app",
+     "createDate": "2026-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.army",
+     "createDate": "2023-10-11",
+     "expiryDate": "2024-10-11",
+     "lastSeen": "2024-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.asia",
+     "createDate": "2023-01-10",
+     "expiryDate": "2024-01-10",
+     "lastSeen": "2024-03-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.at",
+     "lastSeen": "2023-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.be",
+     "createDate": "2020-05-28",
+     "lastSeen": "2025-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.beauty",
+     "createDate": "2025-07-13",
+     "expiryDate": "2026-07-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.biz",
+     "createDate": "2024-01-15",
+     "expiryDate": "2025-01-15",
+     "lastSeen": "2025-04-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.blog",
+     "createDate": "2024-06-04",
+     "expiryDate": "2025-06-04",
+     "lastSeen": "2025-07-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.bond",
+     "createDate": "2022-04-21",
+     "expiryDate": "2023-04-21",
+     "lastSeen": "2023-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.buzz",
+     "createDate": "2020-06-27",
+     "expiryDate": "2021-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.ca",
+     "createDate": "2021-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.center",
+     "createDate": "2021-12-16",
+     "expiryDate": "2022-12-16",
+     "lastSeen": "2023-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.click",
+     "createDate": "2024-05-03",
+     "expiryDate": "2025-05-03",
+     "lastSeen": "2025-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.cloud",
+     "createDate": "2025-10-03",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.cm",
+     "createDate": "2024-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.cn",
+     "createDate": "2023-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.co",
+     "createDate": "2011-10-16",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.co.in",
+     "createDate": "2012-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.co.uk",
+     "createDate": "2026-05-03",
+     "expiryDate": "2027-05-03",
+     "lastSeen": "2026-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.com",
+     "createDate": "2005-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.com.au",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.com.co",
+     "createDate": "2024-08-27",
+     "expiryDate": "2025-08-27",
+     "lastSeen": "2025-10-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.com.pk",
+     "createDate": "2025-12-12",
+     "expiryDate": "2027-12-12",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.de",
+     "createDate": "2015-05-10",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.dev",
+     "createDate": "2019-06-15",
+     "expiryDate": "2020-06-15",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.eu",
+     "lastSeen": "2026-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.eu.cc",
+     "createDate": "2026-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.food",
+     "createDate": "2026-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.fr",
+     "createDate": "2019-07-11",
+     "expiryDate": "2020-07-11",
+     "lastSeen": "2020-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.fun",
+     "createDate": "2026-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.guru",
+     "createDate": "2018-09-26",
+     "expiryDate": "2019-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.info",
+     "createDate": "2025-06-10",
+     "expiryDate": "2026-06-10",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.ink",
+     "createDate": "2025-12-03",
+     "expiryDate": "2026-12-03",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.io",
+     "createDate": "2019-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.life",
+     "createDate": "2023-02-25",
+     "expiryDate": "2024-02-25",
+     "lastSeen": "2024-05-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.link",
+     "createDate": "2022-06-13",
+     "expiryDate": "2023-06-13",
+     "lastSeen": "2023-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.live",
+     "createDate": "2025-06-11",
+     "expiryDate": "2026-06-11",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.lk",
+     "expiryDate": "2025-07-10",
+     "lastSeen": "2025-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.ltd",
+     "createDate": "2023-12-26",
+     "expiryDate": "2024-12-26",
+     "lastSeen": "2025-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.market",
+     "createDate": "2016-07-31",
+     "expiryDate": "2017-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.me",
+     "createDate": "2024-08-01",
+     "expiryDate": "2025-08-01",
+     "lastSeen": "2025-10-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.men",
+     "createDate": "2018-06-07",
+     "expiryDate": "2019-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.mobi",
+     "createDate": "2020-08-18",
+     "expiryDate": "2021-08-18",
+     "lastSeen": "2020-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.net",
+     "createDate": "2020-01-03",
+     "expiryDate": "2028-01-03",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.net.in",
+     "createDate": "2018-10-31",
+     "expiryDate": "2028-10-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.nl",
+     "createDate": "2021-10-11",
+     "lastSeen": "2022-08-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.online",
+     "createDate": "2025-12-12",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.org",
+     "createDate": "2013-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.pk",
+     "createDate": "2025-12-12",
+     "expiryDate": "2027-12-12",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.pro",
+     "createDate": "2026-06-29",
+     "expiryDate": "2027-06-29",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.review",
+     "createDate": "2017-12-11",
+     "expiryDate": "2018-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.ru",
+     "createDate": "2023-11-22",
+     "expiryDate": "2024-12-23",
+     "lastSeen": "2023-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.sale",
+     "createDate": "2020-10-20",
+     "expiryDate": "2021-10-20",
+     "lastSeen": "2020-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.se",
+     "createDate": "2019-10-14",
+     "expiryDate": "2020-10-14",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.shiksha",
+     "createDate": "2017-05-19",
+     "expiryDate": "2018-05-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.si",
+     "createDate": "2026-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.site",
+     "createDate": "2026-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.space",
+     "createDate": "2026-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.store",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.tech",
+     "createDate": "2023-05-29",
+     "expiryDate": "2024-05-29",
+     "lastSeen": "2024-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.today",
+     "createDate": "2025-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.top",
+     "createDate": "2022-11-20",
+     "expiryDate": "2025-11-20",
+     "lastSeen": "2026-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipcart.uk",
+     "createDate": "2024-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.us",
+     "createDate": "2017-11-15",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.website",
+     "createDate": "2016-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.win",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.world",
+     "createDate": "2025-07-18",
+     "expiryDate": "2026-07-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipcart.xyz",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipckart.com",
+     "createDate": "2011-06-11",
+     "expiryDate": "2026-06-11",
+     "lastSeen": "2026-08-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipckart.in",
+     "createDate": "2026-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipckart.info",
+     "createDate": "2020-01-13",
+     "expiryDate": "2021-01-13",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 4,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcGthcmF0LnNob3BwaW5nIiwiY3VycmVudFBhZ2UiOjR9",
+   "domains": [
+    {
+     "domainName": "flipckart.online",
+     "createDate": "2023-12-07",
+     "expiryDate": "2024-12-07",
+     "lastSeen": "2025-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipckart.org",
+     "createDate": "2020-01-13",
+     "expiryDate": "2021-01-13",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipckart.shop",
+     "createDate": "2026-06-26",
+     "expiryDate": "2027-06-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipckart.xyz",
+     "createDate": "2026-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.com",
+     "createDate": "2011-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.fun",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.in",
+     "createDate": "2026-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.online",
+     "createDate": "2017-07-19",
+     "expiryDate": "2018-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.shop",
+     "createDate": "2025-07-30",
+     "expiryDate": "2026-07-30",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.site",
+     "createDate": "2024-11-28",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.store",
+     "createDate": "2025-07-16",
+     "expiryDate": "2026-07-16",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdart.xyz",
+     "createDate": "2026-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdkart.com",
+     "createDate": "2015-02-21",
+     "expiryDate": "2017-02-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipdkart.shop",
+     "createDate": "2024-05-20",
+     "expiryDate": "2025-05-20",
+     "lastSeen": "2024-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipeart.com",
+     "createDate": "2021-09-30",
+     "expiryDate": "2022-09-30",
+     "lastSeen": "2021-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipeart.shop",
+     "createDate": "2024-08-07",
+     "expiryDate": "2025-08-07",
+     "lastSeen": "2025-09-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipekart.com",
+     "createDate": "2011-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipekart.net",
+     "createDate": "2015-04-10",
+     "expiryDate": "2016-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipekart.shop",
+     "createDate": "2026-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipekart.site",
+     "createDate": "2024-04-28",
+     "expiryDate": "2025-04-28",
+     "lastSeen": "2024-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipfart.com",
+     "createDate": "2011-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipfkart.cloud",
+     "createDate": "2024-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2025-06-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipfkart.com",
+     "createDate": "2024-05-02",
+     "expiryDate": "2025-05-02",
+     "lastSeen": "2025-06-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipfkart.in",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipfkart.shop",
+     "createDate": "2023-11-26",
+     "expiryDate": "2024-11-26",
+     "lastSeen": "2025-01-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipgart.com",
+     "createDate": "2023-02-20",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgart.in",
+     "createDate": "2026-04-20",
+     "expiryDate": "2027-04-20",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgart.online",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgart.shop",
+     "createDate": "2025-10-12",
+     "expiryDate": "2026-10-12",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgart.store",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgkart.com",
+     "createDate": "2015-02-03",
+     "expiryDate": "2016-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipgkart.in.net",
+     "createDate": "2025-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliphart.com",
+     "createDate": "2024-04-26",
+     "expiryDate": "2025-04-26",
+     "lastSeen": "2025-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliphkart.com",
+     "createDate": "2014-01-29",
+     "expiryDate": "2027-01-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliphkart.in",
+     "createDate": "2026-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "fliphkart.org",
+     "createDate": "2023-10-30",
+     "expiryDate": "2024-10-30",
+     "lastSeen": "2024-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipiart.com",
+     "createDate": "2023-11-29",
+     "expiryDate": "2024-11-29",
+     "lastSeen": "2023-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipikart.club",
+     "createDate": "2020-08-24",
+     "expiryDate": "2021-08-24",
+     "lastSeen": "2020-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipikart.com",
+     "createDate": "2026-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipikart.in",
+     "createDate": "2025-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipikart.live",
+     "createDate": "2025-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipikart.shop",
+     "createDate": "2025-03-21",
+     "expiryDate": "2026-03-21",
+     "lastSeen": "2026-05-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipjart.com",
+     "createDate": "2026-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipjkart.com",
+     "createDate": "2024-11-26",
+     "expiryDate": "2025-11-26",
+     "lastSeen": "2026-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipk-art.com",
+     "createDate": "2019-02-28",
+     "expiryDate": "2020-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipk0rt.com",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipk4rt.shop",
+     "createDate": "2023-05-17",
+     "expiryDate": "2024-05-17",
+     "lastSeen": "2024-07-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipka2t.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipka4rt.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipka4t.com",
+     "createDate": "2021-06-19",
+     "expiryDate": "2022-06-19",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipka5rt.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipka5t.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.club",
+     "createDate": "2019-04-02",
+     "expiryDate": "2020-04-02",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.com",
+     "createDate": "2011-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.fun",
+     "createDate": "2023-11-20",
+     "expiryDate": "2024-11-20",
+     "lastSeen": "2025-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.in",
+     "createDate": "2026-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.info",
+     "createDate": "2024-01-15",
+     "expiryDate": "2025-01-15",
+     "lastSeen": "2025-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.live",
+     "createDate": "2025-09-08",
+     "expiryDate": "2026-09-08",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.nl",
+     "createDate": "2026-09-25",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.online",
+     "createDate": "2023-06-16",
+     "expiryDate": "2024-06-16",
+     "lastSeen": "2024-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.org",
+     "createDate": "2023-07-27",
+     "expiryDate": "2024-07-27",
+     "lastSeen": "2024-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.pro",
+     "createDate": "2024-09-05",
+     "expiryDate": "2025-09-05",
+     "lastSeen": "2024-09-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.shop",
+     "createDate": "2026-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.site",
+     "createDate": "2023-10-01",
+     "expiryDate": "2024-10-01",
+     "lastSeen": "2024-11-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaart.store",
+     "createDate": "2025-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.website",
+     "createDate": "2023-10-14",
+     "expiryDate": "2024-10-14",
+     "lastSeen": "2024-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.work",
+     "createDate": "2015-06-02",
+     "expiryDate": "2016-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.world",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-05-24",
+     "lastSeen": "2025-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaart.xyz",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaat.com",
+     "createDate": "2024-05-06",
+     "expiryDate": "2025-05-06",
+     "lastSeen": "2025-07-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkacrt.com",
+     "createDate": "2020-01-30",
+     "expiryDate": "2021-01-30",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkact.com",
+     "createDate": "2013-01-25",
+     "expiryDate": "2015-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkact.in",
+     "createDate": "2024-07-17",
+     "expiryDate": "2026-07-17",
+     "lastSeen": "2026-08-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkact.live",
+     "createDate": "2020-11-29",
+     "expiryDate": "2021-11-29",
+     "lastSeen": "2020-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkadrt.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkadt.com",
+     "createDate": "2024-03-01",
+     "expiryDate": "2025-03-01",
+     "lastSeen": "2025-04-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkaert.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2027-05-30",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaet.com",
+     "createDate": "2011-04-08",
+     "expiryDate": "2026-04-08",
+     "lastSeen": "2025-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkafrt.com",
+     "createDate": "2022-04-18",
+     "expiryDate": "2023-04-18",
+     "lastSeen": "2022-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaft.com",
+     "createDate": "2024-07-19",
+     "expiryDate": "2025-07-19",
+     "lastSeen": "2024-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaft.site",
+     "createDate": "2025-08-22",
+     "expiryDate": "2027-08-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkagrt.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2024-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkagt.com",
+     "createDate": "2023-11-29",
+     "expiryDate": "2024-11-29",
+     "lastSeen": "2025-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkairt.shop",
+     "createDate": "2020-10-25",
+     "expiryDate": "2021-10-25",
+     "lastSeen": "2020-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkait.com",
+     "createDate": "2019-01-31",
+     "expiryDate": "2020-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkakt.com",
+     "createDate": "2015-07-13",
+     "expiryDate": "2016-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkant.com",
+     "createDate": "2020-09-01",
+     "expiryDate": "2021-09-01",
+     "lastSeen": "2020-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaprt.com",
+     "createDate": "2021-08-31",
+     "expiryDate": "2022-08-31",
+     "lastSeen": "2022-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaqrt.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2024-05-30",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkar-t.com",
+     "createDate": "2019-04-18",
+     "expiryDate": "2020-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkar4t.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkar5.com",
+     "createDate": "2022-05-30",
+     "expiryDate": "2025-05-30",
+     "lastSeen": "2024-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkar5t.com",
+     "createDate": "2022-01-31",
+     "expiryDate": "2023-01-31",
+     "lastSeen": "2023-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkar6.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkar6t.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2024-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkara.com",
+     "createDate": "2022-01-12",
+     "expiryDate": "2023-01-12",
+     "lastSeen": "2022-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarat.com",
+     "createDate": "2011-11-08",
+     "expiryDate": "2025-11-08",
+     "lastSeen": "2025-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarat.shop",
+     "createDate": "2024-05-25",
+     "expiryDate": "2025-05-25",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkarat.shopping",
+     "createDate": "2023-09-29",
+     "expiryDate": "2024-09-29",
+     "lastSeen": "2024-11-10",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 5,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcGthcnQuY29uc3RydWN0aW9uIiwiY3VycmVudFBhZ2UiOjV9",
+   "domains": [
+    {
+     "domainName": "flipkarct.com",
+     "createDate": "2019-12-28",
+     "expiryDate": "2020-12-28",
+     "lastSeen": "2019-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.cc",
+     "createDate": "2022-11-23",
+     "expiryDate": "2023-11-23",
+     "lastSeen": "2024-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.com",
+     "createDate": "2010-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.in",
+     "createDate": "2023-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.net",
+     "createDate": "2016-06-15",
+     "expiryDate": "2017-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.online",
+     "createDate": "2025-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2025-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.shop",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2025-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkard.xyz",
+     "createDate": "2026-07-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkare.com",
+     "createDate": "2021-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkaret.com",
+     "createDate": "2012-02-09",
+     "expiryDate": "2026-02-09",
+     "lastSeen": "2025-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarf.com",
+     "createDate": "2012-10-23",
+     "expiryDate": "2026-10-23",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarft.in",
+     "createDate": "2025-12-16",
+     "expiryDate": "2026-12-16",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkargt.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2024-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarh.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2024-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarht.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2024-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkari.in",
+     "createDate": "2022-10-31",
+     "expiryDate": "2023-10-31",
+     "lastSeen": "2023-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarit.com",
+     "createDate": "2021-03-31",
+     "expiryDate": "2022-03-31",
+     "lastSeen": "2022-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkark.in",
+     "createDate": "2024-01-24",
+     "expiryDate": "2025-01-24",
+     "lastSeen": "2024-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkarl.com",
+     "createDate": "2023-10-06",
+     "expiryDate": "2024-10-06",
+     "lastSeen": "2023-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.5g.in",
+     "createDate": "2026-03-31",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ac",
+     "createDate": "2024-10-28",
+     "expiryDate": "2025-10-28",
+     "lastSeen": "2025-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.academy",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.accountants",
+     "createDate": "2023-08-03",
+     "expiryDate": "2024-08-03",
+     "lastSeen": "2024-09-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.ae",
+     "lastSeen": "2025-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.africa",
+     "createDate": "2019-05-13",
+     "expiryDate": "2020-05-13",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.agency",
+     "createDate": "2024-09-11",
+     "expiryDate": "2025-09-11",
+     "lastSeen": "2025-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ai",
+     "createDate": "2026-08-09",
+     "expiryDate": "2028-08-09",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.app",
+     "createDate": "2018-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.aquila.it",
+     "lastSeen": "2025-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ar",
+     "createDate": "2023-01-19",
+     "expiryDate": "2025-01-19",
+     "lastSeen": "2024-07-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.asia",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.au",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.auction",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.autos",
+     "createDate": "2025-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.baby",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.bar",
+     "createDate": "2025-11-26",
+     "expiryDate": "2026-11-26",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.be",
+     "createDate": "2017-03-21",
+     "lastSeen": "2024-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.beauty",
+     "createDate": "2026-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.best",
+     "createDate": "2026-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.bet",
+     "createDate": "2023-03-25",
+     "expiryDate": "2024-03-25",
+     "lastSeen": "2023-03-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.bingo",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.bio",
+     "createDate": "2025-03-14",
+     "expiryDate": "2026-03-14",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.biz",
+     "createDate": "2009-12-31",
+     "expiryDate": "2027-12-30",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.black",
+     "createDate": "2026-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.blog",
+     "createDate": "2023-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.boats",
+     "createDate": "2026-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.bond",
+     "createDate": "2021-12-18",
+     "expiryDate": "2022-12-18",
+     "lastSeen": "2023-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.boutique",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.build",
+     "createDate": "2026-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.builders",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.business",
+     "createDate": "2025-12-16",
+     "expiryDate": "2026-12-16",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.buzz",
+     "createDate": "2021-08-28",
+     "expiryDate": "2022-08-28",
+     "lastSeen": "2022-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ca",
+     "createDate": "2017-12-22",
+     "expiryDate": "2026-12-22",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cafe",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-05-14",
+     "lastSeen": "2025-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cam",
+     "createDate": "2026-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.camp",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.capital",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.care",
+     "createDate": "2020-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.careers",
+     "createDate": "2015-12-14",
+     "expiryDate": "2027-12-14",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.casa",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cash",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cat",
+     "createDate": "2019-05-13",
+     "expiryDate": "2020-05-13",
+     "lastSeen": "2019-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cc",
+     "createDate": "2026-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.center",
+     "createDate": "2023-11-22",
+     "expiryDate": "2024-11-22",
+     "lastSeen": "2024-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ceo",
+     "createDate": "2026-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ch",
+     "lastSeen": "2024-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.chat",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cheap",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.christmas",
+     "createDate": "2025-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.city",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.click",
+     "createDate": "2023-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.clothing",
+     "createDate": "2020-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cloud",
+     "createDate": "2019-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.club",
+     "createDate": "2024-01-05",
+     "expiryDate": "2028-01-05",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cm",
+     "createDate": "2011-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cn",
+     "createDate": "2016-05-31",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co",
+     "createDate": "2010-07-20",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co.com",
+     "createDate": "2025-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co.in",
+     "createDate": "2011-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co.nz",
+     "createDate": "2025-08-07",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co.uk",
+     "createDate": "2026-08-10",
+     "expiryDate": "2027-08-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.co.za",
+     "createDate": "2025-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.codes",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.college",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com",
+     "createDate": "2026-11-27",
+     "expiryDate": "2028-06-03",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.ar",
+     "createDate": "2023-01-19",
+     "expiryDate": "2025-01-19",
+     "lastSeen": "2024-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.com.au",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.bd",
+     "createDate": "2025-12-04",
+     "expiryDate": "2035-12-03",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.br",
+     "createDate": "2026-11-19",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.cn",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.co",
+     "createDate": "2025-01-14",
+     "expiryDate": "2026-01-14",
+     "lastSeen": "2026-03-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.com.de",
+     "createDate": "2024-09-10",
+     "expiryDate": "2026-09-10",
+     "lastSeen": "2025-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.in",
+     "createDate": "2021-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.mx",
+     "createDate": "2021-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.my",
+     "createDate": "2025-08-29",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.np",
+     "createDate": "2025-07-10",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.pl",
+     "createDate": "2026-03-31",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.com.tr",
+     "createDate": "2026-12-07",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.company",
+     "createDate": "2022-07-28",
+     "expiryDate": "2023-07-28",
+     "lastSeen": "2023-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.construction",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 6,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcGthcnQubWFya2V0IiwiY3VycmVudFBhZ2UiOjZ9",
+   "domains": [
+    {
+     "domainName": "flipkart.contact",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cool",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-05-14",
+     "lastSeen": "2025-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.coupons",
+     "createDate": "2019-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.courses",
+     "createDate": "2021-04-12",
+     "expiryDate": "2022-04-12",
+     "lastSeen": "2022-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.credit",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cricket",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.cv",
+     "createDate": "2026-02-08",
+     "expiryDate": "2027-02-08",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.cz",
+     "createDate": "2024-04-27",
+     "expiryDate": "2026-04-27",
+     "lastSeen": "2026-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.day",
+     "createDate": "2025-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.deal",
+     "createDate": "2026-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.deals",
+     "createDate": "2025-09-01",
+     "expiryDate": "2026-09-01",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.delivery",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.desi",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.design",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.dev",
+     "createDate": "2026-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.digital",
+     "createDate": "2025-01-01",
+     "expiryDate": "2026-01-01",
+     "lastSeen": "2026-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.directory",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.discount",
+     "createDate": "2023-07-20",
+     "expiryDate": "2024-07-20",
+     "lastSeen": "2024-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.dk",
+     "createDate": "2019-05-13",
+     "expiryDate": "2020-05-31",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.edu.pl",
+     "createDate": "2025-10-11",
+     "expiryDate": "2026-11-10",
+     "lastSeen": "2026-10-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.education",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.email",
+     "createDate": "2024-06-10",
+     "expiryDate": "2025-06-10",
+     "lastSeen": "2025-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.engineer",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.engineering",
+     "createDate": "2024-05-28",
+     "expiryDate": "2025-05-28",
+     "lastSeen": "2025-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.es",
+     "createDate": "2014-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.eu",
+     "createDate": "2018-08-08",
+     "lastSeen": "2026-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.events",
+     "createDate": "2020-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.exchange",
+     "createDate": "2025-12-21",
+     "expiryDate": "2027-12-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.expert",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.express",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.fashion",
+     "createDate": "2020-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.feedback",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.finance",
+     "createDate": "2025-11-19",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.firm.in",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.fit",
+     "createDate": "2025-09-20",
+     "expiryDate": "2026-09-20",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.florist",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.food",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.forsale",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.forum",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2025-01-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.foundation",
+     "createDate": "2024-10-19",
+     "expiryDate": "2025-10-19",
+     "lastSeen": "2025-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.fr",
+     "createDate": "2016-03-30",
+     "expiryDate": "2027-04-05",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.fun",
+     "createDate": "2026-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.furniture",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.fyi",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-11-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.games",
+     "createDate": "2024-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2025-07-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.ge",
+     "createDate": "2026-08-10",
+     "expiryDate": "2027-08-11",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.gen.in",
+     "createDate": "2026-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.gift",
+     "createDate": "2021-04-07",
+     "expiryDate": "2022-04-07",
+     "lastSeen": "2022-05-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.gifts",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.global",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.gold",
+     "createDate": "2025-07-25",
+     "expiryDate": "2026-07-25",
+     "lastSeen": "2026-09-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.golf",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.gripe",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.group",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.guru",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.hair",
+     "createDate": "2025-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.health",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.healthcare",
+     "createDate": "2019-07-14",
+     "expiryDate": "2020-07-14",
+     "lastSeen": "2020-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.help",
+     "createDate": "2026-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.hk",
+     "createDate": "2021-08-11",
+     "expiryDate": "2025-08-11",
+     "lastSeen": "2025-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.hockey",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.homes",
+     "createDate": "2026-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.house",
+     "createDate": "2018-06-30",
+     "expiryDate": "2019-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.hu",
+     "createDate": "2020-05-11",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.id",
+     "createDate": "2026-11-04",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.im",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.in",
+     "createDate": "2007-09-25",
+     "expiryDate": "2028-09-25",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.in.net",
+     "createDate": "2025-12-27",
+     "expiryDate": "2026-12-27",
+     "lastSeen": "2026-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ind.in",
+     "createDate": "2023-03-22",
+     "expiryDate": "2024-03-22",
+     "lastSeen": "2024-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.industries",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.info",
+     "createDate": "2023-11-03",
+     "expiryDate": "2026-11-03",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ing",
+     "createDate": "2023-12-06",
+     "expiryDate": "2024-12-06",
+     "lastSeen": "2025-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ink",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.institute",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.international",
+     "createDate": "2024-09-21",
+     "expiryDate": "2025-09-21",
+     "lastSeen": "2025-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.io",
+     "createDate": "2014-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ir",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.irish",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.ist",
+     "createDate": "2026-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.it",
+     "createDate": "2012-10-18",
+     "expiryDate": "2027-05-12",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.jobs",
+     "createDate": "2015-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.jp",
+     "createDate": "2016-04-01",
+     "expiryDate": "2026-05-31",
+     "lastSeen": "2026-05-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.kaufen",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.kim",
+     "createDate": "2018-05-02",
+     "expiryDate": "2019-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.kr",
+     "createDate": "2024-09-07",
+     "expiryDate": "2027-09-07",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.kz",
+     "createDate": "2022-02-05",
+     "lastSeen": "2024-03-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.la",
+     "createDate": "2023-12-04",
+     "expiryDate": "2024-12-04",
+     "lastSeen": "2025-01-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.land",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.lat",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.life",
+     "createDate": "2025-04-24",
+     "expiryDate": "2026-04-24",
+     "lastSeen": "2026-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.link",
+     "createDate": "2020-11-10",
+     "expiryDate": "2021-11-10",
+     "lastSeen": "2020-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.live",
+     "createDate": "2024-11-18",
+     "expiryDate": "2025-11-18",
+     "lastSeen": "2026-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.lk",
+     "expiryDate": "2026-10-24",
+     "lastSeen": "2026-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.lol",
+     "createDate": "2026-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.love",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.lt",
+     "createDate": "2026-10-08",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ltd",
+     "createDate": "2025-01-18",
+     "expiryDate": "2026-01-18",
+     "lastSeen": "2026-01-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.makeup",
+     "createDate": "2025-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.market",
+     "createDate": "2017-03-17",
+     "expiryDate": "2018-03-17",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 7,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZmxpcGthcnQudHJhZGluZyIsImN1cnJlbnRQYWdlIjo3fQ==",
+   "domains": [
+    {
+     "domainName": "flipkart.marketing",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.markets",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.me",
+     "createDate": "2026-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.media",
+     "createDate": "2026-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.mobi",
+     "createDate": "2011-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.moe",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.mom",
+     "createDate": "2016-05-03",
+     "expiryDate": "2027-05-03",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.money",
+     "createDate": "2026-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.monster",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.motorcycles",
+     "createDate": "2026-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.mx",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.my",
+     "createDate": "2023-07-27",
+     "expiryDate": "2028-07-27",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.my.id",
+     "createDate": "2026-09-20",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.nagoya",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.net",
+     "createDate": "2007-09-25",
+     "expiryDate": "2028-09-25",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.net.cn",
+     "createDate": "2026-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.net.in",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2026-11-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.network",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.news",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ninja",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.nl",
+     "createDate": "2026-05-01",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.no",
+     "createDate": "2015-10-10",
+     "lastSeen": "2023-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.now",
+     "createDate": "2026-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.nu",
+     "createDate": "2019-01-21",
+     "expiryDate": "2027-01-21",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.observer",
+     "createDate": "2023-11-12",
+     "expiryDate": "2024-11-12",
+     "lastSeen": "2024-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.one",
+     "createDate": "2025-02-19",
+     "expiryDate": "2026-02-19",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.onl",
+     "createDate": "2023-12-30",
+     "expiryDate": "2024-12-30",
+     "lastSeen": "2025-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.org",
+     "createDate": "2009-12-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.org.in",
+     "createDate": "2024-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.org.uk",
+     "createDate": "2022-11-06",
+     "expiryDate": "2024-11-06",
+     "lastSeen": "2024-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.page",
+     "createDate": "2025-09-10",
+     "expiryDate": "2026-09-10",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pages.dev",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.partners",
+     "createDate": "2025-02-24",
+     "expiryDate": "2026-02-24",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.party",
+     "createDate": "2025-04-10",
+     "expiryDate": "2026-04-10",
+     "lastSeen": "2026-05-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.pet",
+     "createDate": "2024-12-18",
+     "expiryDate": "2025-12-18",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.photography",
+     "createDate": "2024-02-15",
+     "expiryDate": "2025-02-15",
+     "lastSeen": "2025-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pics",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pink",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.pk",
+     "createDate": "2026-01-27",
+     "expiryDate": "2028-01-27",
+     "lastSeen": "2026-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pl",
+     "createDate": "2026-01-10",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.plumbing",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.plus",
+     "createDate": "2021-03-15",
+     "expiryDate": "2025-03-15",
+     "lastSeen": "2025-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pro",
+     "createDate": "2025-09-27",
+     "expiryDate": "2027-09-27",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.promo",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.properties",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.pt",
+     "createDate": "2025-01-02",
+     "expiryDate": "2026-01-02",
+     "lastSeen": "2026-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.qpon",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.quest",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.red",
+     "createDate": "2017-04-11",
+     "expiryDate": "2018-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.ren",
+     "createDate": "2015-08-10",
+     "expiryDate": "2016-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.rent",
+     "createDate": "2026-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.rentals",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.repair",
+     "createDate": "2024-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.report",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.rest",
+     "createDate": "2025-12-04",
+     "expiryDate": "2026-12-04",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.rocks",
+     "createDate": "2017-11-24",
+     "expiryDate": "2018-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.rodeo",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.rs",
+     "createDate": "2023-04-28",
+     "expiryDate": "2025-04-28",
+     "lastSeen": "2025-04-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.rsvp",
+     "createDate": "2023-08-18",
+     "expiryDate": "2024-08-18",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.ru",
+     "createDate": "2011-11-22",
+     "expiryDate": "2026-12-23",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.run",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.sale",
+     "createDate": "2025-02-07",
+     "expiryDate": "2026-02-07",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.school",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.science",
+     "createDate": "2018-01-14",
+     "expiryDate": "2019-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.se",
+     "createDate": "2024-05-29",
+     "expiryDate": "2025-05-29",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.services",
+     "createDate": "2016-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.sexy",
+     "createDate": "2017-08-15",
+     "expiryDate": "2022-08-15",
+     "lastSeen": "2022-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.sg",
+     "createDate": "2015-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.shoes",
+     "createDate": "2020-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.shop",
+     "createDate": "2020-03-02",
+     "expiryDate": "2021-03-02",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.shopping",
+     "createDate": "2016-09-28",
+     "expiryDate": "2025-09-28",
+     "lastSeen": "2025-12-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.si",
+     "createDate": "2026-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.singles",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.skin",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.social",
+     "createDate": "2026-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.solar",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.solutions",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2026-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.studio",
+     "createDate": "2025-01-01",
+     "expiryDate": "2026-01-01",
+     "lastSeen": "2026-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.study",
+     "createDate": "2021-04-10",
+     "expiryDate": "2022-04-10",
+     "lastSeen": "2022-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.style",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.sucks",
+     "createDate": "2020-12-11",
+     "expiryDate": "2021-12-11",
+     "lastSeen": "2020-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.support",
+     "createDate": "2025-04-18",
+     "expiryDate": "2026-04-18",
+     "lastSeen": "2026-05-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.surf",
+     "createDate": "2021-04-12",
+     "expiryDate": "2022-04-12",
+     "lastSeen": "2022-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.systems",
+     "createDate": "2020-08-28",
+     "expiryDate": "2021-08-28",
+     "lastSeen": "2020-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tattoo",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.taxi",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.team",
+     "createDate": "2025-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tech",
+     "createDate": "2018-06-14",
+     "expiryDate": "2028-06-14",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.technology",
+     "createDate": "2020-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tel",
+     "createDate": "2022-04-22",
+     "expiryDate": "2023-04-22",
+     "lastSeen": "2023-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tips",
+     "createDate": "2014-05-21",
+     "expiryDate": "2022-05-21",
+     "lastSeen": "2022-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.to",
+     "createDate": "2023-08-21",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.today",
+     "createDate": "2025-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tokyo",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tools",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.top",
+     "createDate": "2025-01-30",
+     "expiryDate": "2026-01-30",
+     "lastSeen": "2026-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.tours",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.toys",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.trade",
+     "createDate": "2020-10-01",
+     "expiryDate": "2026-10-01",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.trading",
+     "createDate": "2019-03-10",
+     "expiryDate": "2020-03-10",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 725,
+   "currentPage": 8,
+   "totalPages": 8,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "flipkart.travel",
+     "createDate": "2024-09-22",
+     "expiryDate": "2025-09-22",
+     "lastSeen": "2025-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tv",
+     "createDate": "2026-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.tw",
+     "createDate": "2026-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.uk",
+     "createDate": "2018-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.uk.com",
+     "createDate": "2025-08-27",
+     "expiryDate": "2026-08-27",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.us",
+     "createDate": "2024-01-19",
+     "expiryDate": "2026-01-19",
+     "lastSeen": "2026-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.video",
+     "createDate": "2018-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.vin",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.vip",
+     "createDate": "2020-12-24",
+     "expiryDate": "2023-12-24",
+     "lastSeen": "2024-01-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.voyage",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.wang",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.wiki",
+     "createDate": "2024-10-06",
+     "expiryDate": "2025-10-06",
+     "lastSeen": "2025-12-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.wine",
+     "createDate": "2018-05-31",
+     "expiryDate": "2019-05-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.work",
+     "createDate": "2025-09-20",
+     "expiryDate": "2026-09-20",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.works",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.world",
+     "createDate": "2019-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.wtf",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.xin",
+     "createDate": "2016-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.xn--3ds443g",
+     "createDate": "2014-05-06",
+     "expiryDate": "2020-05-06",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.xn--5tzm5g",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.xyz",
+     "createDate": "2025-10-26",
+     "expiryDate": "2026-10-26",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.yachts",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "flipkart.zip",
+     "createDate": "2023-05-10",
+     "expiryDate": "2025-05-10",
+     "lastSeen": "2025-06-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.zone",
+     "createDate": "2025-01-01",
+     "expiryDate": "2026-01-01",
+     "lastSeen": "2026-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "flipkart.zone.id",
+     "isDropped": true
+    }
+   ]
+  }
+ }
+]

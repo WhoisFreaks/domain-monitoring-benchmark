@@ -1,0 +1,4332 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 1,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGlieTM2MC5jb20iLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "l3fy360.asia",
+     "createDate": "2026-03-02",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "labe360.com",
+     "createDate": "2026-05-10",
+     "expiryDate": "2027-05-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lace360.com",
+     "createDate": "2007-04-11",
+     "expiryDate": "2028-04-11",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "lace360.net",
+     "createDate": "2024-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "lace360.org",
+     "createDate": "2026-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lafa360.com",
+     "createDate": "2026-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "lafb360.com",
+     "createDate": "2012-04-27",
+     "expiryDate": "2015-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lafb360.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "lafb360.org",
+     "createDate": "2012-04-27",
+     "expiryDate": "2015-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lafei360.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "lafei60.com",
+     "createDate": "2018-03-27",
+     "expiryDate": "2019-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "laft360.com",
+     "createDate": "2020-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "laft360.com.co",
+     "createDate": "2021-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "laif360.com",
+     "createDate": "2025-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "laifu360.com",
+     "createDate": "2013-04-18",
+     "expiryDate": "2014-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "laike360.cn",
+     "createDate": "2019-03-12",
+     "expiryDate": "2031-03-12",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "laike360.com",
+     "createDate": "2019-03-12",
+     "expiryDate": "2026-03-12",
+     "lastSeen": "2026-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "laile360.cn",
+     "createDate": "2024-08-23",
+     "expiryDate": "2025-08-23",
+     "lastSeen": "2025-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "laile360.com",
+     "createDate": "2026-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "laixe360.com",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "laixe360.info.vn",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "laixe360.net",
+     "createDate": "2026-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "laje360.com",
+     "createDate": "2025-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lake360.ca",
+     "createDate": "2024-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2025-01-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "lake360.co.uk",
+     "createDate": "2022-08-29",
+     "expiryDate": "2024-08-29",
+     "lastSeen": "2024-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "lake360.com",
+     "createDate": "2004-06-17",
+     "expiryDate": "2035-06-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lake360.xyz",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lame360.com",
+     "createDate": "2018-10-03",
+     "expiryDate": "2021-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "lane360.com",
+     "createDate": "2006-07-18",
+     "expiryDate": "2035-07-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "late360.com",
+     "createDate": "2016-09-10",
+     "expiryDate": "2024-09-10",
+     "lastSeen": "2024-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "late360.top",
+     "createDate": "2019-10-09",
+     "expiryDate": "2020-10-09",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "late360.xyz",
+     "createDate": "2021-12-24",
+     "expiryDate": "2022-12-24",
+     "lastSeen": "2023-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "laxe360.fr",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "lbfz360.com",
+     "createDate": "2016-02-02",
+     "expiryDate": "2017-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "lcfk360.com",
+     "createDate": "2026-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "ldfd360.com",
+     "createDate": "2025-05-27",
+     "expiryDate": "2026-05-27",
+     "lastSeen": "2026-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "ldie360.com",
+     "createDate": "2014-01-07",
+     "expiryDate": "2015-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "lebe360.com",
+     "createDate": "2021-03-14",
+     "expiryDate": "2024-03-14",
+     "lastSeen": "2024-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "lede360.com",
+     "createDate": "2015-12-09",
+     "expiryDate": "2016-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "leef360.nl",
+     "createDate": "2014-09-16",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lefa360.autos",
+     "createDate": "2023-01-05",
+     "expiryDate": "2025-01-05",
+     "lastSeen": "2024-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "lefa360.com",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "lefei360.com",
+     "createDate": "2026-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "left360.com",
+     "createDate": "2005-07-20",
+     "expiryDate": "2035-07-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "left360.xyz",
+     "createDate": "2025-07-19",
+     "expiryDate": "2026-07-19",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "lefu360.cn",
+     "createDate": "2025-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lefu360.com",
+     "createDate": "2014-06-06",
+     "expiryDate": "2024-06-06",
+     "lastSeen": "2024-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "lehe360.com",
+     "createDate": "2025-10-30",
+     "expiryDate": "2028-10-30",
+     "lastSeen": "2026-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "leif360.com",
+     "createDate": "2016-11-11",
+     "expiryDate": "2026-11-11",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "leite360.app",
+     "createDate": "2024-08-22",
+     "expiryDate": "2025-08-22",
+     "lastSeen": "2025-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "leite360.com",
+     "createDate": "2025-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "leite360.com.br",
+     "createDate": "2024-12-27",
+     "expiryDate": "2027-12-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "leiye360.top",
+     "createDate": "2016-03-18",
+     "expiryDate": "2017-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "leke360.com",
+     "createDate": "2026-11-08",
+     "expiryDate": "2027-11-08",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "leke360.net",
+     "createDate": "2017-02-23",
+     "expiryDate": "2018-02-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "lele360.cn",
+     "createDate": "2019-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "lele360.com",
+     "createDate": "2011-09-29",
+     "expiryDate": "2027-09-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "lele360.com.cn",
+     "createDate": "2024-03-25",
+     "expiryDate": "2026-03-25",
+     "lastSeen": "2025-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "lelife360.com",
+     "createDate": "2014-07-14",
+     "expiryDate": "2017-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "leme360.app.br",
+     "createDate": "2025-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "leme360.com.br",
+     "createDate": "2024-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "leme360.net.br",
+     "createDate": "2025-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "leme360.tec.br",
+     "createDate": "2025-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "lete360.club",
+     "createDate": "2020-02-22",
+     "expiryDate": "2021-02-22",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "leve360.com",
+     "createDate": "2024-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "leye360.com",
+     "createDate": "2020-09-04",
+     "expiryDate": "2021-09-04",
+     "lastSeen": "2020-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "leze360.com",
+     "createDate": "2021-05-03",
+     "expiryDate": "2022-05-03",
+     "lastSeen": "2021-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "leze360.vip",
+     "createDate": "2021-05-04",
+     "expiryDate": "2022-05-04",
+     "lastSeen": "2022-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "lfe360.cn",
+     "createDate": "2026-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lfe360.com",
+     "createDate": "2019-10-24",
+     "expiryDate": "2023-10-24",
+     "lastSeen": "2023-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "lfire360.com",
+     "createDate": "2013-04-13",
+     "expiryDate": "2014-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "lgfx360.com",
+     "createDate": "2022-09-11",
+     "expiryDate": "2023-09-11",
+     "lastSeen": "2023-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lhre360.com",
+     "createDate": "2020-09-22",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "liah360.com",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.cn",
+     "createDate": "2026-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.com",
+     "createDate": "2011-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.net",
+     "createDate": "2017-12-28",
+     "expiryDate": "2026-12-28",
+     "lastSeen": "2026-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.site",
+     "createDate": "2018-03-24",
+     "expiryDate": "2019-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.tech",
+     "createDate": "2018-03-24",
+     "expiryDate": "2019-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lian360.top",
+     "createDate": "2019-09-03",
+     "expiryDate": "2020-09-03",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "liao360.cn",
+     "createDate": "2019-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "liao360.com",
+     "createDate": "2026-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "liao360.net",
+     "createDate": "2015-10-28",
+     "expiryDate": "2016-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "liao360.vip",
+     "createDate": "2019-07-09",
+     "expiryDate": "2020-07-09",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "liao360.xyz",
+     "createDate": "2017-03-13",
+     "expiryDate": "2018-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "liar360.com",
+     "createDate": "2023-01-13",
+     "expiryDate": "2024-01-13",
+     "lastSeen": "2023-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "liba360.cn",
+     "createDate": "2018-05-15",
+     "expiryDate": "2026-05-15",
+     "lastSeen": "2026-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "liba360.com",
+     "createDate": "2018-05-14",
+     "expiryDate": "2024-05-14",
+     "lastSeen": "2022-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "libel360.com",
+     "createDate": "2024-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "liber360.com",
+     "createDate": "2022-01-05",
+     "expiryDate": "2023-01-05",
+     "lastSeen": "2022-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "liber360.in",
+     "createDate": "2024-06-22",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2025-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "liber360.it",
+     "createDate": "2025-03-20",
+     "expiryDate": "2027-03-20",
+     "lastSeen": "2026-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "libo360.com",
+     "createDate": "2017-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2026-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "libo360.de",
+     "lastSeen": "2024-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "libre360.com",
+     "createDate": "2026-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "libs360.cn",
+     "createDate": "2014-11-10",
+     "expiryDate": "2024-11-10",
+     "lastSeen": "2023-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "libs360.com",
+     "createDate": "2014-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "libs360.com.cn",
+     "createDate": "2014-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "libs360.net",
+     "createDate": "2014-11-09",
+     "expiryDate": "2024-11-09",
+     "lastSeen": "2023-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "liby360.com",
+     "createDate": "2018-11-07",
+     "expiryDate": "2019-11-07",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 2,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGlmZTM2MC5iaW8iLCJjdXJyZW50UGFnZSI6Mn0=",
+   "domains": [
+    {
+     "domainName": "lic-360.com",
+     "createDate": "2024-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "lice360.com",
+     "lastSeen": "2021-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "licey60.ru",
+     "createDate": "2010-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "lico360.store",
+     "createDate": "2026-08-24",
+     "expiryDate": "2027-08-24",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lida360.com",
+     "createDate": "2008-06-17",
+     "expiryDate": "2031-06-17",
+     "lastSeen": "2025-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "lida360.net",
+     "createDate": "2008-06-17",
+     "expiryDate": "2026-06-17",
+     "lastSeen": "2025-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "lide365.cn",
+     "createDate": "2018-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "lide365.com",
+     "createDate": "2009-07-02",
+     "expiryDate": "2028-07-02",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "lide365.net",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2023-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "lideo360.fr",
+     "createDate": "2020-02-20",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.coach",
+     "createDate": "2021-08-22",
+     "expiryDate": "2022-08-22",
+     "lastSeen": "2022-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.com",
+     "createDate": "2022-11-11",
+     "expiryDate": "2026-11-11",
+     "lastSeen": "2025-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.com.br",
+     "createDate": "2019-10-12",
+     "expiryDate": "2026-10-12",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.com.mx",
+     "createDate": "2025-07-20",
+     "expiryDate": "2026-07-20",
+     "lastSeen": "2025-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.net",
+     "createDate": "2023-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.net.br",
+     "createDate": "2018-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.online",
+     "createDate": "2024-03-21",
+     "expiryDate": "2026-03-21",
+     "lastSeen": "2025-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.org",
+     "createDate": "2023-12-28",
+     "expiryDate": "2024-12-28",
+     "lastSeen": "2024-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider360.site",
+     "createDate": "2024-08-20",
+     "expiryDate": "2026-08-20",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "lider60.ru",
+     "createDate": "2023-07-10",
+     "expiryDate": "2027-08-10",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lidl360.com",
+     "createDate": "2026-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "lido360.cn",
+     "createDate": "2009-11-20",
+     "expiryDate": "2020-11-20",
+     "lastSeen": "2020-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lido360.com",
+     "createDate": "2009-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "lido360.xyz",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2026-10-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "lie360.com",
+     "createDate": "2016-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2025-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "liee360.com",
+     "createDate": "2018-03-16",
+     "expiryDate": "2019-03-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "liege360.app",
+     "createDate": "2024-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2024-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "liege360.com",
+     "createDate": "2019-04-11",
+     "expiryDate": "2022-04-11",
+     "lastSeen": "2022-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "liege360.online",
+     "createDate": "2023-01-29",
+     "expiryDate": "2025-01-29",
+     "lastSeen": "2024-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "liege360.org",
+     "createDate": "2019-07-22",
+     "expiryDate": "2023-07-22",
+     "lastSeen": "2022-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lif360.com",
+     "createDate": "2024-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifa360.com",
+     "createDate": "2024-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifd360.com",
+     "createDate": "2017-08-03",
+     "expiryDate": "2018-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.cn",
+     "createDate": "2025-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.com",
+     "createDate": "2025-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.ir",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.mx",
+     "createDate": "2024-10-21",
+     "expiryDate": "2025-10-21",
+     "lastSeen": "2025-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "life-360.net",
+     "createDate": "2023-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.org",
+     "createDate": "2022-06-15",
+     "expiryDate": "2024-06-15",
+     "lastSeen": "2024-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "life-360.ro",
+     "createDate": "2025-09-16",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "life-360.ru",
+     "createDate": "2022-08-25",
+     "expiryDate": "2023-09-26",
+     "lastSeen": "2023-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "life-360.us",
+     "createDate": "2026-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life060.club",
+     "createDate": "2020-02-28",
+     "expiryDate": "2021-02-28",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life160.cn",
+     "createDate": "2026-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life160.com",
+     "createDate": "2020-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life160.com.cn",
+     "createDate": "2024-09-01",
+     "expiryDate": "2025-09-01",
+     "lastSeen": "2025-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life160.hu",
+     "createDate": "2019-05-20",
+     "lastSeen": "2021-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "life160.net",
+     "createDate": "2023-09-18",
+     "expiryDate": "2024-09-18",
+     "lastSeen": "2024-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "life160.org",
+     "createDate": "2005-07-28",
+     "expiryDate": "2014-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life260.com",
+     "createDate": "2014-11-18",
+     "expiryDate": "2015-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3-0.ch",
+     "createDate": "2026-05-22",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3-0.com",
+     "createDate": "2026-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3-0.fr",
+     "createDate": "2026-01-13",
+     "expiryDate": "2029-01-13",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3-0.net",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3-0.nl",
+     "createDate": "2025-04-29",
+     "expiryDate": "2026-06-07",
+     "lastSeen": "2026-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "life3-0.org",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.com",
+     "createDate": "2016-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.com.br",
+     "createDate": "2022-08-29",
+     "expiryDate": "2025-08-29",
+     "lastSeen": "2023-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "life30.fit",
+     "createDate": "2019-10-29",
+     "expiryDate": "2022-10-29",
+     "lastSeen": "2022-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.info",
+     "createDate": "2018-05-04",
+     "expiryDate": "2022-05-04",
+     "lastSeen": "2022-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.io",
+     "createDate": "2025-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.lat",
+     "createDate": "2026-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.life",
+     "createDate": "2026-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.love",
+     "createDate": "2024-09-29",
+     "expiryDate": "2025-09-29",
+     "lastSeen": "2025-11-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "life30.net",
+     "createDate": "2019-08-12",
+     "expiryDate": "2020-08-12",
+     "lastSeen": "2019-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.nl",
+     "createDate": "2020-06-23",
+     "expiryDate": "2026-08-01",
+     "lastSeen": "2026-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "life30.ru",
+     "createDate": "2023-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.vn",
+     "createDate": "2018-08-10",
+     "expiryDate": "2027-08-10",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life30.xyz",
+     "createDate": "2024-04-18",
+     "expiryDate": "2025-04-18",
+     "lastSeen": "2025-06-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "life300.cn",
+     "createDate": "2005-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life300.com",
+     "createDate": "2005-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life300.net",
+     "createDate": "2005-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life306.com",
+     "createDate": "2024-07-25",
+     "expiryDate": "2025-07-25",
+     "lastSeen": "2024-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "life310.cn",
+     "createDate": "2025-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life310.com",
+     "createDate": "2021-04-17",
+     "expiryDate": "2023-04-17",
+     "lastSeen": "2023-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life320.com",
+     "createDate": "2019-06-23",
+     "expiryDate": "2020-06-23",
+     "lastSeen": "2019-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life320.net",
+     "createDate": "2019-06-18",
+     "expiryDate": "2020-06-18",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "life320.org",
+     "createDate": "2019-06-18",
+     "expiryDate": "2020-06-18",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life330.com",
+     "createDate": "2023-03-01",
+     "expiryDate": "2024-03-01",
+     "lastSeen": "2024-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life330.top",
+     "createDate": "2019-10-09",
+     "expiryDate": "2020-10-09",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life340.com",
+     "createDate": "2021-10-17",
+     "expiryDate": "2024-10-17",
+     "lastSeen": "2024-11-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "life350.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "life350.net",
+     "createDate": "2012-12-27",
+     "expiryDate": "2022-12-27",
+     "lastSeen": "2023-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life36.com",
+     "createDate": "2009-11-24",
+     "expiryDate": "2026-11-24",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life36.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "life36.online",
+     "createDate": "2024-10-18",
+     "expiryDate": "2025-10-18",
+     "lastSeen": "2025-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "life36.ru",
+     "createDate": "2024-10-18",
+     "expiryDate": "2025-11-18",
+     "lastSeen": "2024-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.academy",
+     "createDate": "2024-01-26",
+     "expiryDate": "2027-01-26",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ae",
+     "lastSeen": "2025-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.africa",
+     "createDate": "2023-11-02",
+     "expiryDate": "2025-11-02",
+     "lastSeen": "2025-11-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.agency",
+     "createDate": "2023-01-28",
+     "expiryDate": "2026-01-28",
+     "lastSeen": "2026-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ai",
+     "createDate": "2023-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.app",
+     "createDate": "2018-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.at",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.au",
+     "lastSeen": "2026-10-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.be",
+     "createDate": "2013-01-26",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.beauty",
+     "createDate": "2023-04-06",
+     "expiryDate": "2024-04-06",
+     "lastSeen": "2024-05-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.best",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.bet",
+     "createDate": "2026-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.bio",
+     "createDate": "2023-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 3,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGlmZTM2MC53b3JrIiwiY3VycmVudFBhZ2UiOjN9",
+   "domains": [
+    {
+     "domainName": "life360.biz",
+     "createDate": "2013-01-26",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2025-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.buzz",
+     "createDate": "2024-01-31",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ca",
+     "createDate": "2017-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.care",
+     "createDate": "2021-01-31",
+     "expiryDate": "2022-01-31",
+     "lastSeen": "2022-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.cc",
+     "createDate": "2026-07-16",
+     "expiryDate": "2028-07-16",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ch",
+     "createDate": "2010-11-07",
+     "lastSeen": "2024-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.church",
+     "createDate": "2022-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.cl",
+     "createDate": "2021-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2023-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.click",
+     "createDate": "2026-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.cloud",
+     "createDate": "2018-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.club",
+     "createDate": "2026-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.cn",
+     "createDate": "2012-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.co",
+     "createDate": "2018-12-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.co.in",
+     "createDate": "2022-04-26",
+     "expiryDate": "2027-04-26",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.co.ke",
+     "createDate": "2023-04-22",
+     "expiryDate": "2025-04-22",
+     "lastSeen": "2025-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.co.uk",
+     "createDate": "2018-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.co.za",
+     "createDate": "2026-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.coach",
+     "createDate": "2022-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.com",
+     "createDate": "2002-01-12",
+     "expiryDate": "2028-01-12",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.br",
+     "createDate": "2020-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2025-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.cn",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.in",
+     "createDate": "2024-02-25",
+     "expiryDate": "2025-02-25",
+     "lastSeen": "2025-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.com.mx",
+     "createDate": "2013-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.pk",
+     "createDate": "2019-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2023-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.com.tw",
+     "createDate": "2012-05-03",
+     "expiryDate": "2020-05-03",
+     "lastSeen": "2020-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.com.vn",
+     "createDate": "2022-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.consulting",
+     "createDate": "2025-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.de",
+     "createDate": "2011-03-27",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.dev",
+     "createDate": "2024-08-11",
+     "expiryDate": "2026-08-11",
+     "lastSeen": "2025-08-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.dk",
+     "createDate": "2019-01-21",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.engineering",
+     "createDate": "2017-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.es",
+     "createDate": "2025-12-11",
+     "expiryDate": "2026-12-11",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.eu",
+     "createDate": "2021-10-30",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.fan",
+     "createDate": "2021-05-12",
+     "expiryDate": "2023-05-12",
+     "lastSeen": "2023-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.fit",
+     "createDate": "2024-01-11",
+     "expiryDate": "2025-01-11",
+     "lastSeen": "2025-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.fitness",
+     "createDate": "2017-09-13",
+     "expiryDate": "2022-09-13",
+     "lastSeen": "2022-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.foundation",
+     "createDate": "2024-08-06",
+     "expiryDate": "2025-08-06",
+     "lastSeen": "2025-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.fr",
+     "createDate": "2026-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.fun",
+     "createDate": "2017-12-13",
+     "expiryDate": "2027-12-13",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.global",
+     "createDate": "2021-08-25",
+     "expiryDate": "2027-08-25",
+     "lastSeen": "2026-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.health",
+     "createDate": "2023-03-02",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.hk",
+     "createDate": "2023-08-31",
+     "expiryDate": "2034-08-31",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.icu",
+     "createDate": "2022-09-27",
+     "expiryDate": "2023-09-27",
+     "lastSeen": "2023-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.id",
+     "createDate": "2026-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.in",
+     "createDate": "2026-11-26",
+     "expiryDate": "2028-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.info",
+     "createDate": "2026-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.insure",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.io",
+     "createDate": "2013-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ir",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.it",
+     "createDate": "2021-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.life",
+     "createDate": "2026-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.live",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.living",
+     "createDate": "2025-12-01",
+     "expiryDate": "2026-12-01",
+     "lastSeen": "2026-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.lol",
+     "createDate": "2024-07-30",
+     "expiryDate": "2025-07-30",
+     "lastSeen": "2025-09-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.ltd",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.me",
+     "createDate": "2013-01-26",
+     "expiryDate": "2027-01-26",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.mobi",
+     "createDate": "2013-01-26",
+     "expiryDate": "2027-01-26",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.mobile",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.mx",
+     "createDate": "2013-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.my",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.net",
+     "createDate": "2026-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.nl",
+     "createDate": "2025-12-20",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.one",
+     "createDate": "2022-04-20",
+     "expiryDate": "2023-04-20",
+     "lastSeen": "2023-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.onl",
+     "createDate": "2026-06-16",
+     "expiryDate": "2027-06-16",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.online",
+     "createDate": "2026-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.org",
+     "createDate": "2011-09-09",
+     "expiryDate": "2028-09-09",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.org.uk",
+     "createDate": "2024-10-16",
+     "expiryDate": "2029-10-16",
+     "lastSeen": "2026-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.page",
+     "createDate": "2018-10-09",
+     "expiryDate": "2028-10-09",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.pages.dev",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.pet",
+     "createDate": "2025-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.photo",
+     "createDate": "2016-07-19",
+     "expiryDate": "2017-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.photos",
+     "createDate": "2021-02-03",
+     "expiryDate": "2024-02-03",
+     "lastSeen": "2024-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.pl",
+     "createDate": "2024-06-29",
+     "expiryDate": "2025-07-29",
+     "lastSeen": "2025-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.pro",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ru",
+     "createDate": "2016-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.run",
+     "createDate": "2026-06-26",
+     "expiryDate": "2027-06-26",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.se",
+     "createDate": "2026-02-16",
+     "expiryDate": "2027-02-16",
+     "lastSeen": "2026-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.shop",
+     "createDate": "2023-06-12",
+     "expiryDate": "2026-06-12",
+     "lastSeen": "2026-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.si",
+     "createDate": "2026-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.site",
+     "createDate": "2025-10-05",
+     "expiryDate": "2026-10-05",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.sk",
+     "createDate": "2024-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.social",
+     "createDate": "2017-05-12",
+     "expiryDate": "2018-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.space",
+     "createDate": "2025-12-01",
+     "expiryDate": "2026-12-01",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.store",
+     "createDate": "2025-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.studio",
+     "createDate": "2024-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.style",
+     "createDate": "2024-06-20",
+     "expiryDate": "2025-06-20",
+     "lastSeen": "2025-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.support",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.tech",
+     "createDate": "2017-11-29",
+     "expiryDate": "2018-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.tips",
+     "createDate": "2017-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.today",
+     "createDate": "2024-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.tools",
+     "createDate": "2020-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.top",
+     "createDate": "2023-04-21",
+     "expiryDate": "2025-04-21",
+     "lastSeen": "2025-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360.uk",
+     "createDate": "2022-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.us",
+     "createDate": "2025-12-11",
+     "expiryDate": "2026-12-11",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.us.com",
+     "createDate": "2026-05-03",
+     "expiryDate": "2027-05-03",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.vn",
+     "createDate": "2023-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.wine",
+     "createDate": "2026-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.work",
+     "createDate": "2025-11-07",
+     "expiryDate": "2026-11-07",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 4,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGlmZTM2NS5zb2x1dGlvbnMiLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "life360.world",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.ws",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.xxx",
+     "createDate": "2014-05-09",
+     "expiryDate": "2028-05-09",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360.xyz",
+     "createDate": "2015-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2025-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3600.com",
+     "createDate": "2016-03-22",
+     "expiryDate": "2025-03-22",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360a.com",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360a.org",
+     "createDate": "2018-06-27",
+     "expiryDate": "2020-06-27",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360d.com",
+     "createDate": "2024-07-17",
+     "expiryDate": "2025-07-17",
+     "lastSeen": "2025-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360s.com",
+     "createDate": "2024-07-04",
+     "expiryDate": "2025-07-04",
+     "lastSeen": "2024-07-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "life360x.co.in",
+     "createDate": "2026-10-22",
+     "expiryDate": "2029-10-22",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360x.com",
+     "createDate": "2026-10-22",
+     "expiryDate": "2029-10-22",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360x.in",
+     "createDate": "2026-10-22",
+     "expiryDate": "2029-10-22",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360x.net",
+     "createDate": "2026-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life360x.org",
+     "createDate": "2026-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life361.cn",
+     "createDate": "2024-06-17",
+     "expiryDate": "2026-06-17",
+     "lastSeen": "2026-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life361.com",
+     "createDate": "2026-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life361.tk",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life363.com",
+     "createDate": "2024-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life364.com",
+     "createDate": "2015-04-19",
+     "expiryDate": "2016-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ai",
+     "createDate": "2023-07-30",
+     "expiryDate": "2027-07-30",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ai.kr",
+     "createDate": "2026-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.app",
+     "createDate": "2020-07-24",
+     "expiryDate": "2027-07-24",
+     "lastSeen": "2026-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.au",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.band",
+     "createDate": "2020-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.be",
+     "createDate": "2021-11-03",
+     "lastSeen": "2022-07-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.biz",
+     "createDate": "2009-06-15",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.blog",
+     "createDate": "2020-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.buzz",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ca",
+     "createDate": "2023-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.care",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.cc",
+     "createDate": "2026-07-16",
+     "expiryDate": "2028-07-16",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.center",
+     "createDate": "2018-07-26",
+     "expiryDate": "2024-07-26",
+     "lastSeen": "2024-09-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.ch",
+     "lastSeen": "2026-04-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.church",
+     "createDate": "2018-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.click",
+     "createDate": "2016-03-29",
+     "expiryDate": "2017-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.clinic",
+     "createDate": "2025-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.cloud",
+     "createDate": "2025-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.co",
+     "createDate": "2016-04-16",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.co.in",
+     "createDate": "2021-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.co.kr",
+     "createDate": "2008-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.co.uk",
+     "createDate": "2022-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.co.za",
+     "createDate": "2014-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.com",
+     "createDate": "1999-12-24",
+     "expiryDate": "2033-12-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.com.au",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.com.br",
+     "createDate": "2020-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.com.cn",
+     "createDate": "2004-10-08",
+     "expiryDate": "2033-10-08",
+     "lastSeen": "2026-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.com.mx",
+     "createDate": "2024-09-10",
+     "expiryDate": "2025-09-10",
+     "lastSeen": "2025-09-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.com.tw",
+     "createDate": "2021-03-31",
+     "expiryDate": "2025-03-31",
+     "lastSeen": "2025-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.com.ua",
+     "createDate": "2026-11-12",
+     "expiryDate": "2027-11-12",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.company",
+     "createDate": "2016-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.day",
+     "createDate": "2024-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.de",
+     "createDate": "2015-04-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.dev",
+     "createDate": "2023-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.digital",
+     "createDate": "2024-02-08",
+     "expiryDate": "2027-02-08",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.education",
+     "createDate": "2021-04-28",
+     "expiryDate": "2023-04-28",
+     "lastSeen": "2022-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.email",
+     "createDate": "2016-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.es",
+     "createDate": "2013-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.eu",
+     "createDate": "2006-11-28",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.expert",
+     "createDate": "2019-07-14",
+     "expiryDate": "2024-07-14",
+     "lastSeen": "2024-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.food",
+     "createDate": "2025-08-27",
+     "expiryDate": "2026-08-27",
+     "lastSeen": "2026-10-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.guru",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.health",
+     "createDate": "2019-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.healthcare",
+     "createDate": "2020-06-30",
+     "expiryDate": "2022-06-30",
+     "lastSeen": "2022-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.in",
+     "createDate": "2021-11-22",
+     "expiryDate": "2023-11-22",
+     "lastSeen": "2024-02-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.info",
+     "createDate": "2018-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ink",
+     "createDate": "2017-11-17",
+     "expiryDate": "2018-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.international",
+     "createDate": "2025-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.io",
+     "createDate": "2017-03-11",
+     "expiryDate": "2027-03-11",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ir",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.it",
+     "createDate": "2006-11-30",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.jp",
+     "createDate": "2026-04-07",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-04-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.kr",
+     "createDate": "2019-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.life",
+     "createDate": "2018-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.link",
+     "createDate": "2017-11-12",
+     "expiryDate": "2018-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.live",
+     "createDate": "2023-08-09",
+     "expiryDate": "2028-08-09",
+     "lastSeen": "2026-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.management",
+     "createDate": "2018-07-26",
+     "expiryDate": "2024-07-26",
+     "lastSeen": "2024-09-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.marketing",
+     "createDate": "2021-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.me",
+     "createDate": "2019-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.media",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.mobi",
+     "createDate": "2016-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.net",
+     "createDate": "2016-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.net.br",
+     "createDate": "2024-05-24",
+     "expiryDate": "2026-05-24",
+     "lastSeen": "2026-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.ninja",
+     "createDate": "2026-01-06",
+     "expiryDate": "2027-01-06",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.nl",
+     "createDate": "2021-09-21",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.online",
+     "createDate": "2018-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.org",
+     "createDate": "2015-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.org.uk",
+     "createDate": "2012-08-30",
+     "expiryDate": "2020-08-30",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.party",
+     "createDate": "2016-03-29",
+     "expiryDate": "2017-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.pl",
+     "createDate": "2024-06-03",
+     "expiryDate": "2025-07-03",
+     "lastSeen": "2025-06-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.press",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.pro",
+     "createDate": "2025-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.pt",
+     "createDate": "2011-01-13",
+     "expiryDate": "2028-01-13",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.rs",
+     "createDate": "2015-12-09",
+     "expiryDate": "2023-12-09",
+     "lastSeen": "2023-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.ru",
+     "createDate": "2025-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.se",
+     "createDate": "2011-08-13",
+     "expiryDate": "2026-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.services",
+     "createDate": "2017-10-17",
+     "expiryDate": "2018-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.shop",
+     "createDate": "2025-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.si",
+     "createDate": "2026-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.site",
+     "createDate": "2025-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.solutions",
+     "createDate": "2018-07-26",
+     "expiryDate": "2024-07-26",
+     "lastSeen": "2024-09-07",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 5,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGlrZTM2MC5jb20iLCJjdXJyZW50UGFnZSI6NX0=",
+   "domains": [
+    {
+     "domainName": "life365.store",
+     "createDate": "2017-03-11",
+     "expiryDate": "2027-03-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.support",
+     "createDate": "2018-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.systems",
+     "createDate": "2021-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.tech",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.technology",
+     "createDate": "2021-04-28",
+     "expiryDate": "2023-04-28",
+     "lastSeen": "2023-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.tips",
+     "createDate": "2018-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.today",
+     "createDate": "2017-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.tokyo",
+     "createDate": "2020-08-29",
+     "expiryDate": "2021-08-29",
+     "lastSeen": "2020-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.tools",
+     "createDate": "2025-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.top",
+     "createDate": "2026-01-12",
+     "expiryDate": "2029-01-12",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.training",
+     "createDate": "2018-07-26",
+     "expiryDate": "2024-07-26",
+     "lastSeen": "2024-09-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.tv",
+     "createDate": "2016-04-21",
+     "expiryDate": "2023-04-21",
+     "lastSeen": "2023-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.tw",
+     "createDate": "2025-10-15",
+     "expiryDate": "2026-10-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.uk",
+     "createDate": "2025-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.us",
+     "createDate": "2015-05-01",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.ventures",
+     "createDate": "2019-10-08",
+     "expiryDate": "2023-10-08",
+     "lastSeen": "2023-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.vet",
+     "createDate": "2025-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.video",
+     "createDate": "2026-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.vip",
+     "createDate": "2016-05-18",
+     "expiryDate": "2025-05-18",
+     "lastSeen": "2025-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "life365.website",
+     "createDate": "2025-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.work",
+     "createDate": "2020-02-27",
+     "expiryDate": "2021-02-27",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.world",
+     "createDate": "2025-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.xin",
+     "createDate": "2026-03-09",
+     "expiryDate": "2028-03-09",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life365.xyz",
+     "createDate": "2026-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3650.com",
+     "createDate": "2026-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "life366.com",
+     "createDate": "2026-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life366.net",
+     "createDate": "2026-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "life367.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "life368.com",
+     "createDate": "2024-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "life368.top",
+     "createDate": "2024-10-14",
+     "expiryDate": "2025-10-14",
+     "lastSeen": "2025-12-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "life369.cn",
+     "createDate": "2024-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2025-12-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "life369.com",
+     "createDate": "2026-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "life369.net",
+     "createDate": "2014-10-06",
+     "expiryDate": "2015-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life369.org",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "life369.xyz",
+     "createDate": "2022-10-31",
+     "expiryDate": "2023-10-31",
+     "lastSeen": "2023-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3690.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2020-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life36d.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "life36d.top",
+     "createDate": "2016-11-22",
+     "expiryDate": "2021-11-22",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life36o.com",
+     "createDate": "2020-11-08",
+     "expiryDate": "2027-11-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "life370.com",
+     "createDate": "2026-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life380.blog",
+     "createDate": "2025-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "life380.com",
+     "createDate": "2025-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "life380.net",
+     "createDate": "2025-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life380.org",
+     "createDate": "2025-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life380.tech",
+     "createDate": "2025-09-24",
+     "expiryDate": "2026-09-24",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3e60.it",
+     "createDate": "2025-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life3k60.shop",
+     "createDate": "2025-07-28",
+     "expiryDate": "2026-07-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "life3p0.com",
+     "createDate": "2022-02-25",
+     "expiryDate": "2026-02-25",
+     "lastSeen": "2026-04-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "life60.co.uk",
+     "createDate": "2022-06-04",
+     "expiryDate": "2026-06-04",
+     "lastSeen": "2026-08-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "life60.com",
+     "createDate": "2011-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "life60.net",
+     "createDate": "2019-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "life60.org",
+     "createDate": "2024-11-30",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "life60.work",
+     "createDate": "2019-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "life760.com",
+     "createDate": "2023-02-06",
+     "expiryDate": "2025-02-06",
+     "lastSeen": "2024-02-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "life860.com",
+     "createDate": "2022-06-08",
+     "expiryDate": "2023-06-08",
+     "lastSeen": "2023-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "life960.com",
+     "createDate": "2004-02-12",
+     "expiryDate": "2016-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "life960.net",
+     "createDate": "2015-03-11",
+     "expiryDate": "2020-03-11",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifec60.com",
+     "createDate": "2021-05-06",
+     "expiryDate": "2022-05-06",
+     "lastSeen": "2022-06-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifer60.net",
+     "createDate": "2012-04-23",
+     "expiryDate": "2014-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifes360.com",
+     "createDate": "2024-01-26",
+     "expiryDate": "2025-01-26",
+     "lastSeen": "2025-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "lifes60.com",
+     "createDate": "2013-11-23",
+     "expiryDate": "2014-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifet360.com",
+     "createDate": "2021-01-05",
+     "expiryDate": "2022-01-05",
+     "lastSeen": "2022-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifex360.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "liffe360.com",
+     "createDate": "2020-05-27",
+     "expiryDate": "2021-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifi360.com",
+     "createDate": "2025-07-13",
+     "expiryDate": "2026-07-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "lifr360.com",
+     "createDate": "2020-12-14",
+     "expiryDate": "2021-12-14",
+     "lastSeen": "2020-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.ai",
+     "createDate": "2023-02-16",
+     "expiryDate": "2027-02-16",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.app",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.art",
+     "createDate": "2025-05-14",
+     "expiryDate": "2026-05-14",
+     "lastSeen": "2026-06-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "lift360.ca",
+     "createDate": "2022-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.cloud",
+     "createDate": "2023-02-16",
+     "expiryDate": "2026-02-16",
+     "lastSeen": "2026-04-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "lift360.cn",
+     "createDate": "2026-04-26",
+     "expiryDate": "2027-04-26",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.co",
+     "createDate": "2023-02-16",
+     "expiryDate": "2026-02-16",
+     "lastSeen": "2026-04-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "lift360.com",
+     "createDate": "2006-07-03",
+     "expiryDate": "2035-07-03",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.de",
+     "createDate": "2010-02-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.fit",
+     "createDate": "2017-11-04",
+     "expiryDate": "2020-11-04",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.fr",
+     "createDate": "2026-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.ir",
+     "lastSeen": "2025-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.it",
+     "createDate": "2025-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.net",
+     "createDate": "2023-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.nl",
+     "createDate": "2025-02-24",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.online",
+     "createDate": "2023-02-16",
+     "expiryDate": "2026-02-16",
+     "lastSeen": "2026-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "lift360.org",
+     "createDate": "2024-10-19",
+     "expiryDate": "2025-10-19",
+     "lastSeen": "2025-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.pl",
+     "createDate": "2026-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.services",
+     "createDate": "2019-10-22",
+     "expiryDate": "2020-10-22",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.solutions",
+     "createDate": "2023-02-16",
+     "expiryDate": "2026-02-16",
+     "lastSeen": "2026-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.tv",
+     "createDate": "2023-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.us",
+     "createDate": "2026-11-23",
+     "expiryDate": "2029-11-23",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.vc",
+     "createDate": "2025-09-25",
+     "expiryDate": "2027-09-25",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "lift360.xyz",
+     "createDate": "2025-07-19",
+     "expiryDate": "2026-07-19",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "lifu360.com",
+     "createDate": "2023-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lifw360.com",
+     "createDate": "2021-12-17",
+     "expiryDate": "2022-12-17",
+     "lastSeen": "2023-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "lige360.com",
+     "createDate": "2014-02-25",
+     "expiryDate": "2015-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lihe360.cn",
+     "createDate": "2025-03-31",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2026-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "lihe360.com",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-03-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "lihe360.top",
+     "createDate": "2018-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.agency",
+     "createDate": "2024-01-19",
+     "expiryDate": "2026-01-19",
+     "lastSeen": "2026-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.cl",
+     "createDate": "2022-07-11",
+     "expiryDate": "2027-07-11",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.cn",
+     "createDate": "2025-10-18",
+     "expiryDate": "2026-10-18",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.com",
+     "createDate": "2005-07-07",
+     "expiryDate": "2035-06-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 6,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibGl2ZTM2MC5zaG9wIiwiY3VycmVudFBhZ2UiOjZ9",
+   "domains": [
+    {
+     "domainName": "like360.de",
+     "createDate": "2021-01-07",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.es",
+     "lastSeen": "2025-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.fun",
+     "createDate": "2026-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.ir",
+     "lastSeen": "2024-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.net",
+     "createDate": "2025-11-10",
+     "expiryDate": "2028-11-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.nl",
+     "createDate": "2013-05-02",
+     "lastSeen": "2024-05-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "like360.org",
+     "createDate": "2026-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.ro",
+     "createDate": "2023-06-29",
+     "lastSeen": "2026-07-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "like360.shop",
+     "createDate": "2024-03-22",
+     "expiryDate": "2025-03-22",
+     "lastSeen": "2025-05-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "like360.top",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.vn",
+     "createDate": "2026-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "like360.xyz",
+     "createDate": "2025-07-19",
+     "expiryDate": "2026-07-19",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "lile360.com",
+     "createDate": "2018-09-12",
+     "expiryDate": "2019-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.co",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2025-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "lime360.co.uk",
+     "createDate": "2015-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.com",
+     "createDate": "2014-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.global",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2025-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.in",
+     "createDate": "2026-07-02",
+     "expiryDate": "2029-07-02",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.ru",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "lime360.tech",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2025-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "lime360.xyz",
+     "createDate": "2026-06-16",
+     "expiryDate": "2027-06-16",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.cn",
+     "createDate": "2026-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.co",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.co.uk",
+     "createDate": "2023-04-14",
+     "expiryDate": "2024-04-14",
+     "lastSeen": "2024-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "line360.com",
+     "createDate": "2005-06-25",
+     "expiryDate": "2035-06-25",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.com.br",
+     "createDate": "2014-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.com.tw",
+     "createDate": "2017-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.hu",
+     "createDate": "2026-06-02",
+     "expiryDate": "2028-06-02",
+     "lastSeen": "2026-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.net",
+     "createDate": "2023-02-17",
+     "expiryDate": "2026-02-17",
+     "lastSeen": "2026-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "line360.pro",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.ru",
+     "createDate": "2022-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.sbs",
+     "createDate": "2022-02-18",
+     "expiryDate": "2023-02-18",
+     "lastSeen": "2023-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.store",
+     "createDate": "2022-03-03",
+     "expiryDate": "2023-03-03",
+     "lastSeen": "2023-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "line360.xyz",
+     "createDate": "2025-07-19",
+     "expiryDate": "2026-07-19",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "lipe360.com",
+     "createDate": "2025-02-21",
+     "expiryDate": "2026-02-21",
+     "lastSeen": "2026-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "lipe360.com.br",
+     "createDate": "2025-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "lite360.com",
+     "createDate": "2006-12-11",
+     "expiryDate": "2027-12-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lite360.ru",
+     "createDate": "2025-08-15",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "lite360.xyz",
+     "createDate": "2025-07-19",
+     "expiryDate": "2026-07-19",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.ai",
+     "createDate": "2025-09-09",
+     "expiryDate": "2027-09-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.app",
+     "createDate": "2026-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.at",
+     "lastSeen": "2025-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.biz",
+     "createDate": "2019-03-15",
+     "expiryDate": "2028-03-15",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.bond",
+     "createDate": "2026-09-28",
+     "expiryDate": "2027-09-28",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.ca",
+     "createDate": "2023-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.cam",
+     "createDate": "2024-05-17",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.cc",
+     "createDate": "2026-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.chat",
+     "createDate": "2019-09-25",
+     "expiryDate": "2022-09-25",
+     "lastSeen": "2022-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.cl",
+     "createDate": "2026-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.click",
+     "createDate": "2025-09-09",
+     "expiryDate": "2027-09-09",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.cloud",
+     "createDate": "2022-07-07",
+     "expiryDate": "2023-07-07",
+     "lastSeen": "2023-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.club",
+     "createDate": "2023-04-03",
+     "expiryDate": "2024-04-03",
+     "lastSeen": "2024-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.cn",
+     "createDate": "2022-08-23",
+     "expiryDate": "2026-08-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.co",
+     "createDate": "2025-08-30",
+     "expiryDate": "2026-08-30",
+     "lastSeen": "2026-10-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.co.il",
+     "createDate": "2025-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.co.in",
+     "createDate": "2012-03-26",
+     "expiryDate": "2029-03-26",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.co.kr",
+     "createDate": "2016-02-13",
+     "expiryDate": "2029-02-13",
+     "lastSeen": "2026-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.co.uk",
+     "createDate": "2014-04-24",
+     "expiryDate": "2027-04-24",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.co.za",
+     "createDate": "2017-07-18",
+     "expiryDate": "2027-07-18",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.com",
+     "createDate": "2001-09-06",
+     "expiryDate": "2027-09-06",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.com.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.com.cn",
+     "createDate": "2019-04-18",
+     "expiryDate": "2029-04-18",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.cricket",
+     "createDate": "2016-03-16",
+     "expiryDate": "2017-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.day",
+     "createDate": "2022-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.de",
+     "createDate": "2014-11-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.degree",
+     "createDate": "2016-02-14",
+     "expiryDate": "2017-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.eu",
+     "createDate": "2025-06-06",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.events",
+     "createDate": "2016-04-26",
+     "expiryDate": "2027-04-26",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.fit",
+     "createDate": "2019-09-27",
+     "expiryDate": "2021-09-27",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.fitness",
+     "createDate": "2015-09-29",
+     "expiryDate": "2016-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.fr",
+     "createDate": "2016-07-14",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2025-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.fun",
+     "createDate": "2023-04-03",
+     "expiryDate": "2024-04-03",
+     "lastSeen": "2024-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.guru",
+     "createDate": "2017-11-22",
+     "expiryDate": "2018-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.icu",
+     "createDate": "2021-06-21",
+     "expiryDate": "2022-06-21",
+     "lastSeen": "2022-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.in",
+     "createDate": "2011-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.info",
+     "createDate": "2025-09-09",
+     "expiryDate": "2027-09-09",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.io",
+     "createDate": "2026-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.it",
+     "createDate": "2016-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.life",
+     "createDate": "2023-05-15",
+     "expiryDate": "2024-05-15",
+     "lastSeen": "2024-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.link",
+     "createDate": "2021-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.live",
+     "createDate": "2026-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.lk",
+     "lastSeen": "2020-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.me",
+     "createDate": "2017-12-16",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2025-01-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.mn",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.mobi",
+     "createDate": "2014-05-22",
+     "expiryDate": "2015-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.mx",
+     "createDate": "2015-10-08",
+     "expiryDate": "2020-10-08",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.net",
+     "createDate": "2025-01-02",
+     "expiryDate": "2027-01-02",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.news",
+     "createDate": "2026-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.nl",
+     "createDate": "2009-06-17",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2026-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.nyc",
+     "createDate": "2019-06-26",
+     "expiryDate": "2027-06-26",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.one",
+     "createDate": "2022-09-10",
+     "expiryDate": "2023-09-10",
+     "lastSeen": "2023-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.online",
+     "createDate": "2026-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.org",
+     "createDate": "2018-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.pl",
+     "createDate": "2025-01-15",
+     "expiryDate": "2026-02-14",
+     "lastSeen": "2026-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.pro",
+     "createDate": "2026-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.pub",
+     "createDate": "2016-03-16",
+     "expiryDate": "2025-03-16",
+     "lastSeen": "2025-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.review",
+     "createDate": "2018-08-13",
+     "expiryDate": "2028-08-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.ro",
+     "createDate": "2019-02-20",
+     "expiryDate": "2026-02-18",
+     "lastSeen": "2025-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.ru",
+     "createDate": "2016-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.shop",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 625,
+   "currentPage": 7,
+   "totalPages": 7,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "live360.si",
+     "createDate": "2026-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.space",
+     "createDate": "2023-05-19",
+     "expiryDate": "2024-05-19",
+     "lastSeen": "2024-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.store",
+     "createDate": "2017-06-21",
+     "expiryDate": "2018-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.stream",
+     "createDate": "2023-12-06",
+     "expiryDate": "2028-12-06",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.tech",
+     "createDate": "2026-12-03",
+     "expiryDate": "2028-12-03",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.today",
+     "createDate": "2017-11-22",
+     "expiryDate": "2018-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.top",
+     "createDate": "2022-04-06",
+     "expiryDate": "2023-04-06",
+     "lastSeen": "2023-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.tv",
+     "createDate": "2014-06-05",
+     "expiryDate": "2025-06-05",
+     "lastSeen": "2025-06-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.uk",
+     "createDate": "2018-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.us",
+     "createDate": "2020-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.video",
+     "createDate": "2021-03-22",
+     "expiryDate": "2023-03-22",
+     "lastSeen": "2023-05-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.vip",
+     "createDate": "2023-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.webcam",
+     "createDate": "2016-04-30",
+     "expiryDate": "2017-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "live360.world",
+     "createDate": "2021-12-17",
+     "expiryDate": "2023-12-17",
+     "lastSeen": "2024-02-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "live360.xyz",
+     "createDate": "2025-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "liye360.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "lize360.com",
+     "createDate": "2021-01-07",
+     "expiryDate": "2025-01-07",
+     "lastSeen": "2025-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "llife360.com",
+     "createDate": "2024-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "lofe360.com",
+     "createDate": "2017-03-31",
+     "expiryDate": "2018-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.co",
+     "createDate": "2022-12-23",
+     "expiryDate": "2026-12-23",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.com",
+     "createDate": "2019-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.net",
+     "createDate": "2022-05-23",
+     "expiryDate": "2023-05-23",
+     "lastSeen": "2023-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.org",
+     "createDate": "2013-05-29",
+     "expiryDate": "2014-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.social",
+     "createDate": "2024-09-30",
+     "expiryDate": "2026-09-30",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "lyfe360.us",
+     "createDate": "2025-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

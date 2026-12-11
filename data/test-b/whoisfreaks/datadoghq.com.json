@@ -1,0 +1,2269 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 324,
+   "currentPage": 1,
+   "totalPages": 4,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGF0YWRvZy5wbCIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "daadoghq.com",
+     "createDate": "2022-02-02",
+     "expiryDate": "2023-02-02",
+     "lastSeen": "2023-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "damdoghq.com",
+     "createDate": "2017-01-04",
+     "expiryDate": "2018-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "damndoghq.com",
+     "createDate": "2013-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "databorghq.com",
+     "createDate": "2024-01-27",
+     "expiryDate": "2025-01-27",
+     "lastSeen": "2025-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "databothq.com",
+     "createDate": "2025-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "databoyhq.com",
+     "createDate": "2026-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datacomhq.com",
+     "createDate": "2023-03-25",
+     "expiryDate": "2025-03-25",
+     "lastSeen": "2025-05-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "datacomhq.xyz",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datad0ghq.com",
+     "createDate": "2022-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadawghq.com",
+     "createDate": "2025-06-10",
+     "expiryDate": "2026-06-10",
+     "lastSeen": "2026-07-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadgh.com",
+     "createDate": "2026-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadghq.com",
+     "createDate": "2024-08-07",
+     "expiryDate": "2025-08-07",
+     "lastSeen": "2025-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadgohq.com",
+     "createDate": "2021-05-11",
+     "expiryDate": "2022-05-11",
+     "lastSeen": "2022-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadight.com",
+     "createDate": "2024-01-26",
+     "expiryDate": "2027-01-26",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadigq.com",
+     "createDate": "2022-09-10",
+     "expiryDate": "2023-09-10",
+     "lastSeen": "2023-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadockhq.com",
+     "createDate": "2026-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog-hq.com",
+     "createDate": "2024-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.academy",
+     "createDate": "2024-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ai",
+     "createDate": "2018-02-22",
+     "expiryDate": "2028-02-22",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.app",
+     "createDate": "2018-05-08",
+     "expiryDate": "2030-05-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.asia",
+     "createDate": "2023-12-02",
+     "expiryDate": "2024-12-02",
+     "lastSeen": "2025-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.at",
+     "createDate": "2026-03-21",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.au",
+     "createDate": "2022-10-03",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2026-11-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.bio",
+     "createDate": "2025-04-12",
+     "expiryDate": "2026-04-12",
+     "lastSeen": "2026-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.biz",
+     "createDate": "2015-04-23",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.blue",
+     "createDate": "2016-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.business",
+     "createDate": "2019-02-16",
+     "expiryDate": "2027-02-16",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ca",
+     "createDate": "2025-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.careers",
+     "createDate": "2021-02-01",
+     "expiryDate": "2022-02-01",
+     "lastSeen": "2022-03-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cc",
+     "createDate": "2023-11-19",
+     "expiryDate": "2027-11-19",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cfd",
+     "createDate": "2024-08-19",
+     "expiryDate": "2025-08-19",
+     "lastSeen": "2025-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.ch",
+     "createDate": "2019-12-12",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cheap",
+     "createDate": "2024-09-23",
+     "expiryDate": "2025-09-23",
+     "lastSeen": "2025-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.click",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cloud",
+     "createDate": "2016-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.club",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cn",
+     "createDate": "2008-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.co",
+     "createDate": "2018-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.co.in",
+     "createDate": "2024-10-28",
+     "expiryDate": "2025-10-28",
+     "lastSeen": "2026-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.co.nz",
+     "createDate": "2002-09-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.co.uk",
+     "createDate": "2018-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.co.za",
+     "createDate": "2023-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.com",
+     "createDate": "1997-01-06",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.com.br",
+     "createDate": "2025-01-25",
+     "expiryDate": "2028-01-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.com.cn",
+     "createDate": "2026-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.com.tr",
+     "createDate": "2024-10-31",
+     "expiryDate": "2025-10-30",
+     "lastSeen": "2025-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.consulting",
+     "createDate": "2021-06-30",
+     "expiryDate": "2023-06-30",
+     "lastSeen": "2022-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cool",
+     "createDate": "2017-04-22",
+     "expiryDate": "2018-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.cz",
+     "createDate": "2019-01-02",
+     "expiryDate": "2028-01-02",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.de",
+     "createDate": "2021-05-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.design",
+     "createDate": "2019-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.dev",
+     "createDate": "2019-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.digital",
+     "createDate": "2021-10-05",
+     "expiryDate": "2022-10-05",
+     "lastSeen": "2022-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.dog",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2024-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.engineering",
+     "createDate": "2025-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.es",
+     "lastSeen": "2024-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.eu",
+     "createDate": "2022-12-24",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.events",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.family",
+     "createDate": "2016-01-23",
+     "expiryDate": "2024-01-23",
+     "lastSeen": "2024-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.fi",
+     "createDate": "2026-02-23",
+     "expiryDate": "2029-02-23",
+     "lastSeen": "2026-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.food",
+     "createDate": "2026-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.fr",
+     "createDate": "2015-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.fun",
+     "createDate": "2024-01-23",
+     "expiryDate": "2034-01-23",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.green",
+     "createDate": "2017-11-07",
+     "expiryDate": "2029-11-07",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.guru",
+     "createDate": "2024-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.help",
+     "createDate": "2021-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.host",
+     "createDate": "2023-05-15",
+     "expiryDate": "2024-05-15",
+     "lastSeen": "2024-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.house",
+     "createDate": "2019-04-02",
+     "expiryDate": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.hu",
+     "createDate": "2013-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.in",
+     "createDate": "2025-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.inc",
+     "createDate": "2024-04-05",
+     "expiryDate": "2025-04-05",
+     "lastSeen": "2025-05-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.info",
+     "createDate": "2010-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ink",
+     "createDate": "2023-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.io",
+     "createDate": "2015-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ir",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.it",
+     "createDate": "2020-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.it.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.jp",
+     "createDate": "2019-04-03",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.live",
+     "createDate": "2025-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.lol",
+     "createDate": "2025-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.lt",
+     "createDate": "2012-01-17",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2025-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ltd",
+     "createDate": "2024-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.me",
+     "createDate": "2010-06-16",
+     "expiryDate": "2027-06-16",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ml",
+     "createDate": "2025-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.mobi",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.mobile",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.mycloudnas.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.myqnapcloud.cn",
+     "lastSeen": "2025-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.net",
+     "createDate": "2000-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.news",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ninja",
+     "createDate": "2015-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.nl",
+     "createDate": "2000-03-22",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.now",
+     "createDate": "2026-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.nyc",
+     "createDate": "2018-12-19",
+     "expiryDate": "2027-12-19",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.nz",
+     "createDate": "2015-03-27",
+     "lastSeen": "2026-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.online",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.org",
+     "createDate": "2012-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.org.uk",
+     "createDate": "2022-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.pl",
+     "createDate": "2026-10-16",
+     "expiryDate": "2036-10-16",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 324,
+   "currentPage": 2,
+   "totalPages": 4,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGF0YWRvZ2hxLmluZm8iLCJjdXJyZW50UGFnZSI6Mn0=",
+   "domains": [
+    {
+     "domainName": "datadog.plus",
+     "createDate": "2019-12-08",
+     "expiryDate": "2020-12-08",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.press",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.pro",
+     "createDate": "2026-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.pub",
+     "createDate": "2016-07-26",
+     "expiryDate": "2026-07-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.red",
+     "createDate": "2018-06-04",
+     "expiryDate": "2026-06-04",
+     "lastSeen": "2026-05-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.rest",
+     "createDate": "2025-08-08",
+     "expiryDate": "2026-08-08",
+     "lastSeen": "2026-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.rocks",
+     "createDate": "2025-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.ru",
+     "createDate": "2008-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.run",
+     "createDate": "2018-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.sbs",
+     "createDate": "2023-08-11",
+     "expiryDate": "2027-08-11",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.se",
+     "createDate": "2017-01-07",
+     "expiryDate": "2023-01-07",
+     "lastSeen": "2022-02-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.shop",
+     "createDate": "2026-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.si",
+     "createDate": "2026-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.site",
+     "createDate": "2021-04-18",
+     "expiryDate": "2031-04-18",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.social",
+     "createDate": "2023-01-27",
+     "expiryDate": "2024-01-27",
+     "lastSeen": "2024-02-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.solutions",
+     "createDate": "2024-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.space",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.store",
+     "createDate": "2026-02-08",
+     "expiryDate": "2027-02-08",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.studio",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.sucks",
+     "createDate": "2023-12-13",
+     "expiryDate": "2024-12-13",
+     "lastSeen": "2025-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.systems",
+     "createDate": "2018-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.tech",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.tm",
+     "createDate": "2022-09-28",
+     "expiryDate": "2028-03-19",
+     "lastSeen": "2026-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.top",
+     "createDate": "2021-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.tr",
+     "createDate": "2024-09-12",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.uk",
+     "createDate": "2021-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.us",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.vip",
+     "createDate": "2017-04-28",
+     "expiryDate": "2020-04-28",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.wiki",
+     "createDate": "2021-04-08",
+     "expiryDate": "2022-04-08",
+     "lastSeen": "2022-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.workers.dev",
+     "lastSeen": "2025-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.world",
+     "createDate": "2025-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.xyz",
+     "createDate": "2015-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog.yachts",
+     "createDate": "2024-09-23",
+     "expiryDate": "2025-09-23",
+     "lastSeen": "2025-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog.zip",
+     "createDate": "2023-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog0.com",
+     "createDate": "2025-05-29",
+     "expiryDate": "2026-05-29",
+     "lastSeen": "2026-07-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadog17.com",
+     "createDate": "2009-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadog2.com",
+     "createDate": "2014-01-20",
+     "expiryDate": "2015-01-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoga.com",
+     "createDate": "2018-02-02",
+     "expiryDate": "2019-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogai.com",
+     "createDate": "2026-09-28",
+     "expiryDate": "2027-09-28",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.app",
+     "createDate": "2018-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.com",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.io",
+     "createDate": "2022-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.me",
+     "createDate": "2021-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.net",
+     "createDate": "2014-06-14",
+     "expiryDate": "2015-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.org",
+     "createDate": "2023-05-19",
+     "expiryDate": "2024-05-19",
+     "lastSeen": "2024-07-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoge.social",
+     "createDate": "2023-03-02",
+     "expiryDate": "2024-03-02",
+     "lastSeen": "2024-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoge.top",
+     "createDate": "2023-06-24",
+     "expiryDate": "2024-06-24",
+     "lastSeen": "2024-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoge.workers.dev",
+     "lastSeen": "2025-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoge.xyz",
+     "createDate": "2026-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogehq.com",
+     "createDate": "2022-04-14",
+     "expiryDate": "2024-04-14",
+     "lastSeen": "2023-04-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogg.biz",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.cc",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.co",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.co.uk",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.com",
+     "createDate": "2012-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.info",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.mobi",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.net",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.org",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.us",
+     "createDate": "2013-09-23",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogg.xyz",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-11-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoggg.shop",
+     "createDate": "2025-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2026-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogghq.com",
+     "createDate": "2023-06-08",
+     "expiryDate": "2024-06-08",
+     "lastSeen": "2024-08-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoggo.com",
+     "createDate": "2025-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggo.dog",
+     "createDate": "2020-01-24",
+     "expiryDate": "2021-01-24",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggo.net",
+     "createDate": "2020-01-24",
+     "expiryDate": "2021-01-24",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggs.com",
+     "createDate": "2012-07-22",
+     "expiryDate": "2014-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggy.com",
+     "createDate": "2023-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggy.info",
+     "createDate": "2016-03-03",
+     "expiryDate": "2017-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoggy.net",
+     "createDate": "2022-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2026-04-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogh.com",
+     "createDate": "2024-12-10",
+     "expiryDate": "2025-12-10",
+     "lastSeen": "2026-01-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogh2o.ninja",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogha.com",
+     "createDate": "2025-02-20",
+     "expiryDate": "2026-02-20",
+     "lastSeen": "2026-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghc.com",
+     "createDate": "2023-02-24",
+     "expiryDate": "2024-02-24",
+     "lastSeen": "2024-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghd.com",
+     "createDate": "2025-01-09",
+     "expiryDate": "2026-01-09",
+     "lastSeen": "2026-02-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghg.com",
+     "createDate": "2020-08-14",
+     "expiryDate": "2025-08-14",
+     "lastSeen": "2025-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghiq.com",
+     "createDate": "2026-12-03",
+     "expiryDate": "2027-12-03",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghp.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.ai",
+     "createDate": "2026-06-12",
+     "expiryDate": "2028-06-12",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.app",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.at",
+     "lastSeen": "2026-09-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.au",
+     "lastSeen": "2026-08-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.biz",
+     "createDate": "2022-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.boston",
+     "createDate": "2019-01-30",
+     "expiryDate": "2021-01-30",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.ca",
+     "createDate": "2022-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.cc",
+     "createDate": "2023-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.cn",
+     "createDate": "2024-05-31",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.co",
+     "createDate": "2021-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.co.uk",
+     "createDate": "2022-03-11",
+     "expiryDate": "2023-03-11",
+     "lastSeen": "2023-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.com",
+     "createDate": "2010-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.com.au",
+     "lastSeen": "2026-08-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.com.br",
+     "createDate": "2026-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.com.cn",
+     "createDate": "2025-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.com.tw",
+     "createDate": "2025-01-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.cz",
+     "createDate": "2023-12-04",
+     "expiryDate": "2024-12-04",
+     "lastSeen": "2025-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.de",
+     "createDate": "2022-01-15",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.dev",
+     "createDate": "2020-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.eu",
+     "createDate": "2018-06-13",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.ie",
+     "createDate": "2025-07-24",
+     "expiryDate": "2026-07-24",
+     "lastSeen": "2026-09-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.info",
+     "createDate": "2026-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 324,
+   "currentPage": 3,
+   "totalPages": 4,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGF0YWRvdWdocC5jb20iLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "datadoghq.io",
+     "createDate": "2025-06-13",
+     "expiryDate": "2026-06-13",
+     "lastSeen": "2026-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.link",
+     "createDate": "2021-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2025-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.net",
+     "createDate": "2023-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.nyc",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.online",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.org",
+     "createDate": "2026-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.sh",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.shop",
+     "createDate": "2025-11-24",
+     "expiryDate": "2026-11-24",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.si",
+     "createDate": "2026-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.site",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.tech",
+     "createDate": "2024-03-09",
+     "expiryDate": "2025-03-09",
+     "lastSeen": "2025-05-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghq.uk",
+     "createDate": "2022-06-04",
+     "expiryDate": "2023-06-04",
+     "lastSeen": "2023-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.us",
+     "createDate": "2021-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghq.xyz",
+     "createDate": "2016-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghqs.com",
+     "createDate": "2024-11-11",
+     "expiryDate": "2025-11-11",
+     "lastSeen": "2026-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoghqus.com",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoghw.com",
+     "createDate": "2022-06-16",
+     "expiryDate": "2023-06-16",
+     "lastSeen": "2023-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogit.com",
+     "createDate": "2006-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogit.net",
+     "createDate": "2006-10-14",
+     "expiryDate": "2023-10-14",
+     "lastSeen": "2023-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogko.com",
+     "createDate": "2021-02-15",
+     "expiryDate": "2022-02-15",
+     "lastSeen": "2022-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoglhq.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogly.com",
+     "createDate": "2026-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogma.com",
+     "createDate": "2017-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogma.io",
+     "createDate": "2017-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadognq.com",
+     "createDate": "2022-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogo.com",
+     "createDate": "2021-05-13",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogq.com",
+     "createDate": "2026-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogqh.com",
+     "createDate": "2023-02-24",
+     "expiryDate": "2024-02-24",
+     "lastSeen": "2024-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogqhq.com",
+     "createDate": "2026-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.ai",
+     "createDate": "2020-02-15",
+     "expiryDate": "2028-02-15",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.biz",
+     "createDate": "2017-05-21",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.co.uk",
+     "createDate": "2020-12-19",
+     "expiryDate": "2027-12-19",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.co.za",
+     "createDate": "2026-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.com",
+     "createDate": "1997-08-19",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.com.au",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.de",
+     "createDate": "2025-01-13",
+     "lastSeen": "2026-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.info",
+     "createDate": "2019-12-03",
+     "expiryDate": "2024-12-03",
+     "lastSeen": "2025-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.io",
+     "createDate": "2026-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.net",
+     "createDate": "2003-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.nl",
+     "createDate": "2010-12-22",
+     "lastSeen": "2025-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.online",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.org",
+     "createDate": "2026-01-01",
+     "expiryDate": "2027-01-01",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.ru",
+     "createDate": "2019-09-30",
+     "expiryDate": "2020-09-30",
+     "lastSeen": "2020-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogs.sg",
+     "createDate": "2015-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.site",
+     "createDate": "2026-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.solutions",
+     "createDate": "2021-03-26",
+     "expiryDate": "2025-03-26",
+     "lastSeen": "2025-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.tech",
+     "createDate": "2022-06-03",
+     "expiryDate": "2025-06-03",
+     "lastSeen": "2025-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogs.us",
+     "createDate": "2017-05-21",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2025-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogs.xyz",
+     "createDate": "2025-07-21",
+     "expiryDate": "2026-07-21",
+     "lastSeen": "2026-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogshq.com",
+     "createDate": "2024-11-12",
+     "expiryDate": "2025-11-12",
+     "lastSeen": "2026-01-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogsi.com",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogus.top",
+     "createDate": "2024-04-30",
+     "expiryDate": "2025-04-30",
+     "lastSeen": "2025-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadogz.com",
+     "createDate": "2017-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadogz.tech",
+     "createDate": "2024-01-08",
+     "expiryDate": "2025-01-08",
+     "lastSeen": "2025-02-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoh.com",
+     "createDate": "2020-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoha.xyz",
+     "createDate": "2025-09-20",
+     "expiryDate": "2026-09-20",
+     "lastSeen": "2026-11-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadohgq.com",
+     "createDate": "2018-11-02",
+     "expiryDate": "2019-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadohq.com",
+     "createDate": "2023-03-12",
+     "expiryDate": "2024-03-12",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadomehq.com",
+     "createDate": "2025-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadooh.com",
+     "createDate": "2020-05-29",
+     "expiryDate": "2021-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoq.app",
+     "createDate": "2025-03-05",
+     "expiryDate": "2026-03-05",
+     "lastSeen": "2026-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoq.co",
+     "createDate": "2024-10-16",
+     "expiryDate": "2025-10-16",
+     "lastSeen": "2025-12-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadoq.com",
+     "createDate": "2025-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoqhq.com",
+     "createDate": "2022-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadorq.com",
+     "createDate": "2026-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.agency",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.app",
+     "createDate": "2023-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.biz",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-02-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.blog",
+     "createDate": "2023-05-23",
+     "expiryDate": "2024-05-23",
+     "lastSeen": "2024-08-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.buzz",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.center",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.cloud",
+     "createDate": "2022-10-02",
+     "expiryDate": "2025-10-02",
+     "lastSeen": "2025-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.club",
+     "createDate": "2022-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.co",
+     "createDate": "2022-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.co.uk",
+     "createDate": "2017-12-15",
+     "expiryDate": "2027-12-15",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.com",
+     "createDate": "2017-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.de",
+     "createDate": "2025-09-08",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.eu",
+     "createDate": "2023-05-23",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.family",
+     "createDate": "2023-05-23",
+     "expiryDate": "2024-05-23",
+     "lastSeen": "2024-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.fyi",
+     "createDate": "2023-09-02",
+     "expiryDate": "2024-09-02",
+     "lastSeen": "2024-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.life",
+     "createDate": "2023-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.live",
+     "createDate": "2022-10-02",
+     "expiryDate": "2025-10-02",
+     "lastSeen": "2025-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.net",
+     "createDate": "2022-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.one",
+     "createDate": "2019-03-09",
+     "expiryDate": "2021-03-09",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.online",
+     "createDate": "2022-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.org",
+     "createDate": "2024-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.pro",
+     "createDate": "2022-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.shop",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.site",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.top",
+     "createDate": "2025-01-07",
+     "expiryDate": "2026-01-07",
+     "lastSeen": "2026-03-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.uk",
+     "createDate": "2023-04-27",
+     "expiryDate": "2027-04-27",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.website",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "datadosh.work",
+     "createDate": "2022-05-04",
+     "expiryDate": "2025-05-04",
+     "lastSeen": "2025-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadosh.xyz",
+     "createDate": "2026-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoth.xyz",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadothy.com.br",
+     "createDate": "2025-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadough.ai",
+     "createDate": "2024-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadough.com",
+     "createDate": "2020-12-15",
+     "expiryDate": "2027-12-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadough.xyz",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadoughp.com",
+     "createDate": "2020-11-27",
+     "expiryDate": "2021-11-27",
+     "lastSeen": "2020-11-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 324,
+   "currentPage": 4,
+   "totalPages": 4,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "datadoughy.xyz",
+     "createDate": "2026-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadrophq.com",
+     "createDate": "2025-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datadrophq.net",
+     "createDate": "2025-04-03",
+     "expiryDate": "2026-04-03",
+     "lastSeen": "2026-06-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "dataduxhq.com",
+     "createDate": "2019-10-31",
+     "expiryDate": "2024-10-31",
+     "lastSeen": "2024-12-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "dataduxhq.net",
+     "createDate": "2019-10-31",
+     "expiryDate": "2024-10-31",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "datagodhq.com",
+     "createDate": "2020-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datagogh.com",
+     "createDate": "2024-08-07",
+     "expiryDate": "2025-08-07",
+     "lastSeen": "2025-10-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "datagogh.xyz",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "dataloghi.com",
+     "createDate": "2025-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.ai",
+     "createDate": "2025-01-29",
+     "expiryDate": "2027-01-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.cl",
+     "createDate": "2026-05-15",
+     "expiryDate": "2028-05-15",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.com",
+     "createDate": "2020-12-01",
+     "expiryDate": "2028-12-01",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.in",
+     "createDate": "2021-03-30",
+     "expiryDate": "2026-03-30",
+     "lastSeen": "2026-06-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "datalogiq.info",
+     "createDate": "2025-11-19",
+     "expiryDate": "2027-11-19",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.io",
+     "createDate": "2025-01-29",
+     "expiryDate": "2027-01-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogiq.net",
+     "createDate": "2008-03-14",
+     "expiryDate": "2027-09-25",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "datalogzhq.io",
+     "createDate": "2026-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "datamobhq.com",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "datanghq.com",
+     "createDate": "2025-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "dataoghq.com",
+     "createDate": "2022-02-02",
+     "expiryDate": "2023-02-02",
+     "lastSeen": "2023-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "datatohq.com",
+     "createDate": "2014-03-09",
+     "expiryDate": "2023-03-09",
+     "lastSeen": "2023-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "datdoghq.com",
+     "createDate": "2023-06-09",
+     "expiryDate": "2024-06-09",
+     "lastSeen": "2024-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "datumdoghq.com",
+     "createDate": "2021-03-23",
+     "expiryDate": "2025-03-23",
+     "lastSeen": "2025-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "dcataloghq.com",
+     "createDate": "2026-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

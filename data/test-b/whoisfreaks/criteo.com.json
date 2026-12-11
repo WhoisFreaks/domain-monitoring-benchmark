@@ -1,0 +1,4500 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 1,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpbWVvLnJ1IiwiY3VycmVudFBhZ2UiOjF9",
+   "domains": [
+    {
+     "domainName": "c-itdo.work",
+     "createDate": "2025-09-08",
+     "expiryDate": "2026-09-08",
+     "lastSeen": "2025-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "c-itec.com",
+     "createDate": "2012-11-11",
+     "expiryDate": "2014-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "c-item.com",
+     "createDate": "2025-03-31",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2025-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "c-rite.com",
+     "createDate": "2025-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "c-rite.kr",
+     "createDate": "2009-03-10",
+     "expiryDate": "2023-03-10",
+     "lastSeen": "2022-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "c-ritmo.com",
+     "createDate": "2009-12-17",
+     "expiryDate": "2014-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "caiteo.com",
+     "createDate": "2024-01-21",
+     "expiryDate": "2027-01-21",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "cariteo.fr",
+     "createDate": "2026-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "ceiteo.com",
+     "createDate": "2020-09-09",
+     "expiryDate": "2021-09-09",
+     "lastSeen": "2020-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "ceriteo.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "cfiteo.bond",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "chiteo.com",
+     "createDate": "2025-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "chiteo.me",
+     "createDate": "2012-03-13",
+     "expiryDate": "2021-03-13",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "chiteo.us",
+     "createDate": "2012-03-13",
+     "expiryDate": "2015-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "chriteo.app",
+     "createDate": "2026-09-28",
+     "expiryDate": "2027-09-28",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "chriteo.com",
+     "createDate": "2026-10-23",
+     "expiryDate": "2026-10-23",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "ciiteo.com",
+     "createDate": "2024-02-26",
+     "expiryDate": "2025-02-26",
+     "lastSeen": "2025-04-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "ciiteo.fr",
+     "createDate": "2025-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "ciriteo.com",
+     "createDate": "2024-10-31",
+     "expiryDate": "2025-10-31",
+     "lastSeen": "2026-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "cirteo.com",
+     "createDate": "2016-12-26",
+     "expiryDate": "2027-12-26",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.ai",
+     "createDate": "2025-04-05",
+     "expiryDate": "2027-04-05",
+     "lastSeen": "2026-04-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.at",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.be",
+     "createDate": "2006-10-25",
+     "lastSeen": "2024-07-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "citeo.biz",
+     "createDate": "2017-06-14",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.brussels",
+     "createDate": "2014-10-03",
+     "expiryDate": "2025-10-03",
+     "lastSeen": "2025-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.cn",
+     "createDate": "2023-11-11",
+     "expiryDate": "2026-11-11",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.co",
+     "createDate": "2014-08-15",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.com",
+     "createDate": "2009-04-08",
+     "expiryDate": "2026-04-08",
+     "lastSeen": "2025-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.com.br",
+     "createDate": "2026-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.cz",
+     "createDate": "2014-08-15",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.de",
+     "lastSeen": "2024-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.eco",
+     "createDate": "2017-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.eu",
+     "createDate": "2017-06-14",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.fr",
+     "createDate": "2015-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.group",
+     "createDate": "2026-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.info",
+     "createDate": "2014-08-15",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.it",
+     "createDate": "2014-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.li",
+     "createDate": "2014-08-15",
+     "lastSeen": "2026-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.me",
+     "createDate": "2014-08-15",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.media",
+     "createDate": "2017-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.net",
+     "createDate": "2007-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.news",
+     "createDate": "2017-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.nl",
+     "createDate": "2011-06-15",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.org",
+     "createDate": "2008-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2025-05-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.page",
+     "createDate": "2023-03-13",
+     "expiryDate": "2026-03-13",
+     "lastSeen": "2026-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.paris",
+     "createDate": "2017-06-14",
+     "expiryDate": "2026-06-14",
+     "lastSeen": "2026-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.pl",
+     "createDate": "2012-05-14",
+     "expiryDate": "2026-05-14",
+     "lastSeen": "2025-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.ru",
+     "createDate": "2024-12-25",
+     "expiryDate": "2026-12-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.se",
+     "createDate": "2013-06-27",
+     "expiryDate": "2026-06-27",
+     "lastSeen": "2026-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.services",
+     "createDate": "2017-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.shop",
+     "createDate": "2026-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.solutions",
+     "createDate": "2017-06-14",
+     "expiryDate": "2026-06-14",
+     "lastSeen": "2025-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.su",
+     "createDate": "2023-12-14",
+     "expiryDate": "2024-12-14",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.tech",
+     "createDate": "2024-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.us",
+     "createDate": "2014-08-15",
+     "expiryDate": "2025-08-14",
+     "lastSeen": "2025-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "citeo.xyz",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "cliteo.com",
+     "createDate": "2021-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "cliteo.fr",
+     "createDate": "2021-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "cniteo.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "crateo.app",
+     "createDate": "2025-09-27",
+     "expiryDate": "2026-09-27",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.cl",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.co.uk",
+     "createDate": "2025-12-14",
+     "expiryDate": "2027-12-14",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.com",
+     "createDate": "2012-08-12",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.cyou",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.dev",
+     "createDate": "2026-04-18",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.io",
+     "createDate": "2023-06-15",
+     "expiryDate": "2026-06-15",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.it",
+     "createDate": "2022-06-07",
+     "expiryDate": "2027-07-30",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.my.id",
+     "createDate": "2026-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.net",
+     "createDate": "2022-01-04",
+     "expiryDate": "2024-01-04",
+     "lastSeen": "2023-02-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "crateo.nl",
+     "createDate": "2026-03-06",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.online",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.shop",
+     "createDate": "2026-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "crateo.store",
+     "createDate": "2026-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "crcteo.men",
+     "createDate": "2018-07-18",
+     "expiryDate": "2019-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "creiteo.com",
+     "createDate": "2017-05-04",
+     "expiryDate": "2018-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.com",
+     "createDate": "2021-04-18",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.dev",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.net",
+     "createDate": "2023-03-03",
+     "expiryDate": "2025-03-02",
+     "lastSeen": "2024-03-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "creteo.online",
+     "createDate": "2024-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.org",
+     "createDate": "2024-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.ru",
+     "createDate": "2018-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "creteo.tk",
+     "lastSeen": "2023-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "cribeo.com",
+     "createDate": "2013-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2025-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "cribeo.net",
+     "createDate": "2013-05-15",
+     "expiryDate": "2014-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "cribeo.org",
+     "createDate": "2013-05-15",
+     "expiryDate": "2014-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "criceo.com",
+     "createDate": "2024-01-08",
+     "expiryDate": "2025-01-08",
+     "lastSeen": "2024-01-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "criceo.net",
+     "createDate": "2020-02-12",
+     "expiryDate": "2021-02-12",
+     "lastSeen": "2020-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crideo.com",
+     "createDate": "2026-01-22",
+     "expiryDate": "2029-01-22",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "crideo.es",
+     "lastSeen": "2025-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "crieo.com",
+     "createDate": "2015-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crieto.com",
+     "createDate": "2015-07-06",
+     "expiryDate": "2016-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criiteo.com",
+     "createDate": "2022-08-04",
+     "expiryDate": "2023-08-04",
+     "lastSeen": "2023-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "crikeo.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "crileo.com",
+     "createDate": "2025-09-19",
+     "expiryDate": "2028-09-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crileo.com.ar",
+     "createDate": "2024-12-10",
+     "expiryDate": "2025-12-10",
+     "lastSeen": "2025-02-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "crilteo.com",
+     "createDate": "2024-01-21",
+     "expiryDate": "2025-01-21",
+     "lastSeen": "2025-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "crimeo.app",
+     "createDate": "2026-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-03-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "crimeo.com",
+     "createDate": "2011-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "crimeo.info",
+     "createDate": "2017-08-14",
+     "expiryDate": "2018-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crimeo.ru",
+     "createDate": "2015-03-19",
+     "expiryDate": "2020-03-19",
+     "lastSeen": "2020-04-03",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 2,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpdGVsLmNhIiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "crineo.com",
+     "createDate": "2025-09-02",
+     "expiryDate": "2028-09-02",
+     "lastSeen": "2025-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crineo.de",
+     "createDate": "2013-08-31",
+     "expiryDate": "2026-10-28",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "crineo.fr",
+     "createDate": "2026-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "crineo.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "crineo.org",
+     "createDate": "2013-08-31",
+     "expiryDate": "2014-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "cripeo.dk",
+     "createDate": "2016-04-18",
+     "expiryDate": "2020-04-30",
+     "lastSeen": "2020-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "cripteo.com",
+     "createDate": "2018-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "cripteo.net",
+     "createDate": "2022-03-30",
+     "expiryDate": "2023-03-30",
+     "lastSeen": "2023-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "cripteo.xyz",
+     "createDate": "2022-02-25",
+     "expiryDate": "2024-02-25",
+     "lastSeen": "2023-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "crireo.com",
+     "createDate": "2020-09-09",
+     "expiryDate": "2021-09-09",
+     "lastSeen": "2020-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "criseo.blogspot.it",
+     "lastSeen": "2025-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criseo.com",
+     "createDate": "2005-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criseo.de",
+     "createDate": "2010-04-14",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criseo.es",
+     "lastSeen": "2025-11-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "criseo.it",
+     "createDate": "2015-06-14",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criseo.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "criseo.online",
+     "createDate": "2022-01-04",
+     "expiryDate": "2023-01-04",
+     "lastSeen": "2023-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "cristeo.com",
+     "createDate": "2009-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "cristeo.fr",
+     "createDate": "2007-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "crit9o.sbs",
+     "createDate": "2025-11-08",
+     "expiryDate": "2026-11-08",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "critao.com",
+     "createDate": "2019-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critao.net",
+     "createDate": "2021-01-20",
+     "expiryDate": "2023-01-20",
+     "lastSeen": "2022-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "critbo.buzz",
+     "createDate": "2020-01-14",
+     "expiryDate": "2021-01-14",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critceo.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "critco.com",
+     "createDate": "2015-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "critco.com.br",
+     "lastSeen": "2022-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "critco.eu",
+     "createDate": "2026-11-05",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critco.lk",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "critco.net",
+     "createDate": "2006-06-29",
+     "expiryDate": "2028-06-29",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite-o.com",
+     "createDate": "2024-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.autos",
+     "createDate": "2023-03-28",
+     "expiryDate": "2025-03-28",
+     "lastSeen": "2024-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.biz",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.bond",
+     "createDate": "2023-05-31",
+     "expiryDate": "2024-05-31",
+     "lastSeen": "2024-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "crite.cbg.ru",
+     "isDropped": true
+    },
+    {
+     "domainName": "crite.co",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.com.au",
+     "lastSeen": "2025-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.de",
+     "createDate": "2015-05-28",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.fr",
+     "createDate": "2021-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.info",
+     "createDate": "2021-11-25",
+     "expiryDate": "2022-11-25",
+     "lastSeen": "2023-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.life",
+     "createDate": "2020-02-20",
+     "expiryDate": "2021-02-20",
+     "lastSeen": "2020-02-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.net",
+     "createDate": "2012-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.org",
+     "createDate": "2021-07-28",
+     "expiryDate": "2027-07-28",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.pl",
+     "createDate": "2026-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.re",
+     "createDate": "2011-12-02",
+     "expiryDate": "2027-01-06",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.shop",
+     "createDate": "2021-04-22",
+     "expiryDate": "2022-04-22",
+     "lastSeen": "2021-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.store",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.us",
+     "createDate": "2015-02-18",
+     "expiryDate": "2016-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite.world",
+     "createDate": "2023-07-07",
+     "expiryDate": "2025-07-07",
+     "lastSeen": "2024-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "crite0.com",
+     "createDate": "2022-02-21",
+     "expiryDate": "2023-02-21",
+     "lastSeen": "2023-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.club",
+     "createDate": "2020-05-29",
+     "expiryDate": "2021-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.com",
+     "createDate": "2005-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.com.br",
+     "createDate": "2026-03-16",
+     "expiryDate": "2031-03-16",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.es",
+     "lastSeen": "2026-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.fr",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.net",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critea.today",
+     "createDate": "2020-12-16",
+     "expiryDate": "2021-12-16",
+     "lastSeen": "2020-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.africa",
+     "createDate": "2024-01-31",
+     "expiryDate": "2025-01-31",
+     "lastSeen": "2025-02-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "critec.agency",
+     "createDate": "2019-04-12",
+     "expiryDate": "2020-04-12",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.ai",
+     "createDate": "2025-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.app",
+     "createDate": "2018-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.co.ke",
+     "createDate": "2025-06-10",
+     "expiryDate": "2026-06-10",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.co.uk",
+     "createDate": "2006-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.com",
+     "createDate": "1996-12-26",
+     "expiryDate": "2031-12-25",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.com.br",
+     "createDate": "2014-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.de",
+     "createDate": "2000-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.design",
+     "createDate": "2016-03-23",
+     "expiryDate": "2017-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.dev",
+     "createDate": "2023-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.dk",
+     "createDate": "2020-02-11",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.es",
+     "lastSeen": "2024-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.eu",
+     "createDate": "2006-05-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.fr",
+     "createDate": "2018-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.it",
+     "createDate": "2023-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.lat",
+     "createDate": "2026-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.net",
+     "createDate": "2018-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.nl",
+     "createDate": "2018-10-16",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.org",
+     "createDate": "2021-07-13",
+     "expiryDate": "2023-07-13",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.pt",
+     "createDate": "2007-01-16",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.ro",
+     "createDate": "2023-08-30",
+     "expiryDate": "2026-08-29",
+     "lastSeen": "2025-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.ru",
+     "createDate": "2019-07-30",
+     "expiryDate": "2020-07-30",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.site",
+     "createDate": "2026-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.uk",
+     "createDate": "2019-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.us",
+     "createDate": "2002-05-16",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.xxx",
+     "createDate": "2011-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "critec.xyz",
+     "createDate": "2026-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteco.com",
+     "createDate": "2014-04-03",
+     "expiryDate": "2015-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "crited.com",
+     "createDate": "2026-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "crited.de",
+     "createDate": "2022-05-17",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "critee.app",
+     "createDate": "2021-03-11",
+     "expiryDate": "2023-03-11",
+     "lastSeen": "2023-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "critee.com",
+     "createDate": "2023-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "critee.net",
+     "createDate": "2020-04-26",
+     "expiryDate": "2023-04-26",
+     "lastSeen": "2022-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteeo.com",
+     "createDate": "2022-07-27",
+     "expiryDate": "2023-07-27",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteg.com",
+     "createDate": "2021-03-06",
+     "expiryDate": "2026-03-06",
+     "lastSeen": "2026-04-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "critego.com",
+     "createDate": "2017-01-12",
+     "expiryDate": "2018-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critei.com",
+     "createDate": "2024-09-23",
+     "expiryDate": "2025-09-23",
+     "lastSeen": "2024-09-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "critek.com",
+     "createDate": "2004-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critek.net",
+     "createDate": "2020-03-17",
+     "expiryDate": "2025-03-17",
+     "lastSeen": "2025-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "critek.org",
+     "createDate": "2011-07-06",
+     "expiryDate": "2014-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "critek.pt",
+     "createDate": "2019-01-21",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critek.ru",
+     "createDate": "2010-11-14",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.ca",
+     "createDate": "2026-09-29",
+     "expiryDate": "2027-09-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 3,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpdGVvLmZseSIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "critel.com",
+     "createDate": "2009-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.de",
+     "createDate": "2001-07-13",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.eu",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.fr",
+     "createDate": "1999-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.in",
+     "createDate": "2024-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.info",
+     "createDate": "2002-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.li",
+     "createDate": "2010-11-29",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "critel.net",
+     "createDate": "2001-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "critelo.com",
+     "createDate": "2024-02-11",
+     "expiryDate": "2026-02-11",
+     "lastSeen": "2026-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "critem.com",
+     "createDate": "2024-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critem.lol",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critem.shop",
+     "createDate": "2022-06-29",
+     "expiryDate": "2023-06-29",
+     "lastSeen": "2023-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critem.store",
+     "createDate": "2021-10-29",
+     "expiryDate": "2022-10-29",
+     "lastSeen": "2022-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "critem.tw",
+     "createDate": "2021-03-04",
+     "expiryDate": "2022-03-04",
+     "lastSeen": "2022-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "critemo.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "criten.ch",
+     "createDate": "2012-09-28",
+     "lastSeen": "2024-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.cn",
+     "createDate": "2026-07-30",
+     "expiryDate": "2027-07-30",
+     "lastSeen": "2026-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.com",
+     "createDate": "2002-07-30",
+     "expiryDate": "2027-07-30",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.info",
+     "createDate": "2014-03-11",
+     "expiryDate": "2015-03-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.net",
+     "createDate": "2000-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.org",
+     "createDate": "2021-12-12",
+     "expiryDate": "2022-12-12",
+     "lastSeen": "2023-01-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criten.se",
+     "createDate": "2005-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ad",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2025-12-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.adult",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ae",
+     "lastSeen": "2026-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.africa",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ai",
+     "createDate": "2018-02-13",
+     "expiryDate": "2028-02-13",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.al",
+     "lastSeen": "2025-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.app",
+     "createDate": "2018-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.aquila.it",
+     "lastSeen": "2025-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.asia",
+     "createDate": "2011-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.at",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.au",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.be",
+     "createDate": "2006-06-15",
+     "lastSeen": "2026-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.beer",
+     "createDate": "2015-08-10",
+     "expiryDate": "2027-08-10",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.bg",
+     "lastSeen": "2024-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.bid",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.biz",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.biz.id",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.br.com",
+     "createDate": "2024-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.buzz",
+     "createDate": "2018-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.by",
+     "createDate": "2013-05-30",
+     "expiryDate": "2027-05-30",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ca",
+     "createDate": "2015-05-03",
+     "expiryDate": "2027-05-03",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cam",
+     "createDate": "2025-05-22",
+     "expiryDate": "2026-05-22",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.career",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cfd",
+     "createDate": "2023-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.ch",
+     "createDate": "2008-01-17",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cl",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.click",
+     "createDate": "2025-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cloud",
+     "createDate": "2023-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.club",
+     "createDate": "2023-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cm",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-02-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cn",
+     "createDate": "2010-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co",
+     "createDate": "2024-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.at",
+     "lastSeen": "2025-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.cr",
+     "createDate": "2018-02-12",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.id",
+     "createDate": "2018-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.il",
+     "createDate": "2024-08-20",
+     "expiryDate": "2026-08-20",
+     "lastSeen": "2026-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.co.in",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.kr",
+     "createDate": "2025-08-21",
+     "expiryDate": "2026-08-21",
+     "lastSeen": "2026-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.co.nz",
+     "createDate": "2011-07-07",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.th",
+     "createDate": "2018-03-30",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.uk",
+     "createDate": "2008-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.co.za",
+     "createDate": "2011-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com",
+     "createDate": "2005-06-17",
+     "expiryDate": "2035-06-17",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.ar",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.br",
+     "createDate": "2011-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.cn",
+     "createDate": "2010-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.de",
+     "createDate": "2024-11-26",
+     "expiryDate": "2026-11-26",
+     "lastSeen": "2026-01-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.com.ee",
+     "createDate": "2018-04-12",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.es",
+     "lastSeen": "2025-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.hr",
+     "createDate": "2013-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.ht",
+     "createDate": "2009-09-03",
+     "expiryDate": "2026-09-03",
+     "lastSeen": "2025-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.mk",
+     "createDate": "2013-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.mx",
+     "createDate": "2013-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.my",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.pl",
+     "createDate": "2013-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.sg",
+     "createDate": "2015-12-22",
+     "expiryDate": "2027-12-22",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.tr",
+     "createDate": "2018-04-02",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.tw",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.com.ua",
+     "createDate": "2013-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.contact",
+     "createDate": "2020-12-01",
+     "expiryDate": "2024-12-01",
+     "lastSeen": "2024-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.cr",
+     "createDate": "2018-02-12",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cy",
+     "lastSeen": "2025-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.cz",
+     "createDate": "2009-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.de",
+     "createDate": "2007-05-17",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.de.com",
+     "createDate": "2025-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.deal",
+     "createDate": "2024-09-13",
+     "expiryDate": "2027-09-13",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.dev",
+     "createDate": "2019-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.dk",
+     "createDate": "2008-01-17",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.eat",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ee",
+     "createDate": "2013-07-19",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.email",
+     "createDate": "2016-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.es",
+     "lastSeen": "2024-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.eu",
+     "createDate": "2006-06-15",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.eu.com",
+     "createDate": "2023-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.fast",
+     "createDate": "2025-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.fi",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.fly",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 4,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpdGVvLndpbiIsImN1cnJlbnRQYWdlIjo0fQ==",
+   "domains": [
+    {
+     "domainName": "criteo.fr",
+     "createDate": "2006-06-15",
+     "expiryDate": "2035-05-25",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.free",
+     "createDate": "2025-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.gb.net",
+     "createDate": "2025-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.gift",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.global",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.gr",
+     "createDate": "2009-06-01",
+     "expiryDate": "2029-05-01",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.here",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.hk",
+     "createDate": "2009-09-07",
+     "expiryDate": "2027-09-07",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.host",
+     "createDate": "2023-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.hosting",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.hot",
+     "createDate": "2025-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.hr",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.hu",
+     "createDate": "2018-12-06",
+     "expiryDate": "2028-12-12",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.icu",
+     "createDate": "2025-06-13",
+     "expiryDate": "2026-06-13",
+     "lastSeen": "2026-08-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.id",
+     "createDate": "2018-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ie",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.in",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.info",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ir",
+     "lastSeen": "2025-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.it",
+     "createDate": "2008-01-22",
+     "expiryDate": "2027-05-30",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.it.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.jp",
+     "createDate": "2008-01-18",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.kr",
+     "createDate": "2016-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-06-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.li",
+     "createDate": "2013-05-29",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.llc",
+     "createDate": "2021-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.loan",
+     "createDate": "2018-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.lt",
+     "createDate": "2022-08-26",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.lu",
+     "createDate": "2013-05-29",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.lv",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ma",
+     "createDate": "2018-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.markets",
+     "createDate": "2018-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.me",
+     "createDate": "2015-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.media",
+     "createDate": "2016-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.mk",
+     "createDate": "2013-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ml",
+     "createDate": "2023-07-17",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.mobi",
+     "createDate": "2008-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.music",
+     "createDate": "2024-10-08",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.mx",
+     "createDate": "2013-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.my",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.my.id",
+     "createDate": "2026-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.name",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.net",
+     "createDate": "2005-06-17",
+     "expiryDate": "2035-06-17",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ng",
+     "createDate": "2018-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.nl",
+     "createDate": "2008-01-17",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.no",
+     "createDate": "2018-02-21",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.now",
+     "createDate": "2024-09-13",
+     "expiryDate": "2027-09-13",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.nu",
+     "createDate": "2013-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.nz",
+     "createDate": "2018-02-13",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.onl",
+     "createDate": "2023-09-11",
+     "expiryDate": "2025-09-11",
+     "lastSeen": "2025-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.online",
+     "createDate": "2022-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.org",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.org.cn",
+     "createDate": "2024-03-11",
+     "expiryDate": "2026-03-11",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.paris",
+     "createDate": "2018-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.pay",
+     "createDate": "2026-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ph",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.pl",
+     "createDate": "2009-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.porn",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.pro",
+     "createDate": "2010-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.pt",
+     "createDate": "2013-01-06",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.qa",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.rest",
+     "createDate": "2025-11-15",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ro",
+     "createDate": "2019-01-13",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.rs",
+     "createDate": "2018-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ru",
+     "createDate": "2008-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.ru.com",
+     "createDate": "2025-06-28",
+     "expiryDate": "2026-06-28",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sbs",
+     "createDate": "2024-07-08",
+     "expiryDate": "2026-07-08",
+     "lastSeen": "2025-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.se",
+     "createDate": "2009-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.services",
+     "createDate": "2017-08-18",
+     "expiryDate": "2018-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sex",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sexy",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sg",
+     "createDate": "2015-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.shop",
+     "createDate": "2025-03-27",
+     "expiryDate": "2026-03-27",
+     "lastSeen": "2026-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.si",
+     "createDate": "2013-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.site",
+     "createDate": "2023-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sk",
+     "createDate": "2018-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.sn",
+     "createDate": "2018-03-28",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.space",
+     "createDate": "2023-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.spot",
+     "createDate": "2025-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.store",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.su",
+     "createDate": "2024-10-16",
+     "expiryDate": "2025-10-16",
+     "lastSeen": "2025-10-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.sucks",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.talk",
+     "createDate": "2025-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tech",
+     "createDate": "2019-04-20",
+     "expiryDate": "2027-04-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tel",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tk",
+     "lastSeen": "2024-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tm",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.top",
+     "createDate": "2024-11-22",
+     "expiryDate": "2026-11-22",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tr",
+     "createDate": "2024-09-24",
+     "expiryDate": "2025-09-23",
+     "lastSeen": "2025-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tv",
+     "createDate": "2016-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.tw",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.uk",
+     "createDate": "2019-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.uk.com",
+     "createDate": "2024-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.uk.net",
+     "createDate": "2025-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.us",
+     "createDate": "2009-12-18",
+     "expiryDate": "2027-12-17",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.us.com",
+     "createDate": "2024-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.vip",
+     "createDate": "2026-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.vn",
+     "createDate": "2013-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.wang",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.website",
+     "createDate": "2016-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.win",
+     "createDate": "2018-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 5,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpdGV4LnNpdGUiLCJjdXJyZW50UGFnZSI6NX0=",
+   "domains": [
+    {
+     "domainName": "criteo.work",
+     "createDate": "2018-03-15",
+     "expiryDate": "2025-03-15",
+     "lastSeen": "2025-05-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteo.ws",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.xxx",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.xyz",
+     "createDate": "2018-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo.you",
+     "createDate": "2025-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteo5.com",
+     "createDate": "2024-08-07",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2026-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteoa.com",
+     "createDate": "2022-01-28",
+     "expiryDate": "2023-01-28",
+     "lastSeen": "2022-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteob.com",
+     "createDate": "2022-01-28",
+     "expiryDate": "2023-01-28",
+     "lastSeen": "2022-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteog.cf",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteog.ga",
+     "lastSeen": "2023-05-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteog.gq",
+     "lastSeen": "2023-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteog.ml",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteog.tk",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteol.cc",
+     "createDate": "2025-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteol.ru",
+     "createDate": "2020-12-03",
+     "expiryDate": "2023-01-03",
+     "lastSeen": "2022-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteon.co.kr",
+     "createDate": "2026-06-02",
+     "expiryDate": "2029-06-02",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteon.com",
+     "createDate": "2005-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteon.net",
+     "createDate": "2017-04-24",
+     "expiryDate": "2018-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteon.xyz",
+     "createDate": "2022-12-08",
+     "expiryDate": "2023-12-08",
+     "lastSeen": "2024-01-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteoo.com",
+     "createDate": "2026-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteoo.com.de",
+     "createDate": "2024-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2025-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteop.site",
+     "createDate": "2023-07-20",
+     "expiryDate": "2024-07-20",
+     "lastSeen": "2024-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteor.world",
+     "createDate": "2018-08-08",
+     "expiryDate": "2019-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteos.com",
+     "createDate": "2003-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteos.net",
+     "createDate": "2023-09-28",
+     "expiryDate": "2024-09-28",
+     "lastSeen": "2024-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "criteos.org",
+     "createDate": "2003-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteos.sa.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2026-02-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteox.com",
+     "createDate": "2013-09-04",
+     "expiryDate": "2014-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "critep.click",
+     "createDate": "2026-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "critep.com",
+     "createDate": "2021-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critepo.com",
+     "createDate": "2015-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteq.com",
+     "createDate": "2025-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteq.com.br",
+     "createDate": "2025-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteq.xyz",
+     "createDate": "2021-03-24",
+     "expiryDate": "2022-03-24",
+     "lastSeen": "2022-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.ai",
+     "createDate": "2025-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.app",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.beer",
+     "createDate": "2025-11-15",
+     "expiryDate": "2026-11-15",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.biz",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.co",
+     "createDate": "2026-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.com",
+     "createDate": "1998-01-13",
+     "expiryDate": "2031-01-12",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.com.ar",
+     "createDate": "2000-12-28",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.com.br",
+     "createDate": "2025-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.ee",
+     "createDate": "2026-11-01",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.es",
+     "lastSeen": "2025-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "criter.ia.br",
+     "createDate": "2025-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.info",
+     "createDate": "2016-06-15",
+     "expiryDate": "2017-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.io",
+     "createDate": "2025-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.it",
+     "createDate": "2015-09-17",
+     "expiryDate": "2024-09-17",
+     "lastSeen": "2024-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.lol",
+     "createDate": "2026-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.net",
+     "createDate": "2004-10-20",
+     "expiryDate": "2029-10-20",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.online",
+     "createDate": "2018-03-24",
+     "expiryDate": "2019-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.org",
+     "createDate": "2025-05-26",
+     "expiryDate": "2026-05-26",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.shop",
+     "createDate": "2022-01-23",
+     "expiryDate": "2023-01-23",
+     "lastSeen": "2022-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.site",
+     "createDate": "2025-05-30",
+     "expiryDate": "2026-05-30",
+     "lastSeen": "2026-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "criter.tr",
+     "createDate": "2025-08-18",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.us",
+     "createDate": "2016-03-26",
+     "expiryDate": "2017-03-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "criter.work",
+     "createDate": "2022-02-28",
+     "expiryDate": "2023-02-28",
+     "lastSeen": "2023-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "criter.xyz",
+     "createDate": "2026-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.ai",
+     "createDate": "2025-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.ca",
+     "createDate": "2025-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.com",
+     "createDate": "2015-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.com.br",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.net",
+     "createDate": "2025-12-30",
+     "expiryDate": "2031-12-30",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "critero.se",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.ca",
+     "createDate": "2012-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.click",
+     "createDate": "2023-11-13",
+     "expiryDate": "2024-11-13",
+     "lastSeen": "2024-12-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "crites.com",
+     "createDate": "1999-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.dev",
+     "createDate": "2022-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.fr",
+     "createDate": "2005-07-25",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-10-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.garden",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.io",
+     "createDate": "2022-02-19",
+     "expiryDate": "2025-02-19",
+     "lastSeen": "2024-02-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "crites.me",
+     "createDate": "2021-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.net",
+     "createDate": "2000-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.org",
+     "createDate": "1997-02-19",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.us",
+     "createDate": "2012-07-04",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.wedding",
+     "createDate": "2022-04-18",
+     "expiryDate": "2023-04-18",
+     "lastSeen": "2023-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.ws",
+     "createDate": "2001-08-30",
+     "expiryDate": "2029-08-30",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crites.xyz",
+     "createDate": "2023-11-13",
+     "expiryDate": "2024-11-13",
+     "lastSeen": "2024-12-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "critet.click",
+     "createDate": "2026-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critet.com",
+     "createDate": "2022-03-31",
+     "expiryDate": "2023-03-31",
+     "lastSeen": "2023-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "critet.xyz",
+     "createDate": "2021-02-07",
+     "expiryDate": "2028-02-07",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteto.com",
+     "createDate": "2018-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "criteu.com",
+     "createDate": "2023-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critev.com",
+     "createDate": "2016-12-29",
+     "expiryDate": "2030-12-29",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "critevo.com",
+     "createDate": "2025-01-07",
+     "expiryDate": "2028-01-07",
+     "lastSeen": "2025-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critevo.jp",
+     "createDate": "2025-07-28",
+     "expiryDate": "2026-08-31",
+     "lastSeen": "2026-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "critex.ae",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.co.uk",
+     "createDate": "2016-04-18",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.co.za",
+     "createDate": "2026-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.com",
+     "createDate": "2004-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.com.br",
+     "createDate": "2019-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.de",
+     "createDate": "2007-06-25",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.fr",
+     "createDate": "2015-05-13",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.gmbh",
+     "createDate": "2016-06-22",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.info",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.net",
+     "createDate": "2026-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.org",
+     "createDate": "2016-06-13",
+     "expiryDate": "2028-06-13",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.ovh",
+     "createDate": "2017-11-19",
+     "expiryDate": "2020-11-19",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.ru",
+     "createDate": "2009-09-06",
+     "expiryDate": "2027-09-06",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.site",
+     "createDate": "2025-08-19",
+     "expiryDate": "2026-08-19",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 6,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY3JpdmVvLmNvbS5iciIsImN1cnJlbnRQYWdlIjo2fQ==",
+   "domains": [
+    {
+     "domainName": "critex.tech",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.uk",
+     "createDate": "2026-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "critex.us",
+     "createDate": "2016-04-08",
+     "expiryDate": "2022-04-07",
+     "lastSeen": "2022-06-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "critey.com",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "critez.com",
+     "createDate": "2006-04-02",
+     "expiryDate": "2025-04-02",
+     "lastSeen": "2025-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "critez.network",
+     "createDate": "2023-09-19",
+     "expiryDate": "2025-09-19",
+     "lastSeen": "2025-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critgeo.com",
+     "createDate": "2009-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critgeo.org",
+     "createDate": "2010-01-29",
+     "expiryDate": "2027-01-29",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "critgo.com",
+     "createDate": "2016-07-31",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critho.life",
+     "createDate": "2026-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "critieo.com",
+     "createDate": "2025-04-13",
+     "expiryDate": "2026-04-13",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critio.co.kr",
+     "createDate": "2024-11-04",
+     "expiryDate": "2025-11-04",
+     "lastSeen": "2024-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "critio.com",
+     "createDate": "2011-07-06",
+     "expiryDate": "2029-07-06",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "critio.link",
+     "createDate": "2024-10-01",
+     "expiryDate": "2026-10-01",
+     "lastSeen": "2025-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "critio.net",
+     "createDate": "2013-09-17",
+     "expiryDate": "2014-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "critio.online",
+     "createDate": "2025-02-08",
+     "expiryDate": "2026-02-08",
+     "lastSeen": "2026-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "critio.store",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "critko.com",
+     "createDate": "2018-07-02",
+     "expiryDate": "2019-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "critleo.com",
+     "createDate": "2020-07-13",
+     "expiryDate": "2021-07-13",
+     "lastSeen": "2020-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "critlo.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critmo.co",
+     "createDate": "2013-03-06",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critmo.com",
+     "createDate": "2013-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.app",
+     "createDate": "2026-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.be",
+     "createDate": "2022-05-03",
+     "expiryDate": "2026-05-09",
+     "lastSeen": "2026-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.biz",
+     "createDate": "2014-02-26",
+     "expiryDate": "2024-02-25",
+     "lastSeen": "2023-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.ca",
+     "createDate": "2023-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.club",
+     "createDate": "2022-11-03",
+     "expiryDate": "2023-11-03",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.co",
+     "createDate": "2010-08-18",
+     "expiryDate": "2026-08-17",
+     "lastSeen": "2026-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.co.uk",
+     "createDate": "2004-04-08",
+     "expiryDate": "2028-04-08",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.com",
+     "createDate": "2008-02-27",
+     "expiryDate": "2025-02-27",
+     "lastSeen": "2024-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.com.cn",
+     "createDate": "2023-11-02",
+     "expiryDate": "2025-11-02",
+     "lastSeen": "2025-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.community",
+     "createDate": "2021-05-20",
+     "expiryDate": "2022-05-20",
+     "lastSeen": "2022-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.de",
+     "createDate": "2014-02-17",
+     "lastSeen": "2026-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.design",
+     "createDate": "2023-05-12",
+     "expiryDate": "2025-05-12",
+     "lastSeen": "2024-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.eu",
+     "lastSeen": "2025-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.fyi",
+     "createDate": "2026-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.id",
+     "isDropped": true
+    },
+    {
+     "domainName": "crito.in",
+     "createDate": "2026-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.info",
+     "createDate": "2002-04-24",
+     "expiryDate": "2027-04-24",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.io",
+     "createDate": "2025-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.my.id",
+     "createDate": "2021-05-07",
+     "expiryDate": "2032-05-07",
+     "lastSeen": "2026-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.net",
+     "createDate": "2001-01-27",
+     "expiryDate": "2033-01-27",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.network",
+     "createDate": "2017-09-22",
+     "expiryDate": "2018-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.nl",
+     "createDate": "2018-01-09",
+     "lastSeen": "2025-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.one",
+     "createDate": "2018-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.online",
+     "createDate": "2021-02-23",
+     "expiryDate": "2027-02-23",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.org",
+     "createDate": "2015-10-06",
+     "expiryDate": "2024-10-06",
+     "lastSeen": "2024-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.ovh",
+     "createDate": "2024-10-01",
+     "expiryDate": "2026-10-01",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.ro",
+     "createDate": "2010-01-27",
+     "expiryDate": "2026-06-25",
+     "lastSeen": "2023-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.se",
+     "createDate": "2010-02-22",
+     "expiryDate": "2026-02-22",
+     "lastSeen": "2026-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.shop",
+     "createDate": "2026-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.si",
+     "createDate": "2026-10-09",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.store",
+     "createDate": "2024-03-14",
+     "expiryDate": "2026-03-14",
+     "lastSeen": "2025-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.tech",
+     "createDate": "2025-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.top",
+     "createDate": "2024-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.uk",
+     "createDate": "2022-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.us",
+     "createDate": "2025-02-10",
+     "expiryDate": "2026-02-10",
+     "lastSeen": "2026-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.world",
+     "createDate": "2026-05-09",
+     "expiryDate": "2029-05-09",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "crito.xyz",
+     "createDate": "2026-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "critoe.com",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critoe.net",
+     "createDate": "2022-12-19",
+     "expiryDate": "2023-12-19",
+     "lastSeen": "2022-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "critoo.com",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critoo.io",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critpo.com",
+     "createDate": "2025-01-12",
+     "expiryDate": "2026-01-12",
+     "lastSeen": "2026-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "critreo.com",
+     "createDate": "2020-06-24",
+     "expiryDate": "2021-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "critro.com",
+     "createDate": "2025-12-21",
+     "expiryDate": "2027-12-21",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critso.com",
+     "createDate": "2024-11-20",
+     "expiryDate": "2028-11-20",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critteo.com",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "critteo.net",
+     "createDate": "2017-02-21",
+     "expiryDate": "2018-02-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.app",
+     "createDate": "2026-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.com",
+     "createDate": "1999-12-08",
+     "expiryDate": "2026-12-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.com.br",
+     "createDate": "2026-07-29",
+     "expiryDate": "2028-07-29",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.de",
+     "createDate": "2002-09-16",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.eu",
+     "createDate": "2006-04-07",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.info",
+     "createDate": "2021-04-25",
+     "expiryDate": "2023-04-25",
+     "lastSeen": "2023-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.io",
+     "createDate": "2025-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.it",
+     "createDate": "2008-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.kr",
+     "createDate": "2025-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.net",
+     "createDate": "2018-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.org",
+     "createDate": "2026-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.ru",
+     "createDate": "2026-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.shop",
+     "createDate": "2025-11-24",
+     "expiryDate": "2026-11-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.store",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "critto.xyz",
+     "createDate": "2026-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "crituo.com",
+     "createDate": "2025-03-24",
+     "expiryDate": "2026-03-24",
+     "lastSeen": "2025-03-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "critvo.ai",
+     "createDate": "2026-03-22",
+     "expiryDate": "2028-03-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critvo.co",
+     "createDate": "2026-07-06",
+     "expiryDate": "2029-07-06",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critvo.com",
+     "createDate": "2026-03-21",
+     "expiryDate": "2029-03-21",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "critvo.io",
+     "createDate": "2026-03-22",
+     "expiryDate": "2028-03-22",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "critvo.net",
+     "createDate": "2026-07-06",
+     "expiryDate": "2029-07-06",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "critvo.org",
+     "createDate": "2026-07-06",
+     "expiryDate": "2029-07-06",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "critwo.com",
+     "createDate": "2022-02-01",
+     "expiryDate": "2023-02-01",
+     "lastSeen": "2022-02-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "critzo.co.uk",
+     "createDate": "2024-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "critzo.com",
+     "createDate": "2024-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "critzo.ga",
+     "lastSeen": "2023-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "critzo.in",
+     "createDate": "2024-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "critzo.xyz",
+     "createDate": "2020-06-20",
+     "expiryDate": "2029-06-20",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "criveo.com",
+     "createDate": "2021-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "criveo.com.ar",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "criveo.com.br",
+     "createDate": "2026-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 654,
+   "currentPage": 7,
+   "totalPages": 7,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "criveo.de",
+     "createDate": "2024-10-10",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.academy",
+     "createDate": "2025-06-09",
+     "expiryDate": "2026-06-09",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.ai",
+     "createDate": "2026-10-24",
+     "expiryDate": "2028-10-24",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.bar",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.bio",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.cafe",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.club",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.com",
+     "createDate": "2015-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.food",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.global",
+     "createDate": "2025-08-06",
+     "expiryDate": "2026-08-06",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.gold",
+     "createDate": "2024-09-12",
+     "expiryDate": "2025-09-12",
+     "lastSeen": "2025-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.health",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.info",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.ink",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.life",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.live",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.lol",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.net",
+     "createDate": "2020-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.online",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.org",
+     "createDate": "2021-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.pizza",
+     "createDate": "2026-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.pro",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.restaurant",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.site",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.store",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.tours",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.travel",
+     "createDate": "2024-07-09",
+     "expiryDate": "2025-07-09",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "crixeo.vip",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.wiki",
+     "createDate": "2024-05-10",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "crixeo.xyz",
+     "createDate": "2026-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "crizeo.com",
+     "createDate": "2020-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "crizeo.space",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "crlteo.com",
+     "createDate": "2016-03-31",
+     "expiryDate": "2024-03-31",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "crlteo.net",
+     "createDate": "2022-05-06",
+     "expiryDate": "2023-05-06",
+     "lastSeen": "2022-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "croteo.com",
+     "createDate": "2024-07-16",
+     "expiryDate": "2025-07-16",
+     "lastSeen": "2024-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "croteo.cool",
+     "createDate": "2020-01-08",
+     "expiryDate": "2021-01-08",
+     "lastSeen": "2020-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "croteo.de",
+     "createDate": "2026-04-30",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "croteo.monster",
+     "createDate": "2020-11-08",
+     "expiryDate": "2021-11-08",
+     "lastSeen": "2020-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "croteo.pl",
+     "createDate": "2021-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "crpteo.com",
+     "createDate": "2022-11-27",
+     "expiryDate": "2023-11-27",
+     "lastSeen": "2022-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "crriteo.com",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2025-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "crteo.com",
+     "createDate": "2024-05-05",
+     "expiryDate": "2025-05-05",
+     "lastSeen": "2024-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "crteo.ru",
+     "createDate": "2025-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "crtieo.com",
+     "createDate": "2022-07-05",
+     "expiryDate": "2023-07-05",
+     "lastSeen": "2023-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "crtiteo.com",
+     "createDate": "2022-03-22",
+     "expiryDate": "2023-03-22",
+     "lastSeen": "2023-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "crtteo.com",
+     "createDate": "2025-02-17",
+     "expiryDate": "2026-02-17",
+     "lastSeen": "2025-02-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "cruiteo.com",
+     "createDate": "2006-07-05",
+     "expiryDate": "2026-07-05",
+     "lastSeen": "2026-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "cryteo.biz",
+     "isDropped": true
+    },
+    {
+     "domainName": "cryteo.com",
+     "createDate": "2006-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "cryteo.org",
+     "createDate": "2015-08-22",
+     "expiryDate": "2023-08-22",
+     "lastSeen": "2023-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "cryteo.ru",
+     "createDate": "2023-04-21",
+     "expiryDate": "2026-05-22",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "ctiteo.com",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "cviteo.ch",
+     "createDate": "2013-02-03",
+     "lastSeen": "2024-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "cviteo.com",
+     "createDate": "2022-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2024-05-20",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

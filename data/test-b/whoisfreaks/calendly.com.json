@@ -1,0 +1,2957 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 419,
+   "currentPage": 1,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY2FsZW5kbGF5LmNvbSIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "caalendly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2024-11-07",
+     "lastSeen": "2024-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "cabendly.com",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "caclendly.com",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "cadendly.com",
+     "createDate": "2019-11-08",
+     "expiryDate": "2030-11-08",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "cadlendly.com",
+     "createDate": "2021-04-01",
+     "expiryDate": "2022-04-01",
+     "lastSeen": "2022-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "caelendly.com",
+     "createDate": "2022-06-02",
+     "expiryDate": "2023-06-02",
+     "lastSeen": "2022-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "caelndly.com",
+     "createDate": "2023-10-16",
+     "expiryDate": "2026-10-16",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "caiendly.app",
+     "createDate": "2026-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "caiendly.com",
+     "createDate": "2026-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "caiendly.net",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-05-24",
+     "lastSeen": "2025-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "caiendly.org",
+     "createDate": "2024-01-21",
+     "expiryDate": "2025-01-21",
+     "lastSeen": "2025-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "cakendly.com",
+     "createDate": "2026-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "caklendly.com",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "cal-endly.com",
+     "createDate": "2023-06-22",
+     "expiryDate": "2024-06-22",
+     "lastSeen": "2024-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "cal4ndly.com",
+     "createDate": "2021-09-07",
+     "expiryDate": "2023-09-07",
+     "lastSeen": "2023-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calaendly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2025-07-28",
+     "lastSeen": "2025-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calandly.com",
+     "createDate": "2016-08-29",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calandly.de",
+     "lastSeen": "2025-06-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "calandly.net",
+     "createDate": "2024-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2025-02-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "calandly.one",
+     "createDate": "2024-03-16",
+     "expiryDate": "2025-03-16",
+     "lastSeen": "2024-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "calcendly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calcndly.com",
+     "createDate": "2021-04-01",
+     "expiryDate": "2022-04-01",
+     "lastSeen": "2022-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "caldendly.com",
+     "createDate": "2019-04-05",
+     "expiryDate": "2031-04-05",
+     "lastSeen": "2025-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "caldndly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2025-07-28",
+     "lastSeen": "2024-08-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "cale3ndly.com",
+     "createDate": "2022-02-22",
+     "expiryDate": "2023-02-22",
+     "lastSeen": "2022-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "caleandly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calebdly.com",
+     "createDate": "2019-01-28",
+     "expiryDate": "2026-01-28",
+     "lastSeen": "2025-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calebndly.com",
+     "createDate": "2022-01-07",
+     "expiryDate": "2023-01-07",
+     "lastSeen": "2022-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "caleddly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "caledndly.com",
+     "createDate": "2018-09-28",
+     "expiryDate": "2026-09-28",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calednly.com",
+     "createDate": "2016-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calednly.pro",
+     "createDate": "2022-06-10",
+     "expiryDate": "2023-06-10",
+     "lastSeen": "2023-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "caleendly.com",
+     "createDate": "2020-07-17",
+     "expiryDate": "2026-07-17",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calehdly.com",
+     "createDate": "2024-07-25",
+     "expiryDate": "2025-07-25",
+     "lastSeen": "2025-09-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calehndly.com",
+     "createDate": "2022-02-15",
+     "expiryDate": "2023-02-15",
+     "lastSeen": "2022-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "caleindly.com",
+     "createDate": "2023-07-11",
+     "expiryDate": "2024-07-11",
+     "lastSeen": "2023-07-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "calejdly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calejndly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "caleldly.com",
+     "createDate": "2021-04-09",
+     "expiryDate": "2022-04-09",
+     "lastSeen": "2022-05-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calelndly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2025-07-28",
+     "lastSeen": "2025-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calemdly.com",
+     "createDate": "2019-02-25",
+     "expiryDate": "2028-02-25",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calemndly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenadly.com",
+     "createDate": "2023-08-10",
+     "expiryDate": "2024-08-10",
+     "lastSeen": "2024-09-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "calenaly.com",
+     "createDate": "2021-04-16",
+     "expiryDate": "2024-04-16",
+     "lastSeen": "2023-04-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "calenbdly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2023-07-28",
+     "lastSeen": "2023-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenbly.com",
+     "createDate": "2020-01-06",
+     "expiryDate": "2025-01-06",
+     "lastSeen": "2025-02-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "calencdly.com",
+     "createDate": "2023-02-14",
+     "expiryDate": "2025-02-14",
+     "lastSeen": "2025-03-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "calencly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2025-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calend-ly.com",
+     "createDate": "2021-08-05",
+     "expiryDate": "2023-08-05",
+     "lastSeen": "2023-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calend-y.com",
+     "createDate": "2019-11-11",
+     "expiryDate": "2020-11-11",
+     "lastSeen": "2019-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calend1ly.com",
+     "createDate": "2022-10-14",
+     "expiryDate": "2023-10-14",
+     "lastSeen": "2023-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calend1y.com",
+     "createDate": "2024-03-25",
+     "expiryDate": "2025-03-25",
+     "lastSeen": "2025-05-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendaly.app",
+     "createDate": "2024-07-08",
+     "expiryDate": "2025-07-08",
+     "lastSeen": "2025-08-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendaly.co",
+     "createDate": "2024-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2025-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendaly.com",
+     "createDate": "2016-12-29",
+     "expiryDate": "2027-12-29",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendaly.org",
+     "createDate": "2024-02-01",
+     "expiryDate": "2025-02-01",
+     "lastSeen": "2025-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.app",
+     "createDate": "2022-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.ch",
+     "createDate": "2024-04-17",
+     "lastSeen": "2024-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.cl",
+     "createDate": "2026-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.cloud",
+     "createDate": "2024-02-08",
+     "expiryDate": "2025-02-08",
+     "lastSeen": "2025-04-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calenday.co",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.co.uk",
+     "createDate": "2022-02-25",
+     "expiryDate": "2025-02-25",
+     "lastSeen": "2025-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.com",
+     "createDate": "2012-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.com.br",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.fit",
+     "createDate": "2025-08-03",
+     "expiryDate": "2027-08-03",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.fr",
+     "createDate": "2024-11-04",
+     "expiryDate": "2025-11-04",
+     "lastSeen": "2025-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "calenday.io",
+     "createDate": "2025-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.me",
+     "createDate": "2026-02-12",
+     "expiryDate": "2027-02-12",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.net",
+     "createDate": "2025-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.org",
+     "createDate": "2013-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.pl",
+     "createDate": "2026-04-26",
+     "expiryDate": "2027-04-26",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.pro",
+     "createDate": "2026-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.ru",
+     "createDate": "2023-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenday.site",
+     "createDate": "2026-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendby.com",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendcly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendcy.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2024-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenddly.com",
+     "createDate": "2018-12-08",
+     "expiryDate": "2026-12-08",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenddy.com",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendely.com",
+     "createDate": "2016-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendey.com",
+     "createDate": "2026-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendfly.com",
+     "createDate": "2023-04-11",
+     "expiryDate": "2025-04-11",
+     "lastSeen": "2025-05-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendfy.app",
+     "createDate": "2023-02-08",
+     "expiryDate": "2026-02-08",
+     "lastSeen": "2025-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendfy.com",
+     "createDate": "2025-04-28",
+     "expiryDate": "2028-04-28",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendfy.com.br",
+     "createDate": "2025-10-19",
+     "expiryDate": "2028-10-19",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendfy.top",
+     "createDate": "2022-07-13",
+     "expiryDate": "2023-07-13",
+     "lastSeen": "2023-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendily.co.uk",
+     "createDate": "2023-07-06",
+     "expiryDate": "2024-07-06",
+     "lastSeen": "2024-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendily.com",
+     "createDate": "2019-01-21",
+     "expiryDate": "2027-01-21",
+     "lastSeen": "2026-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.app",
+     "createDate": "2023-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.co",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.com",
+     "createDate": "2020-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.com.br",
+     "createDate": "2025-11-26",
+     "expiryDate": "2026-11-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.net",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendiy.website",
+     "createDate": "2023-10-01",
+     "expiryDate": "2024-10-01",
+     "lastSeen": "2024-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendkly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2021-07-28",
+     "lastSeen": "2020-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendky.com",
+     "createDate": "2026-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendl6.com",
+     "createDate": "2022-04-08",
+     "expiryDate": "2024-04-08",
+     "lastSeen": "2023-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendl7.com",
+     "createDate": "2022-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2022-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendla.com",
+     "createDate": "2025-08-03",
+     "expiryDate": "2026-08-03",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlay.com",
+     "createDate": "2023-10-17",
+     "expiryDate": "2024-10-17",
+     "lastSeen": "2023-10-18",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 419,
+   "currentPage": 2,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY2FsZW5kbHkuZWR1Y2F0aW9uIiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "calendld.com",
+     "createDate": "2023-02-13",
+     "expiryDate": "2024-02-13",
+     "lastSeen": "2024-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendldy.com",
+     "createDate": "2023-07-18",
+     "expiryDate": "2024-07-18",
+     "lastSeen": "2024-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.app",
+     "createDate": "2026-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.co",
+     "createDate": "2024-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.com",
+     "createDate": "2018-11-26",
+     "expiryDate": "2026-11-26",
+     "lastSeen": "2025-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.fr",
+     "createDate": "2024-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.net",
+     "createDate": "2025-08-04",
+     "expiryDate": "2026-08-04",
+     "lastSeen": "2026-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendle.online",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendle.org",
+     "createDate": "2015-10-05",
+     "expiryDate": "2016-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendley.app",
+     "createDate": "2026-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendley.com",
+     "createDate": "2018-11-02",
+     "expiryDate": "2031-11-02",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendley.net",
+     "createDate": "2023-09-06",
+     "expiryDate": "2027-09-06",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlg.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlgy.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlh.com",
+     "createDate": "2024-05-31",
+     "expiryDate": "2025-05-31",
+     "lastSeen": "2025-07-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlhy.co",
+     "createDate": "2022-11-29",
+     "expiryDate": "2023-11-29",
+     "lastSeen": "2024-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlhy.com",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-03-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendli.app",
+     "createDate": "2024-11-02",
+     "expiryDate": "2025-11-02",
+     "lastSeen": "2025-12-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendli.co",
+     "createDate": "2026-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendli.com",
+     "createDate": "2020-07-24",
+     "expiryDate": "2028-07-24",
+     "lastSeen": "2026-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendli.online",
+     "createDate": "2025-03-05",
+     "expiryDate": "2026-03-05",
+     "lastSeen": "2026-05-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendli.ru",
+     "createDate": "2025-03-05",
+     "expiryDate": "2026-04-07",
+     "lastSeen": "2026-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendliy.com",
+     "createDate": "2024-01-19",
+     "expiryDate": "2025-01-19",
+     "lastSeen": "2025-03-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlj.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlky.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2022-07-28",
+     "lastSeen": "2022-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendll.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.com",
+     "createDate": "2018-03-23",
+     "expiryDate": "2031-03-23",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.icu",
+     "createDate": "2024-04-12",
+     "expiryDate": "2025-04-12",
+     "lastSeen": "2025-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.io",
+     "createDate": "2026-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.net",
+     "createDate": "2024-04-09",
+     "expiryDate": "2025-04-09",
+     "lastSeen": "2025-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlly.one",
+     "createDate": "2024-10-02",
+     "expiryDate": "2025-10-02",
+     "lastSeen": "2025-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.org",
+     "createDate": "2026-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlly.xyz",
+     "createDate": "2025-07-22",
+     "expiryDate": "2026-07-22",
+     "lastSeen": "2026-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlo.com",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendloy.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlpy.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlry.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendls.com",
+     "createDate": "2024-10-29",
+     "expiryDate": "2025-10-29",
+     "lastSeen": "2026-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlt.com",
+     "createDate": "2019-01-25",
+     "expiryDate": "2031-01-25",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlty.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlu.com",
+     "createDate": "2019-08-26",
+     "expiryDate": "2028-08-26",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendluy.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlv.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ac",
+     "createDate": "2024-09-23",
+     "expiryDate": "2026-09-23",
+     "lastSeen": "2025-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.ae",
+     "lastSeen": "2025-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.ai",
+     "createDate": "2023-03-28",
+     "expiryDate": "2027-03-28",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.app",
+     "createDate": "2023-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.asia",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.au",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.band",
+     "createDate": "2025-02-27",
+     "expiryDate": "2026-02-27",
+     "lastSeen": "2026-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.bio",
+     "createDate": "2024-03-31",
+     "expiryDate": "2025-03-31",
+     "lastSeen": "2025-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.biz",
+     "createDate": "2023-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.blog",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.bot",
+     "createDate": "2024-02-03",
+     "expiryDate": "2026-02-03",
+     "lastSeen": "2025-03-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.business",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.buzz",
+     "createDate": "2024-04-09",
+     "expiryDate": "2025-04-09",
+     "lastSeen": "2025-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ca",
+     "createDate": "2016-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cam",
+     "createDate": "2024-01-25",
+     "expiryDate": "2025-01-25",
+     "lastSeen": "2025-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.careers",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cc",
+     "createDate": "2026-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.center",
+     "createDate": "2024-02-27",
+     "expiryDate": "2025-02-27",
+     "lastSeen": "2025-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cfd",
+     "createDate": "2025-02-18",
+     "expiryDate": "2026-02-18",
+     "lastSeen": "2026-04-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.ch",
+     "lastSeen": "2024-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.chat",
+     "createDate": "2026-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.city",
+     "createDate": "2024-03-21",
+     "expiryDate": "2025-03-21",
+     "lastSeen": "2025-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.click",
+     "createDate": "2025-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cloud",
+     "createDate": "2026-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.club",
+     "createDate": "2024-03-08",
+     "expiryDate": "2025-03-08",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cm",
+     "createDate": "2019-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cn",
+     "createDate": "2016-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cn.com",
+     "createDate": "2025-08-29",
+     "expiryDate": "2026-08-29",
+     "lastSeen": "2025-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.co",
+     "createDate": "2016-02-25",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.co.com",
+     "createDate": "2024-05-14",
+     "expiryDate": "2026-05-14",
+     "lastSeen": "2026-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.co.in",
+     "createDate": "2021-08-04",
+     "expiryDate": "2026-08-04",
+     "lastSeen": "2025-08-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.co.kr",
+     "createDate": "2023-03-16",
+     "expiryDate": "2024-03-16",
+     "lastSeen": "2023-09-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.co.nz",
+     "createDate": "2023-06-10",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.co.uk",
+     "createDate": "2018-02-21",
+     "expiryDate": "2028-02-21",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.co.za",
+     "createDate": "2023-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.com",
+     "createDate": "2013-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.com.au",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.com.br",
+     "createDate": "2025-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.com.co",
+     "createDate": "2024-03-06",
+     "expiryDate": "2025-03-06",
+     "lastSeen": "2025-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.com.de",
+     "lastSeen": "2024-06-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.com.in",
+     "createDate": "2024-06-12",
+     "expiryDate": "2025-06-12",
+     "lastSeen": "2025-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.com.mx",
+     "lastSeen": "2026-03-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.com.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.com.se",
+     "createDate": "2024-02-16",
+     "expiryDate": "2025-02-16",
+     "lastSeen": "2025-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.company",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.contact",
+     "createDate": "2025-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.cx",
+     "createDate": "2024-01-08",
+     "expiryDate": "2025-01-08",
+     "lastSeen": "2025-01-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.cz",
+     "createDate": "2021-01-27",
+     "expiryDate": "2024-01-27",
+     "lastSeen": "2024-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.dad",
+     "createDate": "2024-05-29",
+     "expiryDate": "2025-05-29",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.date",
+     "createDate": "2026-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.de",
+     "createDate": "2025-05-30",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.de.com",
+     "createDate": "2025-09-05",
+     "expiryDate": "2026-09-05",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.dev",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.digital",
+     "createDate": "2021-12-14",
+     "expiryDate": "2027-12-14",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.direct",
+     "createDate": "2024-03-08",
+     "expiryDate": "2025-03-08",
+     "lastSeen": "2025-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.download",
+     "createDate": "2025-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-05-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.education",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 419,
+   "currentPage": 3,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY2FsZW5kbHkudWsiLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "calendly.email",
+     "createDate": "2022-08-25",
+     "expiryDate": "2028-08-25",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.es",
+     "lastSeen": "2024-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.eu",
+     "createDate": "2021-06-01",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.eu.com",
+     "createDate": "2025-09-22",
+     "expiryDate": "2026-09-22",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.events",
+     "createDate": "2024-04-02",
+     "expiryDate": "2025-04-02",
+     "lastSeen": "2025-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.fi",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.fo",
+     "createDate": "2023-12-20",
+     "expiryDate": "2024-12-20",
+     "lastSeen": "2024-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.foo",
+     "createDate": "2025-01-06",
+     "expiryDate": "2026-01-06",
+     "lastSeen": "2026-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.fr",
+     "createDate": "2018-02-23",
+     "expiryDate": "2027-02-23",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.fun",
+     "createDate": "2025-12-09",
+     "expiryDate": "2026-12-09",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.gb.net",
+     "createDate": "2026-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.gd",
+     "createDate": "2024-01-05",
+     "expiryDate": "2025-01-05",
+     "lastSeen": "2025-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.gg",
+     "createDate": "2024-06-23",
+     "lastSeen": "2024-06-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.gl",
+     "createDate": "2024-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2025-01-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.gr",
+     "createDate": "2025-01-11",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.gr.com",
+     "createDate": "2025-11-07",
+     "expiryDate": "2026-11-07",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.group",
+     "createDate": "2026-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.guide",
+     "createDate": "2024-09-26",
+     "expiryDate": "2025-09-26",
+     "lastSeen": "2025-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.help",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.icu",
+     "createDate": "2024-01-29",
+     "expiryDate": "2025-01-29",
+     "lastSeen": "2025-03-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.id",
+     "createDate": "2024-02-08",
+     "expiryDate": "2026-02-08",
+     "lastSeen": "2025-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.in",
+     "createDate": "2018-02-21",
+     "expiryDate": "2028-02-21",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.info",
+     "createDate": "2022-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ink",
+     "createDate": "2026-01-09",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.io",
+     "createDate": "2016-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.io.vn",
+     "createDate": "2026-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ir",
+     "lastSeen": "2025-02-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.it",
+     "createDate": "2020-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.it.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.jp",
+     "createDate": "2016-11-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.jp.net",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.la",
+     "createDate": "2023-12-29",
+     "expiryDate": "2024-12-29",
+     "lastSeen": "2024-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.lat",
+     "createDate": "2024-06-21",
+     "expiryDate": "2025-06-21",
+     "lastSeen": "2025-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.lc",
+     "createDate": "2023-12-29",
+     "expiryDate": "2024-12-29",
+     "lastSeen": "2024-01-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.li",
+     "createDate": "2024-09-22",
+     "lastSeen": "2025-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.life",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.link",
+     "createDate": "2018-10-26",
+     "expiryDate": "2022-10-26",
+     "lastSeen": "2022-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.live",
+     "createDate": "2025-05-13",
+     "expiryDate": "2026-05-13",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.llc",
+     "createDate": "2024-01-19",
+     "expiryDate": "2025-01-19",
+     "lastSeen": "2025-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.lol",
+     "createDate": "2026-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ltd",
+     "createDate": "2024-01-03",
+     "expiryDate": "2025-01-03",
+     "lastSeen": "2025-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ly",
+     "createDate": "2025-06-24",
+     "expiryDate": "2026-06-24",
+     "lastSeen": "2026-09-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.marketing",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.me",
+     "createDate": "2026-12-03",
+     "expiryDate": "2027-12-03",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.media",
+     "createDate": "2024-04-15",
+     "expiryDate": "2025-04-15",
+     "lastSeen": "2025-05-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.menu",
+     "createDate": "2024-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2025-02-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.mobi",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.mom",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ms",
+     "createDate": "2025-09-24",
+     "expiryDate": "2026-09-24",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.mx",
+     "createDate": "2018-02-21",
+     "expiryDate": "2028-02-21",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.my",
+     "createDate": "2026-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.net",
+     "createDate": "2016-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.network",
+     "createDate": "2024-01-14",
+     "expiryDate": "2025-01-14",
+     "lastSeen": "2025-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.new",
+     "createDate": "2024-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.nl",
+     "createDate": "2018-02-21",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.nz",
+     "createDate": "2024-03-04",
+     "lastSeen": "2025-05-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.one",
+     "createDate": "2023-12-23",
+     "expiryDate": "2024-12-23",
+     "lastSeen": "2025-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.online",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.org",
+     "createDate": "2016-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ovh",
+     "createDate": "2025-07-08",
+     "expiryDate": "2026-07-08",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.page",
+     "createDate": "2024-06-10",
+     "expiryDate": "2025-06-10",
+     "lastSeen": "2025-07-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.pages.dev",
+     "lastSeen": "2025-06-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.party",
+     "createDate": "2024-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.pics",
+     "createDate": "2024-01-21",
+     "expiryDate": "2025-01-21",
+     "lastSeen": "2025-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.pk",
+     "createDate": "2024-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.pl",
+     "createDate": "2023-10-05",
+     "expiryDate": "2025-11-04",
+     "lastSeen": "2025-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.plus",
+     "createDate": "2024-09-11",
+     "expiryDate": "2025-09-11",
+     "lastSeen": "2025-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.pm",
+     "createDate": "2024-01-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2024-01-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.pro",
+     "createDate": "2020-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.pw",
+     "createDate": "2024-02-27",
+     "expiryDate": "2025-02-27",
+     "lastSeen": "2024-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.qa",
+     "lastSeen": "2025-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.re",
+     "createDate": "2024-01-04",
+     "expiryDate": "2025-01-04",
+     "lastSeen": "2025-01-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.ro",
+     "createDate": "2025-03-31",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2025-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.rs",
+     "createDate": "2024-01-09",
+     "expiryDate": "2025-01-09",
+     "lastSeen": "2025-01-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.rsvp",
+     "createDate": "2022-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.ru",
+     "createDate": "2025-11-14",
+     "expiryDate": "2026-11-14",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.sbs",
+     "createDate": "2026-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.se",
+     "createDate": "2024-03-27",
+     "expiryDate": "2025-03-27",
+     "lastSeen": "2024-05-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.services",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.sh",
+     "createDate": "2024-01-04",
+     "expiryDate": "2025-01-04",
+     "lastSeen": "2025-02-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.shop",
+     "createDate": "2023-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.site",
+     "createDate": "2026-07-28",
+     "expiryDate": "2027-07-28",
+     "lastSeen": "2026-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.so",
+     "lastSeen": "2024-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.social",
+     "createDate": "2024-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.software",
+     "createDate": "2026-09-07",
+     "expiryDate": "2027-09-07",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.solutions",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.space",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.store",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.support",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.team",
+     "createDate": "2025-07-04",
+     "expiryDate": "2026-07-04",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.tech",
+     "createDate": "2023-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.technology",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.tel",
+     "createDate": "2025-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2026-08-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.tips",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.today",
+     "createDate": "2025-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.tools",
+     "createDate": "2026-04-07",
+     "expiryDate": "2027-04-07",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.top",
+     "createDate": "2023-11-28",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.tr",
+     "createDate": "2024-09-26",
+     "expiryDate": "2027-09-25",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.tv",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.uk",
+     "createDate": "2024-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-06-30",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 419,
+   "currentPage": 4,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiY2FsZXduZGx5LmNvbSIsImN1cnJlbnRQYWdlIjo0fQ==",
+   "domains": [
+    {
+     "domainName": "calendly.uk.com",
+     "createDate": "2025-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.uno",
+     "createDate": "2024-10-25",
+     "expiryDate": "2025-10-25",
+     "lastSeen": "2025-12-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.us",
+     "createDate": "2026-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.us.com",
+     "createDate": "2026-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.vc",
+     "createDate": "2024-01-08",
+     "expiryDate": "2025-01-08",
+     "lastSeen": "2024-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.ventures",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.video",
+     "createDate": "2026-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.website",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.wf",
+     "createDate": "2024-03-23",
+     "expiryDate": "2025-03-23",
+     "lastSeen": "2024-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly.wiki",
+     "createDate": "2025-05-15",
+     "expiryDate": "2026-05-15",
+     "lastSeen": "2026-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.work",
+     "createDate": "2026-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.works",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.xyz",
+     "createDate": "2026-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly.zip",
+     "createDate": "2023-05-31",
+     "expiryDate": "2025-05-31",
+     "lastSeen": "2025-07-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendly1.com",
+     "createDate": "2022-10-25",
+     "expiryDate": "2024-10-25",
+     "lastSeen": "2024-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendly6.com",
+     "createDate": "2023-07-03",
+     "expiryDate": "2024-07-03",
+     "lastSeen": "2023-07-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyc.com",
+     "createDate": "2023-11-21",
+     "expiryDate": "2024-11-21",
+     "lastSeen": "2023-11-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyg.com",
+     "createDate": "2023-02-07",
+     "expiryDate": "2024-02-07",
+     "lastSeen": "2024-03-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyi.com",
+     "createDate": "2025-03-24",
+     "expiryDate": "2026-03-24",
+     "lastSeen": "2026-05-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyl.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2024-11-07",
+     "lastSeen": "2024-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyl.ink",
+     "createDate": "2023-06-12",
+     "expiryDate": "2025-06-12",
+     "lastSeen": "2025-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyn.com",
+     "createDate": "2025-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyo.com",
+     "createDate": "2025-03-23",
+     "expiryDate": "2026-03-23",
+     "lastSeen": "2026-05-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlys.com",
+     "createDate": "2026-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlys.io",
+     "createDate": "2024-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyt.com",
+     "createDate": "2022-04-21",
+     "expiryDate": "2023-04-21",
+     "lastSeen": "2023-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyu.com",
+     "createDate": "2023-10-17",
+     "expiryDate": "2024-10-17",
+     "lastSeen": "2023-10-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyy.com",
+     "createDate": "2025-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyy.info",
+     "createDate": "2025-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendlyy.net",
+     "createDate": "2024-06-05",
+     "expiryDate": "2025-06-05",
+     "lastSeen": "2025-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendlyy.xyz",
+     "createDate": "2026-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendmy.com",
+     "createDate": "2025-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2025-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendnly.com",
+     "createDate": "2023-05-03",
+     "expiryDate": "2024-05-03",
+     "lastSeen": "2024-07-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendny.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendoly.com",
+     "createDate": "2021-12-23",
+     "expiryDate": "2022-12-23",
+     "lastSeen": "2021-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendoy.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2025-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendpy.com",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendrly.cloud",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendrly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2026-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendrly.me",
+     "createDate": "2024-09-04",
+     "expiryDate": "2025-09-04",
+     "lastSeen": "2025-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendry.ai",
+     "createDate": "2024-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.app",
+     "createDate": "2025-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.co",
+     "createDate": "2026-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.co.uk",
+     "createDate": "2010-02-15",
+     "expiryDate": "2028-02-15",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.com",
+     "createDate": "2002-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.com.br",
+     "createDate": "2025-12-22",
+     "expiryDate": "2026-12-22",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.de",
+     "createDate": "2025-03-25",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.ee",
+     "createDate": "2023-04-17",
+     "expiryDate": "2024-04-18",
+     "lastSeen": "2024-02-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendry.eu",
+     "createDate": "2024-12-22",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.fr",
+     "createDate": "2022-03-12",
+     "expiryDate": "2025-03-12",
+     "lastSeen": "2024-05-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendry.io",
+     "createDate": "2026-08-10",
+     "expiryDate": "2027-08-10",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.it",
+     "createDate": "2025-08-17",
+     "expiryDate": "2026-08-17",
+     "lastSeen": "2026-09-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendry.ma",
+     "createDate": "2026-06-29",
+     "expiryDate": "2027-06-29",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.me",
+     "createDate": "2026-01-31",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.net",
+     "createDate": "2002-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.pl",
+     "createDate": "2025-11-03",
+     "expiryDate": "2026-12-03",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.site",
+     "createDate": "2022-03-12",
+     "expiryDate": "2023-03-12",
+     "lastSeen": "2023-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.uk",
+     "createDate": "2019-06-03",
+     "expiryDate": "2020-06-03",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendry.xyz",
+     "createDate": "2026-12-03",
+     "expiryDate": "2027-12-03",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendsly.cc",
+     "createDate": "2024-03-02",
+     "expiryDate": "2025-03-02",
+     "lastSeen": "2025-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendsly.com",
+     "createDate": "2025-04-05",
+     "expiryDate": "2026-04-05",
+     "lastSeen": "2026-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendsy.com",
+     "createDate": "2026-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendsy.net",
+     "createDate": "2025-02-12",
+     "expiryDate": "2026-02-12",
+     "lastSeen": "2026-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendsy.online",
+     "createDate": "2025-03-06",
+     "expiryDate": "2026-03-06",
+     "lastSeen": "2026-05-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendsy.ru",
+     "createDate": "2025-03-06",
+     "expiryDate": "2026-04-06",
+     "lastSeen": "2025-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendtly.com",
+     "createDate": "2024-01-19",
+     "expiryDate": "2025-01-19",
+     "lastSeen": "2025-03-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "calendty.com",
+     "createDate": "2026-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenduly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenduly.ru",
+     "createDate": "2026-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenduy.app",
+     "createDate": "2026-10-09",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenduy.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendvly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendxly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2025-03-17",
+     "lastSeen": "2024-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendyl.com",
+     "createDate": "2019-10-29",
+     "expiryDate": "2030-10-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendyly.com",
+     "createDate": "2019-02-08",
+     "expiryDate": "2031-02-08",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendyy.com",
+     "createDate": "2025-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calendzy.com",
+     "createDate": "2025-08-13",
+     "expiryDate": "2026-08-13",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenedly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2025-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenely.com",
+     "createDate": "2020-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenfdly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenfly.com",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenfly.com.br",
+     "createDate": "2025-02-27",
+     "expiryDate": "2026-02-27",
+     "lastSeen": "2026-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "calengly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2026-03-17",
+     "lastSeen": "2026-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenldly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2024-11-07",
+     "lastSeen": "2024-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenldy.com",
+     "createDate": "2018-03-15",
+     "expiryDate": "2031-03-15",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenmdly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenndly.com",
+     "createDate": "2020-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2025-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenoly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenrly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calensdly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2023-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calensly.com",
+     "createDate": "2026-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-03-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "calentdly.com",
+     "createDate": "2025-05-02",
+     "expiryDate": "2026-05-02",
+     "lastSeen": "2026-07-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "calently.com",
+     "createDate": "2018-09-04",
+     "expiryDate": "2024-09-04",
+     "lastSeen": "2023-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "calently.racing",
+     "createDate": "2018-02-08",
+     "expiryDate": "2019-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenvly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2025-03-17",
+     "lastSeen": "2025-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "calenxly.com",
+     "createDate": "2021-09-07",
+     "expiryDate": "2024-09-07",
+     "lastSeen": "2024-10-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "calerdly.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2023-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "calerndly.com",
+     "createDate": "2021-11-10",
+     "expiryDate": "2024-11-10",
+     "lastSeen": "2023-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "calevdly.com",
+     "createDate": "2022-11-19",
+     "expiryDate": "2024-11-19",
+     "lastSeen": "2023-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "calewndly.com",
+     "createDate": "2021-11-10",
+     "expiryDate": "2022-11-10",
+     "lastSeen": "2022-12-26",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 419,
+   "currentPage": 5,
+   "totalPages": 5,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "caliendly.com",
+     "createDate": "2021-03-29",
+     "expiryDate": "2023-03-29",
+     "lastSeen": "2023-02-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "calindly.com",
+     "createDate": "2025-08-21",
+     "expiryDate": "2026-08-21",
+     "lastSeen": "2025-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "calkendly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2021-07-28",
+     "lastSeen": "2020-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "callendly.biz.id",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2023-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "callendly.com",
+     "createDate": "2016-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "callendly.io",
+     "createDate": "2024-03-24",
+     "expiryDate": "2026-03-24",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "callendly.net",
+     "createDate": "2024-03-29",
+     "expiryDate": "2025-03-29",
+     "lastSeen": "2024-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "callendly.org",
+     "createDate": "2023-05-09",
+     "expiryDate": "2024-05-09",
+     "lastSeen": "2024-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "callendly.xyz",
+     "createDate": "2025-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2026-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "callndly.com",
+     "createDate": "2025-04-18",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "calnedly.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "calrendly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2021-07-28",
+     "lastSeen": "2020-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "calrndly.com",
+     "createDate": "2020-07-28",
+     "expiryDate": "2022-07-28",
+     "lastSeen": "2022-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "caltendly.com",
+     "createDate": "2024-01-31",
+     "expiryDate": "2025-02-01",
+     "lastSeen": "2024-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "caltendly.icu",
+     "createDate": "2024-04-02",
+     "expiryDate": "2025-04-02",
+     "lastSeen": "2024-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "canendly.com",
+     "createDate": "2019-11-07",
+     "expiryDate": "2025-11-07",
+     "lastSeen": "2025-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "canlendly.com",
+     "createDate": "2017-01-23",
+     "expiryDate": "2025-01-23",
+     "lastSeen": "2024-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "caoendly.com",
+     "createDate": "2023-12-10",
+     "expiryDate": "2024-12-10",
+     "lastSeen": "2025-01-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "carendly.com",
+     "createDate": "2024-08-12",
+     "expiryDate": "2025-08-12",
+     "lastSeen": "2025-09-25",
+     "isDropped": true
+    }
+   ]
+  }
+ }
+]

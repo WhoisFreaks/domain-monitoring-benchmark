@@ -1,0 +1,4740 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 1,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zaXVzbHVnaS5ydSIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "g0suslugi.club",
+     "createDate": "2021-11-13",
+     "expiryDate": "2022-11-13",
+     "lastSeen": "2022-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.com",
+     "createDate": "2026-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.info",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.net",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.online",
+     "createDate": "2021-10-20",
+     "expiryDate": "2022-10-20",
+     "lastSeen": "2022-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.org",
+     "createDate": "2025-06-04",
+     "expiryDate": "2026-06-04",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.ru",
+     "createDate": "2024-01-15",
+     "expiryDate": "2028-01-15",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.site",
+     "createDate": "2021-10-13",
+     "expiryDate": "2022-10-13",
+     "lastSeen": "2022-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.space",
+     "createDate": "2022-02-22",
+     "expiryDate": "2023-02-22",
+     "lastSeen": "2023-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "g0suslugi.su",
+     "createDate": "2021-12-28",
+     "expiryDate": "2022-12-28",
+     "lastSeen": "2022-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "g0suslugi.xyz",
+     "createDate": "2021-10-22",
+     "expiryDate": "2022-10-22",
+     "lastSeen": "2022-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gasuslugi.com",
+     "createDate": "2025-09-13",
+     "expiryDate": "2027-09-13",
+     "lastSeen": "2026-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gasuslugi.ru",
+     "createDate": "2025-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gasuslugi.site",
+     "createDate": "2021-10-29",
+     "expiryDate": "2022-10-29",
+     "lastSeen": "2022-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gasuslugi.store",
+     "createDate": "2023-01-03",
+     "expiryDate": "2024-01-03",
+     "lastSeen": "2024-02-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gcsuslugi.ru",
+     "createDate": "2020-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "ggosuslugi.ru",
+     "createDate": "2017-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "ghosuslugi.ru",
+     "createDate": "2023-12-14",
+     "expiryDate": "2025-01-14",
+     "lastSeen": "2025-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gisuslugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gjsuslugi.ru",
+     "createDate": "2023-12-19",
+     "expiryDate": "2026-12-19",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "glsuslugi.ru",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2023-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "go-suslugi.online",
+     "createDate": "2025-02-26",
+     "expiryDate": "2026-02-26",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "go-suslugi.ru",
+     "createDate": "2025-02-26",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2026-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "go-uslugi.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "go-uslugi.me",
+     "createDate": "2025-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "go-uslugi.ru",
+     "createDate": "2025-11-05",
+     "expiryDate": "2026-11-05",
+     "lastSeen": "2026-11-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "goauslugi.ru",
+     "createDate": "2017-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocsuslugi.ru",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.cam",
+     "createDate": "2022-12-28",
+     "expiryDate": "2024-12-28",
+     "lastSeen": "2025-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.com",
+     "createDate": "2021-11-03",
+     "expiryDate": "2022-11-03",
+     "lastSeen": "2022-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.info",
+     "createDate": "2021-06-25",
+     "expiryDate": "2023-06-25",
+     "lastSeen": "2023-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.net",
+     "createDate": "2022-02-03",
+     "expiryDate": "2023-02-03",
+     "lastSeen": "2023-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.online",
+     "createDate": "2022-01-23",
+     "expiryDate": "2024-01-23",
+     "lastSeen": "2024-03-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gocuslugi.org",
+     "createDate": "2022-01-20",
+     "expiryDate": "2023-01-20",
+     "lastSeen": "2023-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.pics",
+     "createDate": "2024-05-29",
+     "expiryDate": "2025-05-29",
+     "lastSeen": "2025-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.ru",
+     "createDate": "2009-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.site",
+     "createDate": "2022-10-14",
+     "expiryDate": "2023-10-14",
+     "lastSeen": "2023-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gocuslugi.top",
+     "createDate": "2022-02-15",
+     "expiryDate": "2024-02-15",
+     "lastSeen": "2023-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "gocuslugi.xyz",
+     "createDate": "2022-12-03",
+     "expiryDate": "2023-12-03",
+     "lastSeen": "2024-02-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "goduslugi.pro",
+     "createDate": "2026-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "goduslugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "goduslugi.xyz",
+     "createDate": "2026-04-06",
+     "expiryDate": "2027-04-06",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "goesuslugi.com",
+     "createDate": "2021-11-19",
+     "expiryDate": "2024-11-19",
+     "lastSeen": "2024-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "goeuslugi.ru",
+     "createDate": "2021-11-27",
+     "expiryDate": "2023-12-28",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gofuslugi.ru",
+     "createDate": "2022-01-19",
+     "expiryDate": "2023-02-19",
+     "lastSeen": "2022-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gohuslugi.store",
+     "createDate": "2021-10-14",
+     "expiryDate": "2022-10-14",
+     "lastSeen": "2022-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "goiuslugi.online",
+     "createDate": "2026-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "goiuslugi.ru",
+     "createDate": "2026-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "golsuslugi.ru",
+     "createDate": "2021-07-03",
+     "expiryDate": "2025-08-04",
+     "lastSeen": "2024-05-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gomuslugi.ru",
+     "createDate": "2022-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "goosuslugi.com",
+     "createDate": "2025-11-20",
+     "expiryDate": "2026-11-20",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "goosuslugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gopsuslugi.ru",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-02-18",
+     "lastSeen": "2022-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gopsuslugi.store",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-01-17",
+     "lastSeen": "2023-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gopuslugi.ru",
+     "createDate": "2022-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gopuslugi.su",
+     "createDate": "2021-12-28",
+     "expiryDate": "2022-12-28",
+     "lastSeen": "2022-09-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "goquslugi.ru",
+     "createDate": "2021-12-18",
+     "expiryDate": "2023-01-18",
+     "lastSeen": "2022-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "goruslugi.com",
+     "createDate": "2021-11-08",
+     "expiryDate": "2022-11-08",
+     "lastSeen": "2022-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "goruslugi.info",
+     "createDate": "2022-01-06",
+     "expiryDate": "2024-01-06",
+     "lastSeen": "2024-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "goruslugi.online",
+     "createDate": "2018-02-03",
+     "expiryDate": "2019-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "goruslugi.org",
+     "createDate": "2023-09-14",
+     "expiryDate": "2026-09-14",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "goruslugi.ru",
+     "createDate": "2016-11-24",
+     "expiryDate": "2026-11-24",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.art",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.biz",
+     "createDate": "2024-04-17",
+     "expiryDate": "2025-04-17",
+     "lastSeen": "2025-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "gos-uslugi.click",
+     "createDate": "2021-01-04",
+     "expiryDate": "2022-01-04",
+     "lastSeen": "2022-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.club",
+     "createDate": "2020-03-11",
+     "expiryDate": "2021-03-11",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.com",
+     "createDate": "2026-05-12",
+     "expiryDate": "2027-05-12",
+     "lastSeen": "2026-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.contact",
+     "createDate": "2021-12-05",
+     "expiryDate": "2022-12-05",
+     "lastSeen": "2023-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.fun",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.homes",
+     "createDate": "2024-07-18",
+     "expiryDate": "2025-07-18",
+     "lastSeen": "2025-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.host",
+     "createDate": "2021-11-26",
+     "expiryDate": "2022-11-26",
+     "lastSeen": "2023-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.info",
+     "createDate": "2026-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.kz",
+     "createDate": "2021-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.moscow",
+     "createDate": "2026-03-31",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.msk.ru",
+     "createDate": "2026-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.net",
+     "createDate": "2025-07-25",
+     "expiryDate": "2026-07-25",
+     "lastSeen": "2026-09-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gos-uslugi.online",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.org",
+     "createDate": "2025-06-07",
+     "expiryDate": "2026-06-07",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.press",
+     "createDate": "2026-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.pro",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.pw",
+     "createDate": "2021-11-05",
+     "expiryDate": "2023-11-05",
+     "lastSeen": "2023-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "gos-uslugi.ru",
+     "createDate": "2009-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.shop",
+     "createDate": "2025-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.site",
+     "createDate": "2025-07-23",
+     "expiryDate": "2026-07-23",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.space",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.store",
+     "createDate": "2025-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.su",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-10-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.tech",
+     "createDate": "2026-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.top",
+     "createDate": "2026-10-26",
+     "expiryDate": "2027-10-26",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.website",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gos-uslugi.xyz",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosaslugi.com",
+     "createDate": "2021-11-07",
+     "expiryDate": "2023-11-07",
+     "lastSeen": "2023-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosaslugi.ru",
+     "createDate": "2022-09-20",
+     "expiryDate": "2023-10-24",
+     "lastSeen": "2023-09-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosaslugi.site",
+     "createDate": "2021-10-23",
+     "expiryDate": "2022-10-23",
+     "lastSeen": "2022-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosbuslugi.ru",
+     "createDate": "2021-12-02",
+     "expiryDate": "2023-01-02",
+     "lastSeen": "2022-08-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosduslugi.ru",
+     "createDate": "2021-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosduslugi.store",
+     "createDate": "2021-11-23",
+     "expiryDate": "2022-11-23",
+     "lastSeen": "2023-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "goshuslugi.ru",
+     "createDate": "2023-12-12",
+     "expiryDate": "2025-01-12",
+     "lastSeen": "2023-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosislugi.ru",
+     "createDate": "2017-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosiuslugi.ru",
+     "createDate": "2024-04-22",
+     "expiryDate": "2025-05-23",
+     "lastSeen": "2024-07-05",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 2,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zdXNpdWdpLm1vbmV5IiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "gosjslugi.ru",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2024-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosluslugi.ru",
+     "createDate": "2024-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosmslugi.ru",
+     "createDate": "2021-10-22",
+     "expiryDate": "2026-10-22",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosnslugi.ru",
+     "createDate": "2024-01-02",
+     "expiryDate": "2028-01-02",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosnslugi.su",
+     "createDate": "2022-01-02",
+     "expiryDate": "2024-01-02",
+     "lastSeen": "2023-12-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gososlugi.com",
+     "createDate": "2022-04-15",
+     "expiryDate": "2026-04-15",
+     "lastSeen": "2026-05-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "gososlugi.info",
+     "createDate": "2021-11-15",
+     "expiryDate": "2022-11-15",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gososlugi.org",
+     "createDate": "2021-11-19",
+     "expiryDate": "2022-11-19",
+     "lastSeen": "2023-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gososlugi.ru",
+     "createDate": "2024-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gososlugi.site",
+     "createDate": "2021-11-09",
+     "expiryDate": "2023-11-09",
+     "lastSeen": "2022-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gososlugi.xyz",
+     "createDate": "2021-11-04",
+     "expiryDate": "2022-11-04",
+     "lastSeen": "2023-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosouslugi.online",
+     "createDate": "2023-01-07",
+     "expiryDate": "2024-01-07",
+     "lastSeen": "2024-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosquslugi.ru",
+     "createDate": "2021-12-02",
+     "expiryDate": "2023-01-10",
+     "lastSeen": "2022-12-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosruslugi.ru",
+     "createDate": "2021-07-06",
+     "expiryDate": "2023-08-08",
+     "lastSeen": "2023-08-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gossslugi.ru",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossslugi.store",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossulugi.com",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossulugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossulugi.site",
+     "createDate": "2021-12-20",
+     "expiryDate": "2022-12-20",
+     "lastSeen": "2023-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossulugi.website",
+     "createDate": "2022-01-21",
+     "expiryDate": "2023-01-21",
+     "lastSeen": "2023-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.click",
+     "createDate": "2022-02-18",
+     "expiryDate": "2023-02-18",
+     "lastSeen": "2023-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.com",
+     "createDate": "2025-08-07",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2026-10-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "gossuslugi.digital",
+     "createDate": "2021-07-08",
+     "expiryDate": "2022-07-08",
+     "lastSeen": "2021-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.fun",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.info",
+     "createDate": "2025-10-31",
+     "expiryDate": "2026-10-31",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.live",
+     "createDate": "2025-03-28",
+     "expiryDate": "2026-03-28",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.net",
+     "createDate": "2023-03-13",
+     "expiryDate": "2024-03-13",
+     "lastSeen": "2024-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.nl",
+     "createDate": "2021-11-01",
+     "lastSeen": "2023-09-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "gossuslugi.online",
+     "createDate": "2025-04-11",
+     "expiryDate": "2026-04-11",
+     "lastSeen": "2026-05-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "gossuslugi.org",
+     "createDate": "2023-01-07",
+     "expiryDate": "2024-01-07",
+     "lastSeen": "2024-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.pro",
+     "createDate": "2021-03-22",
+     "expiryDate": "2022-03-22",
+     "lastSeen": "2022-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.ru",
+     "createDate": "2009-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.run",
+     "createDate": "2022-01-28",
+     "expiryDate": "2023-01-28",
+     "lastSeen": "2023-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.site",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2026-10-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gossuslugi.space",
+     "createDate": "2025-10-02",
+     "expiryDate": "2026-10-02",
+     "lastSeen": "2026-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.store",
+     "createDate": "2021-11-02",
+     "expiryDate": "2022-11-02",
+     "lastSeen": "2022-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.tk",
+     "lastSeen": "2024-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.uno",
+     "createDate": "2021-11-12",
+     "expiryDate": "2022-11-12",
+     "lastSeen": "2022-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.website",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gossuslugi.xyz",
+     "createDate": "2021-11-16",
+     "expiryDate": "2022-11-16",
+     "lastSeen": "2023-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gostuslugi.cfd",
+     "createDate": "2026-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gostuslugi.com",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gostuslugi.fun",
+     "createDate": "2021-11-16",
+     "expiryDate": "2022-11-16",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gostuslugi.ru",
+     "createDate": "2019-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosu-slugi.ru",
+     "createDate": "2025-02-14",
+     "expiryDate": "2026-03-17",
+     "lastSeen": "2026-02-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosualugi.ru",
+     "createDate": "2023-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.club",
+     "createDate": "2021-12-19",
+     "expiryDate": "2022-12-19",
+     "lastSeen": "2023-02-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.com",
+     "createDate": "2021-10-28",
+     "expiryDate": "2022-10-28",
+     "lastSeen": "2022-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.icu",
+     "createDate": "2024-06-27",
+     "expiryDate": "2025-06-27",
+     "lastSeen": "2025-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.info",
+     "createDate": "2021-09-13",
+     "expiryDate": "2022-09-13",
+     "lastSeen": "2022-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.live",
+     "createDate": "2021-12-08",
+     "expiryDate": "2022-12-08",
+     "lastSeen": "2023-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.online",
+     "createDate": "2021-11-15",
+     "expiryDate": "2022-11-15",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.pw",
+     "createDate": "2021-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.rest",
+     "createDate": "2021-11-13",
+     "expiryDate": "2023-11-13",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.run",
+     "createDate": "2021-10-30",
+     "expiryDate": "2022-10-30",
+     "lastSeen": "2022-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.site",
+     "createDate": "2021-10-27",
+     "expiryDate": "2022-10-27",
+     "lastSeen": "2022-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.website",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuclugi.xyz",
+     "createDate": "2021-12-14",
+     "expiryDate": "2022-12-14",
+     "lastSeen": "2023-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosucslugi.ru",
+     "createDate": "2023-01-08",
+     "expiryDate": "2024-02-08",
+     "lastSeen": "2024-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosudlugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuelugi.ru",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2023-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuglugi.ru",
+     "createDate": "2021-07-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuhlugi.ru",
+     "createDate": "2021-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuhlugi.store",
+     "createDate": "2021-11-23",
+     "expiryDate": "2022-11-23",
+     "lastSeen": "2023-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuislugi.ru",
+     "createDate": "2022-12-20",
+     "expiryDate": "2024-01-23",
+     "lastSeen": "2023-12-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosulslugi.ru",
+     "createDate": "2024-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.com",
+     "createDate": "2022-11-18",
+     "expiryDate": "2025-11-18",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.icu",
+     "createDate": "2021-12-20",
+     "expiryDate": "2022-12-20",
+     "lastSeen": "2023-02-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.info",
+     "createDate": "2021-10-23",
+     "expiryDate": "2022-10-23",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.live",
+     "createDate": "2021-12-28",
+     "expiryDate": "2023-12-28",
+     "lastSeen": "2024-03-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosulsugi.mobi",
+     "createDate": "2022-10-19",
+     "expiryDate": "2023-10-19",
+     "lastSeen": "2023-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.net",
+     "createDate": "2021-11-20",
+     "expiryDate": "2022-11-20",
+     "lastSeen": "2023-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.org",
+     "createDate": "2021-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.pro",
+     "createDate": "2022-01-07",
+     "expiryDate": "2024-01-07",
+     "lastSeen": "2024-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosulsugi.ru",
+     "createDate": "2018-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.run",
+     "createDate": "2021-10-11",
+     "expiryDate": "2022-10-11",
+     "lastSeen": "2021-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.site",
+     "createDate": "2021-09-29",
+     "expiryDate": "2022-09-29",
+     "lastSeen": "2022-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosulsugi.uno",
+     "createDate": "2021-12-07",
+     "expiryDate": "2022-12-07",
+     "lastSeen": "2023-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosumslugi.site",
+     "createDate": "2022-09-11",
+     "expiryDate": "2023-09-11",
+     "lastSeen": "2023-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuolugi.ru",
+     "createDate": "2022-01-03",
+     "expiryDate": "2023-02-03",
+     "lastSeen": "2022-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuplugi.ru",
+     "createDate": "2021-11-22",
+     "expiryDate": "2026-11-22",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosupslugi.ru",
+     "createDate": "2021-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosupslugi.store",
+     "createDate": "2021-11-23",
+     "expiryDate": "2022-11-23",
+     "lastSeen": "2023-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosurlugi.online",
+     "createDate": "2021-10-29",
+     "expiryDate": "2022-10-29",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosurslugi.site",
+     "createDate": "2022-09-09",
+     "expiryDate": "2023-09-09",
+     "lastSeen": "2023-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosus1ugi.online",
+     "createDate": "2021-11-24",
+     "expiryDate": "2022-11-24",
+     "lastSeen": "2023-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosus1ugi.ru",
+     "createDate": "2024-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosus1ugi.vip",
+     "createDate": "2025-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusclugi.ru",
+     "createDate": "2025-11-12",
+     "expiryDate": "2026-11-12",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosushlugi.ru",
+     "createDate": "2021-10-13",
+     "expiryDate": "2023-11-14",
+     "lastSeen": "2023-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusilugi.ru",
+     "createDate": "2024-10-25",
+     "expiryDate": "2026-10-25",
+     "lastSeen": "2026-10-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.center",
+     "createDate": "2022-09-09",
+     "expiryDate": "2023-09-09",
+     "lastSeen": "2023-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.cfd",
+     "createDate": "2026-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.com",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.fun",
+     "createDate": "2021-11-04",
+     "expiryDate": "2022-11-04",
+     "lastSeen": "2022-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.host",
+     "createDate": "2021-12-08",
+     "expiryDate": "2022-12-08",
+     "lastSeen": "2023-01-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.info",
+     "createDate": "2025-08-01",
+     "expiryDate": "2026-08-01",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.link",
+     "createDate": "2021-11-26",
+     "expiryDate": "2022-11-26",
+     "lastSeen": "2023-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.money",
+     "createDate": "2022-11-28",
+     "expiryDate": "2023-11-28",
+     "lastSeen": "2024-02-07",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 3,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zdXNsdWdlLnNpdGUiLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "gosusiugi.moscow",
+     "createDate": "2023-12-19",
+     "expiryDate": "2024-12-19",
+     "lastSeen": "2025-01-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.net",
+     "createDate": "2023-01-14",
+     "expiryDate": "2024-01-14",
+     "lastSeen": "2024-02-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.one",
+     "createDate": "2022-02-07",
+     "expiryDate": "2023-02-07",
+     "lastSeen": "2023-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.online",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.org",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.ru",
+     "createDate": "2013-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.run",
+     "createDate": "2021-10-19",
+     "expiryDate": "2022-10-19",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.site",
+     "createDate": "2024-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.space",
+     "createDate": "2021-11-11",
+     "expiryDate": "2024-11-11",
+     "lastSeen": "2024-12-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.store",
+     "createDate": "2021-11-21",
+     "expiryDate": "2022-11-21",
+     "lastSeen": "2023-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.su",
+     "createDate": "2023-02-10",
+     "expiryDate": "2025-02-10",
+     "lastSeen": "2025-02-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusiugi.tech",
+     "createDate": "2021-11-22",
+     "expiryDate": "2022-11-22",
+     "lastSeen": "2023-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.website",
+     "createDate": "2021-10-27",
+     "expiryDate": "2022-10-27",
+     "lastSeen": "2022-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusiugi.xyz",
+     "createDate": "2021-11-08",
+     "expiryDate": "2022-11-08",
+     "lastSeen": "2022-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusjugi.ru",
+     "createDate": "2024-01-15",
+     "expiryDate": "2026-02-17",
+     "lastSeen": "2026-01-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuskugi.ru",
+     "createDate": "2021-11-23",
+     "expiryDate": "2026-11-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusl0gi.online",
+     "createDate": "2022-01-09",
+     "expiryDate": "2023-01-09",
+     "lastSeen": "2023-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusl0gi.ru",
+     "createDate": "2022-01-09",
+     "expiryDate": "2023-02-09",
+     "lastSeen": "2022-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslagi.ru",
+     "createDate": "2026-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslagi.su",
+     "createDate": "2022-01-02",
+     "expiryDate": "2023-01-02",
+     "lastSeen": "2022-10-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslcgi.online",
+     "createDate": "2022-12-29",
+     "expiryDate": "2023-12-29",
+     "lastSeen": "2024-03-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusldgi.ru",
+     "createDate": "2022-02-23",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2022-02-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslgui.ru",
+     "createDate": "2022-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.club",
+     "createDate": "2021-09-27",
+     "expiryDate": "2022-09-27",
+     "lastSeen": "2021-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.com",
+     "createDate": "2025-03-10",
+     "expiryDate": "2026-03-10",
+     "lastSeen": "2026-05-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusligi.fun",
+     "createDate": "2022-01-03",
+     "expiryDate": "2023-01-03",
+     "lastSeen": "2023-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.info",
+     "createDate": "2020-11-03",
+     "expiryDate": "2021-11-03",
+     "lastSeen": "2020-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.live",
+     "createDate": "2020-11-03",
+     "expiryDate": "2021-11-03",
+     "lastSeen": "2020-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.net",
+     "createDate": "2021-11-09",
+     "expiryDate": "2022-11-09",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.online",
+     "createDate": "2026-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.ru",
+     "createDate": "2018-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.site",
+     "createDate": "2022-01-05",
+     "expiryDate": "2023-01-05",
+     "lastSeen": "2023-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.tk",
+     "lastSeen": "2024-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusligi.top",
+     "createDate": "2021-09-12",
+     "expiryDate": "2022-09-12",
+     "lastSeen": "2022-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.com",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusliugi.ink",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.live",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.online",
+     "createDate": "2022-10-28",
+     "expiryDate": "2023-10-28",
+     "lastSeen": "2023-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.org",
+     "createDate": "2025-03-26",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.ru",
+     "createDate": "2022-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusliugi.site",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusljgi.ru",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2023-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllgi.ru",
+     "createDate": "2022-10-16",
+     "expiryDate": "2023-11-16",
+     "lastSeen": "2023-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.com",
+     "createDate": "2026-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.host",
+     "createDate": "2021-11-22",
+     "expiryDate": "2023-11-22",
+     "lastSeen": "2024-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.info",
+     "createDate": "2026-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.net",
+     "createDate": "2021-10-19",
+     "expiryDate": "2022-10-19",
+     "lastSeen": "2022-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.online",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.site",
+     "createDate": "2021-10-11",
+     "expiryDate": "2022-10-11",
+     "lastSeen": "2022-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.website",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusllugi.xyz",
+     "createDate": "2021-11-03",
+     "expiryDate": "2022-11-03",
+     "lastSeen": "2022-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslngi.com",
+     "createDate": "2026-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslngi.online",
+     "createDate": "2021-12-14",
+     "expiryDate": "2022-12-14",
+     "lastSeen": "2023-01-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslngi.ru",
+     "createDate": "2025-10-21",
+     "expiryDate": "2027-10-21",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslogi.ru",
+     "createDate": "2024-04-22",
+     "expiryDate": "2026-05-26",
+     "lastSeen": "2026-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslogi.site",
+     "createDate": "2021-12-20",
+     "expiryDate": "2022-12-20",
+     "lastSeen": "2023-02-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslougi.org",
+     "createDate": "2021-11-26",
+     "expiryDate": "2022-11-26",
+     "lastSeen": "2023-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslsgi.ru",
+     "createDate": "2012-03-28",
+     "expiryDate": "2027-03-28",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslsugi.ru",
+     "createDate": "2024-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslsugi.site",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-01-17",
+     "lastSeen": "2023-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslu-gi.ru",
+     "createDate": "2025-02-27",
+     "expiryDate": "2026-03-30",
+     "lastSeen": "2025-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusluci.com",
+     "createDate": "2021-12-04",
+     "expiryDate": "2022-12-04",
+     "lastSeen": "2023-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluci.site",
+     "createDate": "2021-12-16",
+     "expiryDate": "2022-12-16",
+     "lastSeen": "2023-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusludgi.ru",
+     "createDate": "2023-02-12",
+     "expiryDate": "2024-03-14",
+     "lastSeen": "2023-12-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusludi.com",
+     "createDate": "2021-11-07",
+     "expiryDate": "2022-11-07",
+     "lastSeen": "2022-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusludi.fun",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-01-17",
+     "lastSeen": "2023-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusludi.online",
+     "createDate": "2021-11-28",
+     "expiryDate": "2022-11-28",
+     "lastSeen": "2023-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusludi.ru",
+     "createDate": "2024-09-07",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2024-09-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusludi.website",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-01-17",
+     "lastSeen": "2023-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluegi.online",
+     "createDate": "2021-12-12",
+     "expiryDate": "2022-12-12",
+     "lastSeen": "2023-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslufi.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslug-i.xyz",
+     "createDate": "2021-12-29",
+     "expiryDate": "2022-12-29",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslug1.com",
+     "createDate": "2025-09-08",
+     "expiryDate": "2026-09-08",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslug1.online",
+     "createDate": "2025-08-15",
+     "expiryDate": "2026-08-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslug1.ru",
+     "createDate": "2025-08-15",
+     "expiryDate": "2026-08-15",
+     "lastSeen": "2026-09-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslug1.xyz",
+     "createDate": "2021-12-06",
+     "expiryDate": "2022-12-06",
+     "lastSeen": "2023-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.com",
+     "createDate": "2020-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.eu",
+     "createDate": "2023-09-01",
+     "lastSeen": "2025-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusluga.fun",
+     "createDate": "2025-03-12",
+     "expiryDate": "2026-03-12",
+     "lastSeen": "2026-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.info",
+     "createDate": "2025-07-23",
+     "expiryDate": "2026-07-23",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.moscow",
+     "createDate": "2016-07-23",
+     "expiryDate": "2017-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.online",
+     "createDate": "2025-03-10",
+     "expiryDate": "2026-03-10",
+     "lastSeen": "2026-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusluga.org",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2023-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.pro",
+     "createDate": "2021-09-24",
+     "expiryDate": "2022-09-24",
+     "lastSeen": "2022-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.ru",
+     "createDate": "2015-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.sbs",
+     "createDate": "2021-12-09",
+     "expiryDate": "2022-12-09",
+     "lastSeen": "2023-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.site",
+     "createDate": "2025-12-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.space",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluga.xyz",
+     "createDate": "2021-07-03",
+     "expiryDate": "2023-07-03",
+     "lastSeen": "2022-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugb.ru",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2024-08-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugc.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugci.ru",
+     "createDate": "2021-12-18",
+     "expiryDate": "2023-01-18",
+     "lastSeen": "2022-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugd.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusluge.com",
+     "createDate": "2025-08-25",
+     "expiryDate": "2026-08-25",
+     "lastSeen": "2026-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluge.host",
+     "createDate": "2021-11-13",
+     "expiryDate": "2022-11-13",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluge.online",
+     "createDate": "2025-12-01",
+     "expiryDate": "2026-12-01",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluge.org",
+     "createDate": "2021-12-13",
+     "expiryDate": "2022-12-13",
+     "lastSeen": "2023-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluge.ru",
+     "createDate": "2025-12-01",
+     "expiryDate": "2026-12-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluge.site",
+     "createDate": "2026-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 4,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zdXNsdWdpLmhlYWx0aGNhcmUiLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "gosusluge.xyz",
+     "createDate": "2023-02-17",
+     "expiryDate": "2024-02-17",
+     "lastSeen": "2024-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugf.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugfi.ru",
+     "createDate": "2022-02-23",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2022-02-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugg.ru",
+     "createDate": "2024-04-18",
+     "expiryDate": "2025-05-19",
+     "lastSeen": "2024-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosusluggi.com",
+     "createDate": "2022-04-21",
+     "expiryDate": "2023-04-21",
+     "lastSeen": "2023-05-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluggi.online",
+     "createDate": "2022-01-03",
+     "expiryDate": "2023-01-03",
+     "lastSeen": "2022-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluggi.ru",
+     "createDate": "2017-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosusluggi.site",
+     "createDate": "2025-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugh.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslughi.site",
+     "createDate": "2023-11-18",
+     "expiryDate": "2024-11-18",
+     "lastSeen": "2025-01-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.ac",
+     "createDate": "2022-01-29",
+     "expiryDate": "2023-01-29",
+     "lastSeen": "2023-03-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.ae",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.agency",
+     "createDate": "2025-10-21",
+     "expiryDate": "2027-10-21",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ai",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.app",
+     "createDate": "2025-08-13",
+     "expiryDate": "2026-08-13",
+     "lastSeen": "2025-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.army",
+     "createDate": "2021-10-25",
+     "expiryDate": "2022-10-25",
+     "lastSeen": "2021-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.asia",
+     "createDate": "2021-10-14",
+     "expiryDate": "2022-10-14",
+     "lastSeen": "2021-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.at",
+     "lastSeen": "2025-08-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.bar",
+     "createDate": "2021-07-06",
+     "expiryDate": "2023-07-06",
+     "lastSeen": "2022-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.best",
+     "createDate": "2021-06-29",
+     "expiryDate": "2022-06-29",
+     "lastSeen": "2022-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bet",
+     "createDate": "2025-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bid",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bio",
+     "createDate": "2025-05-27",
+     "expiryDate": "2026-05-27",
+     "lastSeen": "2026-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bir.ru",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.biz",
+     "createDate": "2013-07-02",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.blog",
+     "createDate": "2025-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.blue",
+     "createDate": "2021-11-10",
+     "expiryDate": "2022-11-10",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bond",
+     "createDate": "2021-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.business",
+     "createDate": "2021-10-25",
+     "expiryDate": "2022-10-25",
+     "lastSeen": "2022-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.buzz",
+     "createDate": "2025-10-30",
+     "expiryDate": "2026-10-30",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.by",
+     "createDate": "2012-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.bz",
+     "createDate": "2021-11-15",
+     "expiryDate": "2022-11-15",
+     "lastSeen": "2022-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.ca",
+     "createDate": "2025-08-20",
+     "expiryDate": "2026-08-20",
+     "lastSeen": "2026-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cab",
+     "createDate": "2025-08-13",
+     "expiryDate": "2026-08-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cam",
+     "createDate": "2026-07-18",
+     "expiryDate": "2027-07-18",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.capital",
+     "createDate": "2021-03-14",
+     "expiryDate": "2023-03-14",
+     "lastSeen": "2022-03-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cards",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.care",
+     "createDate": "2021-11-04",
+     "expiryDate": "2022-11-04",
+     "lastSeen": "2022-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.casa",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2021-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cc",
+     "createDate": "2026-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.center",
+     "createDate": "2025-08-11",
+     "expiryDate": "2026-08-11",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ceo",
+     "createDate": "2026-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cf",
+     "lastSeen": "2024-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cfd",
+     "createDate": "2025-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ch",
+     "expiryDate": "2026-11-14",
+     "lastSeen": "2026-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.chat",
+     "createDate": "2025-01-29",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.city",
+     "createDate": "2021-08-10",
+     "expiryDate": "2022-08-10",
+     "lastSeen": "2022-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cl",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.click",
+     "createDate": "2026-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.clinic",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cloud",
+     "createDate": "2026-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cloudns.nz",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.club",
+     "createDate": "2025-11-03",
+     "expiryDate": "2026-11-03",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cn",
+     "createDate": "2024-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2025-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cn.com",
+     "createDate": "2026-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.co",
+     "createDate": "2025-07-30",
+     "expiryDate": "2027-07-30",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.co.in",
+     "createDate": "2025-09-22",
+     "expiryDate": "2026-09-22",
+     "lastSeen": "2026-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.codes",
+     "createDate": "2021-07-09",
+     "expiryDate": "2022-07-09",
+     "lastSeen": "2021-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.com",
+     "createDate": "2009-09-07",
+     "expiryDate": "2030-09-07",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.com.kz",
+     "createDate": "2021-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.com.ru",
+     "createDate": "2025-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.com.ua",
+     "createDate": "2013-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.company",
+     "createDate": "2026-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.contact",
+     "createDate": "2024-04-18",
+     "expiryDate": "2025-04-18",
+     "lastSeen": "2025-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.credit",
+     "createDate": "2022-03-07",
+     "expiryDate": "2023-03-07",
+     "lastSeen": "2023-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cx",
+     "createDate": "2025-09-08",
+     "expiryDate": "2026-09-08",
+     "lastSeen": "2026-09-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.cymru",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2021-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.cz",
+     "createDate": "2025-08-26",
+     "expiryDate": "2026-08-26",
+     "lastSeen": "2026-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.date",
+     "createDate": "2025-10-28",
+     "expiryDate": "2026-10-28",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.de",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.design",
+     "createDate": "2021-11-10",
+     "expiryDate": "2022-11-10",
+     "lastSeen": "2022-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.dev",
+     "createDate": "2026-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.digital",
+     "createDate": "2025-04-17",
+     "expiryDate": "2026-04-17",
+     "lastSeen": "2026-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.direct",
+     "createDate": "2025-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.directory",
+     "createDate": "2023-04-22",
+     "expiryDate": "2024-04-22",
+     "lastSeen": "2024-07-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.do",
+     "createDate": "2021-10-26",
+     "expiryDate": "2022-10-26",
+     "lastSeen": "2022-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.doctor",
+     "createDate": "2021-10-28",
+     "expiryDate": "2022-10-28",
+     "lastSeen": "2022-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.dog",
+     "createDate": "2021-11-01",
+     "expiryDate": "2022-11-01",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.download",
+     "createDate": "2021-11-05",
+     "expiryDate": "2022-11-05",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.email",
+     "createDate": "2026-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.eu",
+     "createDate": "2022-11-16",
+     "expiryDate": "2026-12-25",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.expert",
+     "createDate": "2025-10-16",
+     "expiryDate": "2026-10-16",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.express",
+     "createDate": "2023-11-14",
+     "expiryDate": "2024-11-14",
+     "lastSeen": "2024-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.family",
+     "createDate": "2022-01-05",
+     "expiryDate": "2026-01-05",
+     "lastSeen": "2026-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.fi",
+     "createDate": "2025-09-15",
+     "expiryDate": "2026-09-15",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.fit",
+     "createDate": "2021-10-19",
+     "expiryDate": "2022-10-19",
+     "lastSeen": "2022-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.forum",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.fr",
+     "createDate": "2025-10-17",
+     "expiryDate": "2026-10-17",
+     "lastSeen": "2026-10-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.fun",
+     "createDate": "2026-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.fyi",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ga",
+     "lastSeen": "2023-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.gay",
+     "createDate": "2021-06-29",
+     "expiryDate": "2022-06-29",
+     "lastSeen": "2021-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.gdn",
+     "createDate": "2021-11-26",
+     "expiryDate": "2022-11-26",
+     "lastSeen": "2022-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.global",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.golf",
+     "createDate": "2026-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.gov.kz",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.guide",
+     "createDate": "2018-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2021-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.guru",
+     "createDate": "2014-04-05",
+     "expiryDate": "2025-04-05",
+     "lastSeen": "2025-05-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.health",
+     "createDate": "2021-06-28",
+     "expiryDate": "2022-06-28",
+     "lastSeen": "2022-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.healthcare",
+     "createDate": "2021-11-26",
+     "expiryDate": "2022-11-26",
+     "lastSeen": "2023-01-11",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 5,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zdXNsdWdpLnN5c3RlbXMiLCJjdXJyZW50UGFnZSI6NX0=",
+   "domains": [
+    {
+     "domainName": "gosuslugi.help",
+     "createDate": "2026-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.homes",
+     "createDate": "2024-06-05",
+     "expiryDate": "2025-06-05",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.host",
+     "createDate": "2025-12-26",
+     "expiryDate": "2026-12-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.hu",
+     "createDate": "2021-11-30",
+     "lastSeen": "2023-09-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.icu",
+     "createDate": "2025-10-27",
+     "expiryDate": "2026-10-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.id",
+     "createDate": "2021-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.im",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.in",
+     "createDate": "2022-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.in.net",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-02-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.info",
+     "createDate": "2026-06-15",
+     "expiryDate": "2027-06-15",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ink",
+     "createDate": "2026-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.international",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.io",
+     "createDate": "2024-11-15",
+     "expiryDate": "2025-11-15",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.it",
+     "createDate": "2025-07-08",
+     "expiryDate": "2026-07-08",
+     "lastSeen": "2026-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.kim",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.la",
+     "createDate": "2022-01-08",
+     "expiryDate": "2026-01-08",
+     "lastSeen": "2026-03-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.land",
+     "createDate": "2025-12-19",
+     "expiryDate": "2026-12-19",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.lat",
+     "createDate": "2025-01-06",
+     "expiryDate": "2026-01-06",
+     "lastSeen": "2026-02-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.life",
+     "createDate": "2025-03-25",
+     "expiryDate": "2026-03-25",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.link",
+     "createDate": "2021-12-10",
+     "expiryDate": "2022-12-10",
+     "lastSeen": "2023-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.live",
+     "createDate": "2026-08-03",
+     "expiryDate": "2027-08-03",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.llc",
+     "createDate": "2021-11-13",
+     "expiryDate": "2022-11-13",
+     "lastSeen": "2022-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.loan",
+     "createDate": "2021-11-08",
+     "expiryDate": "2022-11-08",
+     "lastSeen": "2022-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.lol",
+     "createDate": "2025-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.love",
+     "createDate": "2026-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ltd",
+     "createDate": "2021-06-25",
+     "expiryDate": "2023-06-25",
+     "lastSeen": "2022-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.lu",
+     "lastSeen": "2026-11-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.market",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.mcdir.me",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.me",
+     "createDate": "2025-09-06",
+     "expiryDate": "2026-09-06",
+     "lastSeen": "2026-10-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.media",
+     "createDate": "2021-11-15",
+     "expiryDate": "2022-11-15",
+     "lastSeen": "2022-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.men",
+     "createDate": "2021-12-02",
+     "expiryDate": "2022-12-02",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.mobi",
+     "createDate": "2026-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.mom",
+     "createDate": "2024-05-12",
+     "expiryDate": "2025-05-12",
+     "lastSeen": "2025-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.money",
+     "createDate": "2021-11-04",
+     "expiryDate": "2022-11-04",
+     "lastSeen": "2023-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.monster",
+     "createDate": "2021-10-27",
+     "expiryDate": "2022-10-27",
+     "lastSeen": "2022-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.moscow",
+     "createDate": "2014-12-06",
+     "expiryDate": "2016-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.msk.ru",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.my",
+     "createDate": "2026-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.my.id",
+     "createDate": "2026-08-10",
+     "expiryDate": "2028-08-10",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.na4u.ru",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.name",
+     "lastSeen": "2025-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.net",
+     "createDate": "2026-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.net.ru",
+     "createDate": "2025-11-21",
+     "expiryDate": "2026-11-21",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.network",
+     "createDate": "2023-06-28",
+     "expiryDate": "2024-06-28",
+     "lastSeen": "2024-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.news",
+     "createDate": "2025-08-30",
+     "expiryDate": "2026-08-30",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ninja",
+     "createDate": "2021-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.nl",
+     "createDate": "2024-10-31",
+     "expiryDate": "2025-12-08",
+     "lastSeen": "2025-11-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.nov.su",
+     "lastSeen": "2025-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.nu",
+     "createDate": "2025-09-10",
+     "expiryDate": "2026-09-10",
+     "lastSeen": "2026-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.nz",
+     "createDate": "2021-11-04",
+     "lastSeen": "2022-06-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.one",
+     "createDate": "2020-06-27",
+     "expiryDate": "2027-06-27",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.onl",
+     "createDate": "2025-07-15",
+     "expiryDate": "2026-07-15",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.online",
+     "createDate": "2025-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.org",
+     "createDate": "2021-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.org.ru",
+     "createDate": "2023-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ovh",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.page",
+     "createDate": "2023-04-19",
+     "expiryDate": "2024-04-19",
+     "lastSeen": "2024-02-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.pages.dev",
+     "lastSeen": "2025-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pet",
+     "createDate": "2021-11-03",
+     "expiryDate": "2022-11-03",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pics",
+     "createDate": "2024-09-09",
+     "expiryDate": "2025-09-09",
+     "lastSeen": "2025-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pl",
+     "createDate": "2022-09-06",
+     "expiryDate": "2023-10-06",
+     "lastSeen": "2023-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.plus",
+     "createDate": "2021-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pm",
+     "createDate": "2021-10-27",
+     "expiryDate": "2023-10-27",
+     "lastSeen": "2023-10-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.pp.ru",
+     "createDate": "2022-04-21",
+     "expiryDate": "2025-05-22",
+     "lastSeen": "2025-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.press",
+     "createDate": "2025-04-01",
+     "expiryDate": "2026-04-01",
+     "lastSeen": "2026-06-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.pro",
+     "createDate": "2025-09-25",
+     "expiryDate": "2026-09-25",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pub",
+     "createDate": "2021-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.pw",
+     "createDate": "2026-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.quest",
+     "createDate": "2021-10-23",
+     "expiryDate": "2022-10-23",
+     "lastSeen": "2022-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.re",
+     "createDate": "2025-09-12",
+     "expiryDate": "2026-09-12",
+     "lastSeen": "2025-09-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.recipes",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2022-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.red",
+     "createDate": "2021-06-18",
+     "expiryDate": "2023-06-18",
+     "lastSeen": "2022-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.redirectme.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.report",
+     "createDate": "2025-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.rest",
+     "createDate": "2022-10-03",
+     "expiryDate": "2023-10-03",
+     "lastSeen": "2023-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.rip",
+     "createDate": "2021-07-04",
+     "expiryDate": "2023-07-04",
+     "lastSeen": "2022-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.rocks",
+     "createDate": "2021-07-09",
+     "expiryDate": "2023-07-09",
+     "lastSeen": "2022-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.rs",
+     "createDate": "2023-01-28",
+     "expiryDate": "2024-01-28",
+     "lastSeen": "2024-01-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.rsvp",
+     "createDate": "2023-08-18",
+     "expiryDate": "2024-08-18",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.ru",
+     "createDate": "2008-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ru.com",
+     "createDate": "2026-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ruhr",
+     "createDate": "2021-10-18",
+     "expiryDate": "2022-10-18",
+     "lastSeen": "2022-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.run",
+     "createDate": "2025-05-22",
+     "expiryDate": "2026-05-22",
+     "lastSeen": "2026-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.sbs",
+     "createDate": "2025-10-15",
+     "expiryDate": "2026-10-15",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.services",
+     "createDate": "2025-08-11",
+     "expiryDate": "2026-08-11",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.shop",
+     "createDate": "2025-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.show",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.site",
+     "createDate": "2026-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.so",
+     "createDate": "2021-10-23",
+     "expiryDate": "2022-10-23",
+     "lastSeen": "2022-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.social",
+     "createDate": "2023-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.solutions",
+     "createDate": "2021-12-08",
+     "expiryDate": "2022-12-08",
+     "lastSeen": "2023-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.space",
+     "createDate": "2026-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.spb.ru",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.store",
+     "createDate": "2025-09-25",
+     "expiryDate": "2026-09-25",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.stream",
+     "createDate": "2021-12-04",
+     "expiryDate": "2022-12-04",
+     "lastSeen": "2023-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.su",
+     "createDate": "2020-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.support",
+     "createDate": "2020-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.surf",
+     "createDate": "2021-10-26",
+     "expiryDate": "2022-10-26",
+     "lastSeen": "2022-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.systems",
+     "createDate": "2021-11-12",
+     "expiryDate": "2022-11-12",
+     "lastSeen": "2022-12-28",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 6,
+   "totalPages": 7,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZ29zdXNsdWdpeS5jb20iLCJjdXJyZW50UGFnZSI6Nn0=",
+   "domains": [
+    {
+     "domainName": "gosuslugi.tatar",
+     "createDate": "2021-06-30",
+     "expiryDate": "2023-06-30",
+     "lastSeen": "2022-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.tax",
+     "createDate": "2021-11-29",
+     "expiryDate": "2022-11-29",
+     "lastSeen": "2023-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.taxi",
+     "createDate": "2022-01-17",
+     "expiryDate": "2028-01-17",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.team",
+     "createDate": "2025-01-29",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2026-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.tech",
+     "createDate": "2026-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.tel",
+     "createDate": "2021-08-16",
+     "expiryDate": "2023-08-16",
+     "lastSeen": "2023-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.to",
+     "createDate": "2022-11-28",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.today",
+     "createDate": "2025-05-22",
+     "expiryDate": "2026-05-22",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.top",
+     "createDate": "2023-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.tours",
+     "createDate": "2021-11-11",
+     "expiryDate": "2022-11-11",
+     "lastSeen": "2022-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.tv",
+     "createDate": "2020-06-21",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.uk",
+     "createDate": "2026-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.uno",
+     "createDate": "2023-05-31",
+     "expiryDate": "2024-05-31",
+     "lastSeen": "2024-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.us",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.uz",
+     "createDate": "2010-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.vet",
+     "createDate": "2021-12-06",
+     "expiryDate": "2022-12-06",
+     "lastSeen": "2023-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.vg",
+     "createDate": "2021-10-26",
+     "expiryDate": "2023-10-26",
+     "lastSeen": "2024-01-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.vin",
+     "createDate": "2021-11-30",
+     "expiryDate": "2022-11-30",
+     "lastSeen": "2023-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.vip",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.website",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.wiki",
+     "createDate": "2018-02-16",
+     "expiryDate": "2019-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.win",
+     "createDate": "2026-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.work",
+     "createDate": "2025-10-24",
+     "expiryDate": "2026-10-24",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.works",
+     "createDate": "2026-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.world",
+     "createDate": "2024-09-09",
+     "expiryDate": "2025-09-09",
+     "lastSeen": "2025-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.ws",
+     "createDate": "2021-07-02",
+     "expiryDate": "2022-07-02",
+     "lastSeen": "2022-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.wtf",
+     "createDate": "2021-10-12",
+     "expiryDate": "2022-10-12",
+     "lastSeen": "2022-06-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.xyz",
+     "createDate": "2026-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi.zip",
+     "createDate": "2024-09-27",
+     "expiryDate": "2025-09-27",
+     "lastSeen": "2025-11-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugi.zone",
+     "createDate": "2021-07-15",
+     "expiryDate": "2023-07-15",
+     "lastSeen": "2023-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi1.live",
+     "createDate": "2021-10-29",
+     "expiryDate": "2022-10-29",
+     "lastSeen": "2022-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi1.online",
+     "createDate": "2021-11-02",
+     "expiryDate": "2022-11-02",
+     "lastSeen": "2023-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi1.ru",
+     "createDate": "2024-10-25",
+     "expiryDate": "2026-10-25",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi2.net",
+     "createDate": "2018-11-25",
+     "expiryDate": "2019-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi3.ru",
+     "createDate": "2022-12-15",
+     "expiryDate": "2025-01-15",
+     "lastSeen": "2025-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi7.online",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-01-17",
+     "lastSeen": "2023-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugi7.ru",
+     "createDate": "2022-01-17",
+     "expiryDate": "2023-02-17",
+     "lastSeen": "2022-09-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugia.online",
+     "createDate": "2024-08-14",
+     "expiryDate": "2025-08-14",
+     "lastSeen": "2025-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugia.ru",
+     "createDate": "2024-08-14",
+     "expiryDate": "2025-09-16",
+     "lastSeen": "2025-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugia.space",
+     "createDate": "2021-10-25",
+     "expiryDate": "2022-10-25",
+     "lastSeen": "2021-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugia.store",
+     "createDate": "2023-07-11",
+     "expiryDate": "2024-07-11",
+     "lastSeen": "2024-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugib.ru",
+     "createDate": "2024-05-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2024-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugic.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugid.ru",
+     "createDate": "2026-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugie.com",
+     "createDate": "2023-04-09",
+     "expiryDate": "2025-04-09",
+     "lastSeen": "2025-06-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugie.online",
+     "createDate": "2021-10-20",
+     "expiryDate": "2022-10-20",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugie.ru",
+     "createDate": "2023-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugif.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugig.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugih.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugii.com",
+     "createDate": "2021-10-11",
+     "expiryDate": "2022-10-11",
+     "lastSeen": "2022-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.fun",
+     "createDate": "2021-11-03",
+     "expiryDate": "2022-11-03",
+     "lastSeen": "2022-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.info",
+     "createDate": "2025-10-15",
+     "expiryDate": "2026-10-15",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.live",
+     "createDate": "2021-12-14",
+     "expiryDate": "2022-12-14",
+     "lastSeen": "2022-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.net",
+     "createDate": "2021-12-16",
+     "expiryDate": "2022-12-16",
+     "lastSeen": "2023-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.one",
+     "createDate": "2021-11-05",
+     "expiryDate": "2022-11-05",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.online",
+     "createDate": "2025-08-21",
+     "expiryDate": "2026-08-21",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.org",
+     "createDate": "2021-11-24",
+     "expiryDate": "2022-11-24",
+     "lastSeen": "2023-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.pro",
+     "createDate": "2025-09-25",
+     "expiryDate": "2026-09-25",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.pw",
+     "createDate": "2021-10-15",
+     "expiryDate": "2023-10-15",
+     "lastSeen": "2023-11-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugii.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.site",
+     "createDate": "2025-08-15",
+     "expiryDate": "2026-08-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.space",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.store",
+     "createDate": "2021-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2022-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.su",
+     "createDate": "2023-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.tech",
+     "createDate": "2025-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.top",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugii.xyz",
+     "createDate": "2021-10-30",
+     "expiryDate": "2022-10-30",
+     "lastSeen": "2021-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugij.ru",
+     "createDate": "2021-07-03",
+     "expiryDate": "2025-08-04",
+     "lastSeen": "2024-05-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugik.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugil.com",
+     "createDate": "2021-11-22",
+     "expiryDate": "2022-11-22",
+     "lastSeen": "2023-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugil.fun",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugil.ru",
+     "createDate": "2025-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugil.site",
+     "createDate": "2023-11-16",
+     "expiryDate": "2024-11-16",
+     "lastSeen": "2024-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugil.xyz",
+     "createDate": "2021-12-24",
+     "expiryDate": "2022-12-24",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugim.ru",
+     "createDate": "2024-05-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2024-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugin.com",
+     "createDate": "2026-07-14",
+     "expiryDate": "2027-07-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugin.online",
+     "createDate": "2022-01-13",
+     "expiryDate": "2023-01-13",
+     "lastSeen": "2023-02-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugin.ru",
+     "createDate": "2024-09-13",
+     "expiryDate": "2025-10-14",
+     "lastSeen": "2024-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugio.ru",
+     "createDate": "2017-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugio.site",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2022-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugip.online",
+     "createDate": "2023-04-26",
+     "expiryDate": "2024-04-26",
+     "lastSeen": "2024-06-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugip.ru",
+     "createDate": "2023-04-26",
+     "expiryDate": "2024-05-27",
+     "lastSeen": "2023-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugiq.ru",
+     "createDate": "2024-02-08",
+     "expiryDate": "2027-02-08",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugir.ru",
+     "createDate": "2025-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugis.com",
+     "createDate": "2023-12-22",
+     "expiryDate": "2024-12-22",
+     "lastSeen": "2025-02-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugis.info",
+     "createDate": "2019-05-24",
+     "expiryDate": "2023-05-24",
+     "lastSeen": "2023-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugis.online",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2023-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugis.pro",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugis.ru",
+     "createDate": "2025-04-29",
+     "expiryDate": "2026-06-02",
+     "lastSeen": "2026-05-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugis.site",
+     "createDate": "2026-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugis.store",
+     "createDate": "2023-02-05",
+     "expiryDate": "2025-02-05",
+     "lastSeen": "2025-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugis.website",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugit.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugiu.ru",
+     "createDate": "2023-06-11",
+     "expiryDate": "2024-07-12",
+     "lastSeen": "2023-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugiu.site",
+     "createDate": "2021-11-09",
+     "expiryDate": "2022-11-09",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugiv.ru",
+     "createDate": "2024-05-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2024-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugiw.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugix.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugiy.com",
+     "createDate": "2021-12-01",
+     "expiryDate": "2022-12-01",
+     "lastSeen": "2021-12-04",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 672,
+   "currentPage": 7,
+   "totalPages": 7,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "gosuslugiy.ru",
+     "createDate": "2023-12-02",
+     "expiryDate": "2025-01-02",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugiy.store",
+     "createDate": "2023-12-02",
+     "expiryDate": "2024-12-02",
+     "lastSeen": "2025-01-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugiz.ru",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-06-15",
+     "lastSeen": "2024-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.com",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2021-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.fun",
+     "createDate": "2021-11-01",
+     "expiryDate": "2022-11-01",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.host",
+     "createDate": "2021-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.info",
+     "createDate": "2021-10-21",
+     "expiryDate": "2023-10-21",
+     "lastSeen": "2024-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.net",
+     "createDate": "2021-11-25",
+     "expiryDate": "2022-11-25",
+     "lastSeen": "2022-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.org",
+     "createDate": "2021-12-26",
+     "expiryDate": "2022-12-26",
+     "lastSeen": "2022-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.ru",
+     "createDate": "2021-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.run",
+     "createDate": "2021-11-06",
+     "expiryDate": "2022-11-06",
+     "lastSeen": "2022-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.site",
+     "createDate": "2021-10-21",
+     "expiryDate": "2022-10-21",
+     "lastSeen": "2021-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.space",
+     "createDate": "2021-11-20",
+     "expiryDate": "2022-11-20",
+     "lastSeen": "2023-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugj.xyz",
+     "createDate": "2022-01-02",
+     "expiryDate": "2023-01-02",
+     "lastSeen": "2022-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugji.ru",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.art",
+     "createDate": "2021-10-27",
+     "expiryDate": "2022-10-27",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.center",
+     "createDate": "2023-10-07",
+     "expiryDate": "2024-10-07",
+     "lastSeen": "2024-12-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugl.chat",
+     "createDate": "2025-01-09",
+     "expiryDate": "2026-01-09",
+     "lastSeen": "2026-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.city",
+     "createDate": "2021-12-18",
+     "expiryDate": "2022-12-18",
+     "lastSeen": "2023-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.club",
+     "createDate": "2021-11-15",
+     "expiryDate": "2022-11-15",
+     "lastSeen": "2022-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.com",
+     "createDate": "2025-03-10",
+     "expiryDate": "2026-03-10",
+     "lastSeen": "2026-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.fun",
+     "createDate": "2021-07-02",
+     "expiryDate": "2023-07-02",
+     "lastSeen": "2022-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.help",
+     "createDate": "2021-12-16",
+     "expiryDate": "2022-12-16",
+     "lastSeen": "2021-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.host",
+     "createDate": "2021-11-02",
+     "expiryDate": "2022-11-02",
+     "lastSeen": "2022-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.icu",
+     "createDate": "2021-12-09",
+     "expiryDate": "2022-12-09",
+     "lastSeen": "2023-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.info",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.ink",
+     "createDate": "2021-11-19",
+     "expiryDate": "2025-11-19",
+     "lastSeen": "2025-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.life",
+     "createDate": "2021-12-09",
+     "expiryDate": "2022-12-09",
+     "lastSeen": "2023-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.link",
+     "createDate": "2021-10-19",
+     "expiryDate": "2022-10-19",
+     "lastSeen": "2022-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.live",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2021-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.mcdir.me",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.ml",
+     "lastSeen": "2023-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.mobi",
+     "createDate": "2021-07-27",
+     "expiryDate": "2022-07-27",
+     "lastSeen": "2021-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.msk.ru",
+     "createDate": "2024-07-15",
+     "expiryDate": "2026-07-15",
+     "lastSeen": "2025-07-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugl.net",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.online",
+     "createDate": "2026-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.org",
+     "createDate": "2026-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.pics",
+     "createDate": "2024-05-27",
+     "expiryDate": "2025-05-27",
+     "lastSeen": "2025-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.press",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.pro",
+     "createDate": "2021-11-02",
+     "expiryDate": "2022-11-02",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.ru",
+     "createDate": "2026-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.sbs",
+     "createDate": "2021-10-10",
+     "expiryDate": "2023-10-10",
+     "lastSeen": "2023-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.shop",
+     "createDate": "2022-01-15",
+     "expiryDate": "2024-01-15",
+     "lastSeen": "2024-02-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugl.site",
+     "createDate": "2026-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.store",
+     "createDate": "2021-07-15",
+     "expiryDate": "2023-07-15",
+     "lastSeen": "2022-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.tech",
+     "createDate": "2024-10-31",
+     "expiryDate": "2025-10-31",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.website",
+     "createDate": "2021-07-01",
+     "expiryDate": "2023-07-01",
+     "lastSeen": "2022-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugl.xyz",
+     "createDate": "2026-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugli.fun",
+     "createDate": "2021-10-17",
+     "expiryDate": "2022-10-17",
+     "lastSeen": "2022-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugli.ru",
+     "createDate": "2023-08-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugli.website",
+     "createDate": "2021-11-30",
+     "expiryDate": "2022-11-30",
+     "lastSeen": "2022-09-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugli.xyz",
+     "createDate": "2021-11-08",
+     "expiryDate": "2022-11-08",
+     "lastSeen": "2022-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugm.ru",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2024-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugn.ru",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2024-09-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugo.online",
+     "createDate": "2023-12-08",
+     "expiryDate": "2024-12-08",
+     "lastSeen": "2025-01-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugo.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2024-11-28",
+     "lastSeen": "2023-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugo.site",
+     "createDate": "2021-12-24",
+     "expiryDate": "2022-12-24",
+     "lastSeen": "2022-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugp.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2024-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugr.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2024-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugs.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugs.online",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2022-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugs.ru",
+     "createDate": "2024-05-17",
+     "expiryDate": "2025-06-17",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugs.site",
+     "createDate": "2021-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2021-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugs.store",
+     "createDate": "2023-04-08",
+     "expiryDate": "2025-04-08",
+     "lastSeen": "2024-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugsi.ru",
+     "createDate": "2021-10-26",
+     "expiryDate": "2024-11-26",
+     "lastSeen": "2023-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugsi.store",
+     "createDate": "2021-10-26",
+     "expiryDate": "2022-10-26",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugu.com",
+     "createDate": "2021-10-30",
+     "expiryDate": "2022-10-30",
+     "lastSeen": "2021-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugu.ru",
+     "createDate": "2009-10-27",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2025-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugu.shop",
+     "createDate": "2025-03-30",
+     "expiryDate": "2026-03-30",
+     "lastSeen": "2026-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "gosuslugu.store",
+     "createDate": "2021-10-31",
+     "expiryDate": "2022-10-31",
+     "lastSeen": "2022-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugu.xyz",
+     "createDate": "2021-11-17",
+     "expiryDate": "2022-11-17",
+     "lastSeen": "2021-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "gosuslugv.ru",
+     "createDate": "2024-05-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2024-08-07",
+     "isDropped": true
+    }
+   ]
+  }
+ }
+]

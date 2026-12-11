@@ -1,0 +1,1685 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 244,
+   "currentPage": 1,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiYmlibGVnYXRld2F5LmJpYmxlIiwiY3VycmVudFBhZ2UiOjF9",
+   "domains": [
+    {
+     "domainName": "b8blegateway.com",
+     "createDate": "2021-10-12",
+     "expiryDate": "2022-10-12",
+     "lastSeen": "2022-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "babblegateway.xyz",
+     "createDate": "2026-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "bablegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "baiblegateway.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "bbiblegateway.com",
+     "createDate": "2007-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "bbilegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bblegateway.com",
+     "createDate": "2005-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "beblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "beiblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bellegateway.xyz",
+     "createDate": "2025-04-15",
+     "expiryDate": "2026-04-15",
+     "lastSeen": "2025-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibblegateway.com",
+     "createDate": "2004-10-11",
+     "expiryDate": "2027-10-11",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibblegateway.xyz",
+     "createDate": "2026-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibclegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibegateway.com",
+     "createDate": "2004-03-12",
+     "expiryDate": "2025-03-12",
+     "lastSeen": "2024-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibelegateway.com",
+     "createDate": "2022-11-01",
+     "expiryDate": "2023-11-01",
+     "lastSeen": "2023-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibelgateway.com",
+     "createDate": "2004-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibglegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibiegateway.com",
+     "createDate": "2017-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibilegateway.com",
+     "createDate": "2004-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibilegateway.org",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibkegateway.com",
+     "createDate": "2007-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibklegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblagateway.com",
+     "createDate": "2012-04-04",
+     "expiryDate": "2014-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblbegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibldgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bible-gateway.com",
+     "createDate": "2001-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "bible-gateway.info",
+     "createDate": "2023-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-12-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "bible-gateway.my",
+     "createDate": "2026-08-11",
+     "expiryDate": "2027-08-11",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "bible-gateway.net",
+     "createDate": "2009-10-05",
+     "expiryDate": "2024-10-05",
+     "lastSeen": "2024-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "bible-gateway.online",
+     "createDate": "2026-10-08",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "bible-gateway.org",
+     "createDate": "2013-09-28",
+     "expiryDate": "2014-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibleagateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleagteway.com",
+     "createDate": "2020-07-20",
+     "expiryDate": "2025-07-20",
+     "lastSeen": "2025-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleateway.com",
+     "createDate": "2005-12-22",
+     "expiryDate": "2025-12-22",
+     "lastSeen": "2026-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblebateway.com",
+     "createDate": "2023-04-12",
+     "expiryDate": "2025-04-12",
+     "lastSeen": "2025-05-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblebgateway.com",
+     "createDate": "2008-05-04",
+     "expiryDate": "2014-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblecateway.com",
+     "createDate": "2016-07-11",
+     "expiryDate": "2017-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibledateway.com",
+     "createDate": "2019-02-25",
+     "expiryDate": "2020-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibledgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-06-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleegateway.com",
+     "createDate": "2023-12-25",
+     "expiryDate": "2024-12-25",
+     "lastSeen": "2023-12-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblefateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblefgateway.com",
+     "createDate": "2021-02-19",
+     "expiryDate": "2022-02-19",
+     "lastSeen": "2022-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegaateway.com",
+     "createDate": "2004-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegabeway.com",
+     "createDate": "2009-09-25",
+     "expiryDate": "2027-09-25",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegaetway.com",
+     "createDate": "2023-09-26",
+     "expiryDate": "2024-09-26",
+     "lastSeen": "2024-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegaeway.com",
+     "createDate": "2004-08-16",
+     "expiryDate": "2014-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegafeway.com",
+     "createDate": "2023-03-18",
+     "expiryDate": "2025-03-18",
+     "lastSeen": "2024-03-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegageway.com",
+     "createDate": "2021-12-23",
+     "expiryDate": "2023-12-23",
+     "lastSeen": "2024-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegagteway.com",
+     "createDate": "2005-02-15",
+     "expiryDate": "2025-02-15",
+     "lastSeen": "2025-03-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegameway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegaqteway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegareway.com",
+     "createDate": "2008-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegarteway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegasteway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegataeway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegataway.com",
+     "createDate": "2023-09-25",
+     "expiryDate": "2024-09-25",
+     "lastSeen": "2023-09-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatbeway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateaay.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateaway.com",
+     "createDate": "2004-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateaway.org",
+     "createDate": "2007-04-07",
+     "expiryDate": "2015-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateawy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateay.com",
+     "createDate": "2004-09-29",
+     "expiryDate": "2027-09-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateeay.com",
+     "createDate": "2025-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateeway.com",
+     "createDate": "2006-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatelway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatemway.com",
+     "createDate": "2016-07-18",
+     "expiryDate": "2017-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateqay.com",
+     "createDate": "2023-08-06",
+     "expiryDate": "2024-08-06",
+     "lastSeen": "2024-09-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateqway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegaterway.com",
+     "createDate": "2021-06-27",
+     "expiryDate": "2024-06-28",
+     "lastSeen": "2024-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatesay.com",
+     "createDate": "2021-03-20",
+     "expiryDate": "2022-03-20",
+     "lastSeen": "2021-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatesway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatetway.com",
+     "createDate": "2007-09-27",
+     "expiryDate": "2015-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatevay.com",
+     "createDate": "2022-03-31",
+     "expiryDate": "2023-03-31",
+     "lastSeen": "2023-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatevway.com",
+     "createDate": "2022-02-22",
+     "expiryDate": "2023-02-22",
+     "lastSeen": "2023-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatew3ay.com",
+     "createDate": "2023-07-18",
+     "expiryDate": "2024-07-18",
+     "lastSeen": "2024-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewa.com",
+     "createDate": "2004-09-29",
+     "expiryDate": "2026-09-29",
+     "lastSeen": "2025-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewa6.com",
+     "createDate": "2017-04-04",
+     "expiryDate": "2018-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewa6y.com",
+     "createDate": "2021-04-16",
+     "expiryDate": "2022-04-16",
+     "lastSeen": "2022-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewaay.com",
+     "createDate": "2020-04-06",
+     "expiryDate": "2024-04-06",
+     "lastSeen": "2024-05-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewaby.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewag.com",
+     "createDate": "2021-08-04",
+     "expiryDate": "2022-08-04",
+     "lastSeen": "2021-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewah.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewahy.com",
+     "createDate": "2021-04-01",
+     "expiryDate": "2022-04-01",
+     "lastSeen": "2021-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewaiy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewaqy.com",
+     "createDate": "2021-08-20",
+     "expiryDate": "2022-08-20",
+     "lastSeen": "2022-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewar.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewary.com",
+     "createDate": "2021-08-10",
+     "expiryDate": "2022-08-10",
+     "lastSeen": "2021-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewas.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewasy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewat.com",
+     "createDate": "2004-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewaty.com",
+     "createDate": "2022-09-27",
+     "expiryDate": "2023-09-27",
+     "lastSeen": "2023-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewau.com",
+     "createDate": "2026-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewauy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewaw.com",
+     "createDate": "2022-03-04",
+     "expiryDate": "2023-03-04",
+     "lastSeen": "2023-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.ai",
+     "createDate": "2026-10-22",
+     "expiryDate": "2028-10-22",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.app",
+     "createDate": "2018-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.asia",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.au",
+     "lastSeen": "2024-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.baby",
+     "createDate": "2026-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.bible",
+     "createDate": "2016-04-01",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 244,
+   "currentPage": 2,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiYmlibGVxYXRld2F5LmNvbSIsImN1cnJlbnRQYWdlIjoyfQ==",
+   "domains": [
+    {
+     "domainName": "biblegateway.biz",
+     "createDate": "2014-08-26",
+     "expiryDate": "2015-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.blog",
+     "createDate": "2025-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.ca",
+     "createDate": "2006-09-27",
+     "expiryDate": "2027-09-27",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.club",
+     "createDate": "2021-01-16",
+     "expiryDate": "2022-01-16",
+     "lastSeen": "2022-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.cm",
+     "createDate": "2019-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.co",
+     "createDate": "2019-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.co.kr",
+     "createDate": "2013-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.co.uk",
+     "createDate": "2005-09-22",
+     "expiryDate": "2022-09-22",
+     "lastSeen": "2022-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.com",
+     "createDate": "1998-03-30",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.com.au",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.de",
+     "createDate": "2022-02-16",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.eu",
+     "lastSeen": "2026-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.info",
+     "createDate": "2016-05-05",
+     "expiryDate": "2018-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.io",
+     "createDate": "2021-08-17",
+     "expiryDate": "2025-08-17",
+     "lastSeen": "2024-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.me",
+     "createDate": "2023-04-24",
+     "expiryDate": "2025-04-24",
+     "lastSeen": "2025-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.mom",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.net",
+     "createDate": "1998-03-30",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.nl",
+     "createDate": "2021-12-20",
+     "expiryDate": "2025-01-28",
+     "lastSeen": "2024-12-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.online",
+     "createDate": "2026-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.org",
+     "createDate": "1998-03-30",
+     "expiryDate": "2026-03-29",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.pics",
+     "createDate": "2024-02-17",
+     "expiryDate": "2025-02-17",
+     "lastSeen": "2025-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.pl",
+     "createDate": "2023-09-24",
+     "expiryDate": "2024-10-24",
+     "lastSeen": "2024-09-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.pp.ua",
+     "createDate": "2026-03-27",
+     "expiryDate": "2028-03-27",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.pro",
+     "createDate": "2024-12-16",
+     "expiryDate": "2025-12-16",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.red",
+     "createDate": "2018-10-03",
+     "expiryDate": "2019-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.shop",
+     "createDate": "2025-04-07",
+     "expiryDate": "2026-04-07",
+     "lastSeen": "2026-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.si",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.site",
+     "createDate": "2025-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.space",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.store",
+     "createDate": "2022-06-11",
+     "expiryDate": "2024-06-11",
+     "lastSeen": "2024-07-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.sucks",
+     "createDate": "2020-08-27",
+     "expiryDate": "2021-08-27",
+     "lastSeen": "2020-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.top",
+     "createDate": "2023-11-28",
+     "expiryDate": "2024-11-28",
+     "lastSeen": "2025-02-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.tv",
+     "createDate": "2015-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.uk",
+     "createDate": "2026-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.us",
+     "createDate": "2022-01-07",
+     "expiryDate": "2026-01-07",
+     "lastSeen": "2026-03-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.web.id",
+     "createDate": "2025-02-16",
+     "expiryDate": "2027-02-16",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.website",
+     "createDate": "2023-11-29",
+     "expiryDate": "2024-11-29",
+     "lastSeen": "2025-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateway.work",
+     "createDate": "2021-07-22",
+     "expiryDate": "2022-07-22",
+     "lastSeen": "2021-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.world",
+     "createDate": "2025-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.xxx",
+     "createDate": "2011-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway.xyz",
+     "createDate": "2025-11-28",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway17.com",
+     "createDate": "2021-12-07",
+     "expiryDate": "2022-12-07",
+     "lastSeen": "2021-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateway2.com",
+     "createDate": "2023-05-15",
+     "expiryDate": "2024-05-15",
+     "lastSeen": "2024-06-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewayb.com",
+     "createDate": "2021-03-20",
+     "expiryDate": "2022-03-20",
+     "lastSeen": "2021-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewayc.cf",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewaye.com",
+     "createDate": "2021-11-30",
+     "expiryDate": "2022-11-30",
+     "lastSeen": "2023-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewaye.net",
+     "createDate": "2022-04-22",
+     "expiryDate": "2023-04-22",
+     "lastSeen": "2023-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewayh.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewayk.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewayl.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateways.com",
+     "createDate": "2026-03-31",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateways.net",
+     "createDate": "2008-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateways.org",
+     "createDate": "2007-01-18",
+     "expiryDate": "2015-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewayu.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewayy.com",
+     "createDate": "2023-09-07",
+     "expiryDate": "2024-09-07",
+     "lastSeen": "2024-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewazy.com",
+     "createDate": "2017-03-30",
+     "expiryDate": "2018-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewbay.com",
+     "createDate": "2019-03-25",
+     "expiryDate": "2020-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegateweay.com",
+     "createDate": "2005-06-24",
+     "expiryDate": "2014-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewey.com",
+     "createDate": "2021-08-20",
+     "expiryDate": "2022-08-20",
+     "lastSeen": "2022-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewqay.com",
+     "createDate": "2014-07-20",
+     "expiryDate": "2015-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewqy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewsay.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewsy.com",
+     "createDate": "2019-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewsy.org",
+     "createDate": "2020-12-11",
+     "expiryDate": "2021-12-11",
+     "lastSeen": "2020-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewway.com",
+     "createDate": "2019-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewy.com",
+     "createDate": "2018-12-15",
+     "expiryDate": "2027-12-15",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatewya.com",
+     "createDate": "2025-03-19",
+     "expiryDate": "2026-03-19",
+     "lastSeen": "2025-03-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatewzy.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegateyway.com",
+     "createDate": "2008-02-26",
+     "expiryDate": "2015-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatgeway.com",
+     "createDate": "2007-10-09",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatheway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatreway.com",
+     "createDate": "2022-05-31",
+     "expiryDate": "2023-05-31",
+     "lastSeen": "2023-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatrway.com",
+     "createDate": "2023-08-06",
+     "expiryDate": "2024-08-06",
+     "lastSeen": "2024-09-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatteway.com",
+     "createDate": "2025-02-04",
+     "expiryDate": "2026-02-04",
+     "lastSeen": "2026-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegatwasy.com",
+     "createDate": "2018-05-29",
+     "expiryDate": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatway.com",
+     "createDate": "2002-09-19",
+     "expiryDate": "2024-09-19",
+     "lastSeen": "2024-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatways.com",
+     "createDate": "2012-03-02",
+     "expiryDate": "2014-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatweay.com",
+     "createDate": "2015-12-07",
+     "expiryDate": "2022-12-07",
+     "lastSeen": "2023-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatweway.com",
+     "createDate": "2022-11-02",
+     "expiryDate": "2023-11-02",
+     "lastSeen": "2023-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatwway.com",
+     "createDate": "2025-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegatyeway.com",
+     "createDate": "2020-05-15",
+     "expiryDate": "2021-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegayeway.com",
+     "createDate": "2005-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegeateway.com",
+     "createDate": "2022-07-06",
+     "expiryDate": "2023-07-06",
+     "lastSeen": "2023-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegetaway.com",
+     "createDate": "2002-10-25",
+     "expiryDate": "2014-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegeteway.com",
+     "createDate": "2017-11-30",
+     "expiryDate": "2025-11-30",
+     "lastSeen": "2026-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegfateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleggateway.com",
+     "createDate": "2025-01-03",
+     "expiryDate": "2026-01-03",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleggteway.com",
+     "createDate": "2021-11-17",
+     "expiryDate": "2022-11-17",
+     "lastSeen": "2023-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibleghateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegrateway.com",
+     "createDate": "2013-12-29",
+     "expiryDate": "2014-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegsateway.com",
+     "createDate": "2020-06-05",
+     "expiryDate": "2021-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegsteway.com",
+     "createDate": "2008-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegsteway.org",
+     "createDate": "2017-03-27",
+     "expiryDate": "2018-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblegtaeway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegtateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblegteway.com",
+     "createDate": "2004-09-08",
+     "expiryDate": "2025-09-08",
+     "lastSeen": "2024-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblehateway.com",
+     "createDate": "2009-03-20",
+     "expiryDate": "2028-03-20",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblehgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblelgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibleqateway.com",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 244,
+   "currentPage": 3,
+   "totalPages": 3,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "biblergateway.com",
+     "createDate": "2023-02-13",
+     "expiryDate": "2024-02-13",
+     "lastSeen": "2024-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblesgateway.com",
+     "createDate": "2011-03-02",
+     "expiryDate": "2026-03-02",
+     "lastSeen": "2025-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibletateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibletgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblevateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblewateway.com",
+     "createDate": "2019-12-24",
+     "expiryDate": "2022-12-24",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblewgateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblgateway.com",
+     "createDate": "2007-10-08",
+     "expiryDate": "2023-10-08",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblgegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibliegateway.com",
+     "createDate": "2005-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibligateway.com",
+     "createDate": "2005-10-16",
+     "expiryDate": "2014-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblkegateway.com",
+     "createDate": "2018-11-30",
+     "expiryDate": "2019-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibllegateway.com",
+     "createDate": "2005-06-19",
+     "expiryDate": "2030-06-19",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "bibloegateway.com",
+     "createDate": "2023-07-18",
+     "expiryDate": "2024-07-18",
+     "lastSeen": "2023-07-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblogateway.com",
+     "createDate": "2023-01-05",
+     "expiryDate": "2024-01-05",
+     "lastSeen": "2024-02-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblregateway.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblrgateway.com",
+     "createDate": "2005-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblrgateway.net",
+     "createDate": "2024-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2025-07-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblwegateway.com",
+     "createDate": "2013-04-18",
+     "expiryDate": "2025-04-18",
+     "lastSeen": "2025-06-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "biblwgateway.com",
+     "createDate": "2020-12-29",
+     "expiryDate": "2027-12-29",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "biblygateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibnlegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biboegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-06-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "bibolegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bidlegateway.com",
+     "createDate": "2022-03-21",
+     "expiryDate": "2023-03-21",
+     "lastSeen": "2023-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "bigblegateway.com",
+     "createDate": "2023-01-16",
+     "expiryDate": "2025-01-16",
+     "lastSeen": "2024-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "biglegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "biiblegateway.com",
+     "createDate": "2021-04-05",
+     "expiryDate": "2026-04-05",
+     "lastSeen": "2026-05-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "bikblegateway.com",
+     "createDate": "2021-03-25",
+     "expiryDate": "2022-03-25",
+     "lastSeen": "2021-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "bilbegateway.com",
+     "createDate": "2019-08-01",
+     "expiryDate": "2025-08-01",
+     "lastSeen": "2025-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bilblegateway.com",
+     "createDate": "2004-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "bilegateway.com",
+     "createDate": "2004-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "binblegateway.com",
+     "createDate": "2013-01-06",
+     "expiryDate": "2014-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "binlegateway.com",
+     "createDate": "2022-10-09",
+     "expiryDate": "2023-10-09",
+     "lastSeen": "2023-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "bioblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "bivlegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2023-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "bjblegateway.com",
+     "createDate": "2022-03-05",
+     "expiryDate": "2023-03-05",
+     "lastSeen": "2023-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "bjiblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "blblegateway.com",
+     "createDate": "2006-02-22",
+     "expiryDate": "2026-02-22",
+     "lastSeen": "2026-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "bliblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2023-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "boblegateway.com",
+     "createDate": "2019-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "boiblegateway.com",
+     "createDate": "2023-03-29",
+     "expiryDate": "2024-03-29",
+     "lastSeen": "2024-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "bublegateway.com",
+     "createDate": "2006-10-03",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "buiblegateway.com",
+     "createDate": "2016-07-07",
+     "expiryDate": "2017-07-07",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

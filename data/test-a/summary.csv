@@ -1,0 +1,4 @@
+tool,brands,reported,valid,truth_set,rule_match_no_date,recall,precision
+whoisfreaks,25,258,107,107,2,100%,41%
+whoisxml,5,175,3,5,0,60%,2%
+whoisfreaks_on_5,5,153,5,5,0,100%,3%

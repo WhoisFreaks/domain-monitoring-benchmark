@@ -1,0 +1,1233 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 180,
+   "currentPage": 1,
+   "totalPages": 2,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiaGNhcHRjaGEuaXQiLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "h-captcha.bot",
+     "createDate": "2024-10-29",
+     "expiryDate": "2026-10-29",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "h-captcha.com",
+     "createDate": "2020-04-14",
+     "expiryDate": "2028-04-14",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "h-captcha.de",
+     "lastSeen": "2026-02-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "h-captcha.site",
+     "createDate": "2023-12-12",
+     "expiryDate": "2025-12-12",
+     "lastSeen": "2024-12-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "h2-captcha.pro.vn",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "h2captcha.workers.dev",
+     "lastSeen": "2025-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "h3captcha.com",
+     "createDate": "2026-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "h4captcha.sbs",
+     "createDate": "2026-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "h5captcha.sbs",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "haatcha.co.uk",
+     "createDate": "2017-05-16",
+     "expiryDate": "2020-05-16",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "haatcha.com",
+     "createDate": "2017-05-16",
+     "expiryDate": "2018-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hacktcha.lol",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "hacptcha.com",
+     "createDate": "2024-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "haltcha.com",
+     "createDate": "2026-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "hantcha.com",
+     "createDate": "2021-01-05",
+     "expiryDate": "2022-01-05",
+     "lastSeen": "2021-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "haotcha.com",
+     "createDate": "2020-05-10",
+     "expiryDate": "2027-05-10",
+     "lastSeen": "2026-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "haotcha.fr",
+     "createDate": "2022-07-26",
+     "expiryDate": "2026-07-26",
+     "lastSeen": "2026-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "haotcha.nl",
+     "createDate": "2020-09-08",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapacha.com",
+     "createDate": "2022-02-14",
+     "expiryDate": "2028-02-14",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.app",
+     "createDate": "2020-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.co",
+     "createDate": "2020-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.co.uk",
+     "createDate": "2021-02-18",
+     "expiryDate": "2028-02-18",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.com",
+     "createDate": "2020-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.dev",
+     "createDate": "2024-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.jp",
+     "createDate": "2024-06-14",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapcha.org",
+     "createDate": "2020-10-22",
+     "expiryDate": "2026-10-22",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapicha.com",
+     "createDate": "2018-02-22",
+     "expiryDate": "2019-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapicha.net",
+     "createDate": "2021-05-13",
+     "expiryDate": "2025-05-13",
+     "lastSeen": "2025-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapocha.com",
+     "createDate": "2026-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "haptca.loan",
+     "createDate": "2017-12-30",
+     "expiryDate": "2018-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "haptcha.com",
+     "createDate": "2026-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "haptcha.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "haptcha.org",
+     "createDate": "2012-05-14",
+     "expiryDate": "2015-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "haptchat.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "haptuha.com",
+     "createDate": "2013-04-15",
+     "expiryDate": "2014-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "hapycha.com",
+     "createDate": "2025-03-12",
+     "expiryDate": "2026-03-12",
+     "lastSeen": "2026-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "hatcha.ai",
+     "createDate": "2025-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.app",
+     "createDate": "2025-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.at",
+     "lastSeen": "2025-07-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "hatcha.co.uk",
+     "createDate": "2022-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.com",
+     "createDate": "2013-01-02",
+     "expiryDate": "2028-01-02",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.com.au",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.de",
+     "createDate": "2026-09-13",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.design",
+     "createDate": "2022-03-22",
+     "expiryDate": "2025-03-22",
+     "lastSeen": "2025-05-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "hatcha.dev",
+     "createDate": "2022-03-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.es",
+     "isDropped": true
+    },
+    {
+     "domainName": "hatcha.eu",
+     "createDate": "2017-06-22",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.in.th",
+     "createDate": "2024-05-25",
+     "expiryDate": "2026-05-25",
+     "lastSeen": "2026-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.info",
+     "createDate": "2017-06-22",
+     "expiryDate": "2023-06-22",
+     "lastSeen": "2023-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.io",
+     "createDate": "2024-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.live",
+     "createDate": "2018-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.mobi",
+     "createDate": "2014-04-09",
+     "expiryDate": "2015-04-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.monster",
+     "createDate": "2023-04-29",
+     "expiryDate": "2024-04-29",
+     "lastSeen": "2024-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "hatcha.net",
+     "createDate": "2026-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.online",
+     "createDate": "2026-04-02",
+     "expiryDate": "2028-04-02",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.org",
+     "createDate": "2024-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.site",
+     "createDate": "2022-06-13",
+     "expiryDate": "2028-06-13",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.store",
+     "createDate": "2026-04-02",
+     "expiryDate": "2028-04-02",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.tech",
+     "createDate": "2026-04-02",
+     "expiryDate": "2028-04-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.world",
+     "createDate": "2026-04-02",
+     "expiryDate": "2028-04-02",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "hatcha.xyz",
+     "createDate": "2026-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hawtcha.com",
+     "createDate": "2025-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "haycaptcha.com",
+     "createDate": "2015-05-14",
+     "expiryDate": "2016-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcacha.com",
+     "createDate": "2008-01-02",
+     "expiryDate": "2015-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaocha.com",
+     "createDate": "2020-11-10",
+     "expiryDate": "2022-11-10",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapca.com",
+     "createDate": "2012-09-17",
+     "expiryDate": "2014-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapch.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2028-03-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapcha.co",
+     "createDate": "2023-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapcha.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2028-03-13",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapctcha.digital",
+     "createDate": "2025-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaphcha.com",
+     "createDate": "2022-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapta.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2028-03-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptch.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2028-03-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha-s.com",
+     "createDate": "2023-05-10",
+     "expiryDate": "2025-05-10",
+     "lastSeen": "2025-06-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.ai",
+     "createDate": "2024-05-15",
+     "expiryDate": "2026-05-15",
+     "lastSeen": "2026-06-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.app",
+     "createDate": "2025-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.best",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.bond",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.cc",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.click",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2024-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.cloud",
+     "createDate": "2024-11-16",
+     "expiryDate": "2025-11-16",
+     "lastSeen": "2025-12-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.cn",
+     "createDate": "2020-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.co",
+     "createDate": "2020-06-07",
+     "expiryDate": "2028-06-07",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.co.uk",
+     "createDate": "2022-12-17",
+     "expiryDate": "2023-12-17",
+     "lastSeen": "2024-01-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.codes",
+     "createDate": "2026-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.com",
+     "createDate": "2018-01-12",
+     "expiryDate": "2030-01-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.com.cn",
+     "createDate": "2023-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.de",
+     "createDate": "2022-02-22",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.dev",
+     "createDate": "2026-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.email",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.eu",
+     "lastSeen": "2025-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.eu.cc",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.events",
+     "createDate": "2025-04-07",
+     "expiryDate": "2027-04-07",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.fun",
+     "createDate": "2025-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.gay",
+     "createDate": "2026-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.icu",
+     "createDate": "2025-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.info",
+     "createDate": "2024-11-03",
+     "expiryDate": "2025-11-03",
+     "lastSeen": "2025-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.io",
+     "createDate": "2023-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.ir",
+     "lastSeen": "2026-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.it",
+     "createDate": "2021-11-30",
+     "expiryDate": "2025-11-30",
+     "lastSeen": "2025-12-12",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 180,
+   "currentPage": 2,
+   "totalPages": 2,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "hcaptcha.lol",
+     "createDate": "2025-03-09",
+     "expiryDate": "2026-03-09",
+     "lastSeen": "2026-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.me",
+     "createDate": "2022-12-27",
+     "expiryDate": "2023-12-27",
+     "lastSeen": "2024-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.ml",
+     "lastSeen": "2023-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.net",
+     "createDate": "2018-11-02",
+     "expiryDate": "2029-11-02",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.netlib.re",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.online",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.org",
+     "createDate": "2018-11-02",
+     "expiryDate": "2029-11-02",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.pro",
+     "createDate": "2022-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.rest",
+     "createDate": "2025-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.ru",
+     "createDate": "2024-12-30",
+     "expiryDate": "2026-01-30",
+     "lastSeen": "2025-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.sbs",
+     "createDate": "2026-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.shop",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.site",
+     "createDate": "2024-08-18",
+     "expiryDate": "2025-08-18",
+     "lastSeen": "2025-09-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.store",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.top",
+     "createDate": "2022-02-06",
+     "expiryDate": "2023-02-06",
+     "lastSeen": "2023-04-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.us",
+     "createDate": "2022-09-26",
+     "expiryDate": "2023-09-26",
+     "lastSeen": "2023-12-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.us.kg",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.vip",
+     "createDate": "2023-11-07",
+     "expiryDate": "2024-11-07",
+     "lastSeen": "2024-12-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.wtf",
+     "createDate": "2024-12-16",
+     "expiryDate": "2025-12-16",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.xn--6frz82g",
+     "createDate": "2024-05-08",
+     "expiryDate": "2025-05-08",
+     "lastSeen": "2025-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptcha.xx.kg",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptcha.xyz",
+     "createDate": "2026-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptchaa.com",
+     "createDate": "2020-04-14",
+     "expiryDate": "2030-04-14",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptchais.gay",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2023-05-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptech.com",
+     "createDate": "2026-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcaptha.com",
+     "createDate": "2024-08-27",
+     "expiryDate": "2025-08-27",
+     "lastSeen": "2024-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcaptha.fun",
+     "createDate": "2025-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcapthca.com",
+     "createDate": "2026-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcatch.com",
+     "createDate": "2020-09-25",
+     "expiryDate": "2021-09-25",
+     "lastSeen": "2020-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcatch.men",
+     "createDate": "2018-03-09",
+     "expiryDate": "2019-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcatcha.com",
+     "createDate": "2019-03-18",
+     "expiryDate": "2020-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcatchpa.com",
+     "createDate": "2021-11-04",
+     "expiryDate": "2023-11-04",
+     "lastSeen": "2023-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcopetcha.com",
+     "createDate": "2023-04-24",
+     "expiryDate": "2024-04-24",
+     "lastSeen": "2024-06-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcoptcha.com",
+     "createDate": "2026-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcoptcha.net",
+     "createDate": "2024-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcoptcha.online",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2026-08-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "hcoptcha.org",
+     "createDate": "2024-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcpatch.com",
+     "createDate": "2023-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcpcha.com",
+     "createDate": "2022-02-06",
+     "expiryDate": "2023-02-06",
+     "lastSeen": "2022-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcptcpa.com",
+     "createDate": "2019-12-19",
+     "expiryDate": "2020-12-19",
+     "lastSeen": "2019-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcraptcha.lol",
+     "createDate": "2026-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcraptcha.xyz",
+     "createDate": "2025-02-15",
+     "expiryDate": "2026-02-15",
+     "lastSeen": "2026-04-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "hctcha.com",
+     "createDate": "2015-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hcuptha.fun",
+     "createDate": "2025-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "hdcaptcha.com",
+     "createDate": "2025-08-14",
+     "expiryDate": "2026-08-14",
+     "lastSeen": "2026-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "hdwcaptcha.online",
+     "createDate": "2023-07-17",
+     "expiryDate": "2024-07-17",
+     "lastSeen": "2024-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "hdwcaptcha.ru",
+     "createDate": "2023-07-17",
+     "expiryDate": "2024-08-20",
+     "lastSeen": "2024-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "healtcha.institute",
+     "createDate": "2026-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "heartcha.com",
+     "createDate": "2005-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "heartcha.in",
+     "createDate": "2018-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "heartcha.org",
+     "createDate": "2016-03-24",
+     "expiryDate": "2021-03-24",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "heatcha.com",
+     "createDate": "2018-11-14",
+     "expiryDate": "2023-11-14",
+     "lastSeen": "2023-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "hecaptcha.ch",
+     "createDate": "2024-12-20",
+     "lastSeen": "2024-12-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "hecaptcha.com",
+     "createDate": "2024-12-20",
+     "expiryDate": "2025-12-20",
+     "lastSeen": "2026-02-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "hecaptcha.info",
+     "createDate": "2024-12-20",
+     "expiryDate": "2025-12-20",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hecaptcha.lol",
+     "createDate": "2024-04-29",
+     "expiryDate": "2025-04-29",
+     "lastSeen": "2025-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "hecaptcha.net",
+     "createDate": "2024-12-20",
+     "expiryDate": "2025-12-20",
+     "lastSeen": "2026-01-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "hecaptcha.org",
+     "createDate": "2024-12-20",
+     "expiryDate": "2025-12-20",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hecaptcha.pages.dev",
+     "lastSeen": "2025-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "hemptcha.com",
+     "createDate": "2025-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "heycaptcha.app",
+     "createDate": "2023-08-16",
+     "expiryDate": "2025-08-16",
+     "lastSeen": "2024-08-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "heycaptcha.com",
+     "createDate": "2026-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "hi-captcha.com",
+     "createDate": "2024-06-11",
+     "expiryDate": "2028-06-11",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "hicaptcha.com",
+     "createDate": "2026-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "hicaptcha.net",
+     "createDate": "2014-03-04",
+     "expiryDate": "2016-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "hicaptcha.us",
+     "createDate": "2014-03-04",
+     "expiryDate": "2015-03-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "hipcaptcha.com",
+     "createDate": "2015-12-11",
+     "expiryDate": "2016-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "hitcaptcha.com",
+     "createDate": "2024-01-26",
+     "expiryDate": "2027-01-26",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "hkcaptcha.dpdns.org",
+     "createDate": "2025-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2025-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "hmatcha.com",
+     "createDate": "2025-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hmcaptcha.com",
+     "createDate": "2023-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hoptcha.com",
+     "createDate": "2025-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "hotcaptcha.com",
+     "createDate": "2006-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "hqcaptcha.com",
+     "createDate": "2026-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "hscaptcha.com",
+     "createDate": "2025-03-02",
+     "expiryDate": "2026-03-02",
+     "lastSeen": "2026-04-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "htcaptcha.com",
+     "createDate": "2018-01-12",
+     "expiryDate": "2026-01-12",
+     "lastSeen": "2026-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "huatcha.com",
+     "createDate": "2018-11-05",
+     "expiryDate": "2019-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "hubcaptcha.com",
+     "createDate": "2015-11-01",
+     "expiryDate": "2024-11-01",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "hyatcha.com",
+     "createDate": "2024-08-24",
+     "expiryDate": "2027-08-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "hycaptcha.com",
+     "createDate": "2023-12-26",
+     "expiryDate": "2026-12-26",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,3081 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 444,
+   "currentPage": 1,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidHJlbmRtaWNyLnh5eiIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "tdendmicro.com",
+     "createDate": "2016-08-07",
+     "expiryDate": "2017-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "teendmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "tendmicro.com",
+     "createDate": "2002-12-31",
+     "expiryDate": "2027-12-31",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "tendmicro.info",
+     "createDate": "2016-08-01",
+     "expiryDate": "2017-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "tendmicro.net",
+     "createDate": "2022-03-02",
+     "expiryDate": "2025-03-02",
+     "lastSeen": "2024-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "terendmicro.com",
+     "createDate": "2019-04-08",
+     "expiryDate": "2023-04-08",
+     "lastSeen": "2023-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "terndmicro.com",
+     "createDate": "2004-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "tfendmicro.com",
+     "createDate": "2024-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "tiendamicro.com",
+     "createDate": "2023-07-22",
+     "expiryDate": "2024-07-22",
+     "lastSeen": "2023-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "tiendamicro.com.ar",
+     "createDate": "2016-03-31",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2025-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "torendmicro.com",
+     "createDate": "2024-04-24",
+     "expiryDate": "2025-04-24",
+     "lastSeen": "2024-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "traendmicro.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trancmicro.center",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2025-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trandmciro.com",
+     "createDate": "2013-03-14",
+     "expiryDate": "2026-03-14",
+     "lastSeen": "2026-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trandmicro.com",
+     "createDate": "2004-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trandmicro.net",
+     "createDate": "2016-08-10",
+     "expiryDate": "2017-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "transmicro.co.uk",
+     "createDate": "2000-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "transmicro.com",
+     "createDate": "1996-09-24",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "transmicro.com.br",
+     "createDate": "2004-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "treadmicro.com",
+     "createDate": "2025-12-25",
+     "expiryDate": "2026-12-25",
+     "lastSeen": "2026-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "treandmicro.com",
+     "createDate": "2004-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trebdmicro.com",
+     "createDate": "2025-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "tredmicro.com",
+     "createDate": "2003-03-10",
+     "expiryDate": "2027-03-10",
+     "lastSeen": "2026-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "tredmicro.net",
+     "createDate": "2017-04-28",
+     "expiryDate": "2026-04-28",
+     "lastSeen": "2025-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "tredndmicro.com",
+     "createDate": "2022-08-26",
+     "expiryDate": "2023-08-26",
+     "lastSeen": "2023-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trednmicro.com",
+     "createDate": "2010-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "treendmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trehdmicro.com",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2023-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trehndmicro.com",
+     "createDate": "2024-07-25",
+     "expiryDate": "2025-07-25",
+     "lastSeen": "2024-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "trejdmicro.com",
+     "createDate": "2022-10-26",
+     "expiryDate": "2023-10-26",
+     "lastSeen": "2023-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "tremdmicro.com",
+     "createDate": "2010-09-18",
+     "expiryDate": "2031-09-18",
+     "lastSeen": "2026-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "tremdmicro.de",
+     "createDate": "2008-04-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "tremndmicro.com",
+     "createDate": "2021-04-19",
+     "expiryDate": "2022-04-19",
+     "lastSeen": "2021-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenbdmicro.com",
+     "createDate": "2022-08-26",
+     "expiryDate": "2023-08-26",
+     "lastSeen": "2023-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trencmicro.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-macro.net",
+     "createDate": "2020-12-18",
+     "expiryDate": "2022-12-18",
+     "lastSeen": "2023-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.ai",
+     "createDate": "2023-09-06",
+     "expiryDate": "2027-09-06",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.co.uk",
+     "createDate": "2018-03-10",
+     "expiryDate": "2024-03-10",
+     "lastSeen": "2024-04-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "trend-micro.com",
+     "createDate": "2003-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.de",
+     "createDate": "2002-06-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.deals",
+     "createDate": "2018-06-29",
+     "expiryDate": "2025-06-29",
+     "lastSeen": "2025-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.eu",
+     "createDate": "2006-06-03",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.ga",
+     "lastSeen": "2020-03-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "trend-micro.in",
+     "createDate": "2011-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.info",
+     "createDate": "2004-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.ml",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trend-micro.net",
+     "createDate": "2004-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.nl",
+     "createDate": "2023-05-25",
+     "lastSeen": "2024-05-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "trend-micro.online",
+     "createDate": "2025-05-31",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.org",
+     "createDate": "2004-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.ru",
+     "createDate": "2018-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.site",
+     "createDate": "2024-10-03",
+     "expiryDate": "2025-10-03",
+     "lastSeen": "2025-11-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "trend-micro.support",
+     "createDate": "2022-04-04",
+     "expiryDate": "2023-04-04",
+     "lastSeen": "2023-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.tk",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.uk",
+     "createDate": "2022-03-28",
+     "expiryDate": "2023-03-28",
+     "lastSeen": "2022-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend-micro.us",
+     "createDate": "2026-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trend5micro.com",
+     "createDate": "2023-02-13",
+     "expiryDate": "2024-02-13",
+     "lastSeen": "2023-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendcmicro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trenddmicro.com",
+     "createDate": "2025-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendeicro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendemicro.com",
+     "createDate": "2020-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendicro.com",
+     "createDate": "2012-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendiicro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendimcro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendimicro.com",
+     "createDate": "2019-12-17",
+     "expiryDate": "2027-12-17",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendjicro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendkicro.com",
+     "createDate": "2014-08-08",
+     "expiryDate": "2015-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendlicro.com",
+     "createDate": "2023-03-01",
+     "expiryDate": "2024-03-01",
+     "lastSeen": "2023-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendlmicro.com",
+     "createDate": "2024-02-09",
+     "expiryDate": "2025-02-09",
+     "lastSeen": "2024-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendm1cro.com",
+     "createDate": "2020-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmacro.com",
+     "createDate": "2001-10-05",
+     "expiryDate": "2029-10-05",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmacro.energy",
+     "createDate": "2015-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmacro.info",
+     "createDate": "2014-04-08",
+     "expiryDate": "2015-04-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmacro.net",
+     "createDate": "2020-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmacro.online",
+     "createDate": "2023-09-06",
+     "expiryDate": "2024-09-06",
+     "lastSeen": "2024-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmaicro.com",
+     "createDate": "2021-12-17",
+     "expiryDate": "2022-12-17",
+     "lastSeen": "2021-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmciro.com",
+     "createDate": "2025-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmcro.com",
+     "createDate": "2012-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmcro.shop",
+     "createDate": "2022-08-24",
+     "expiryDate": "2023-08-24",
+     "lastSeen": "2023-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmecro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmhcro.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2023-01-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmi-cro.com",
+     "createDate": "2023-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmiaro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmibro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmiccro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmiceo.com",
+     "createDate": "2025-07-02",
+     "expiryDate": "2026-07-02",
+     "lastSeen": "2026-08-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicero.com",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2023-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicfo.com",
+     "createDate": "2022-01-20",
+     "expiryDate": "2024-01-20",
+     "lastSeen": "2024-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicfro.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicgro.tk",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmico.com",
+     "createDate": "2002-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2025-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmico.de",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmico.support",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicor.com",
+     "createDate": "2003-07-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicor.de",
+     "createDate": "2008-04-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicoro.com",
+     "createDate": "2021-06-07",
+     "expiryDate": "2024-06-07",
+     "lastSeen": "2024-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicpo.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicr.com",
+     "createDate": "2005-10-28",
+     "expiryDate": "2029-10-28",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicr.online",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicr.xyz",
+     "createDate": "2025-01-14",
+     "expiryDate": "2026-01-14",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 444,
+   "currentPage": 2,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidHJlbmRtaWNyby5nYXJkZW4iLCJjdXJyZW50UGFnZSI6Mn0=",
+   "domains": [
+    {
+     "domainName": "trendmicr0.com",
+     "createDate": "2021-06-27",
+     "expiryDate": "2026-06-27",
+     "lastSeen": "2026-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicr9.com",
+     "createDate": "2022-02-08",
+     "expiryDate": "2023-02-08",
+     "lastSeen": "2022-02-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicra.com",
+     "createDate": "2021-06-07",
+     "expiryDate": "2024-06-07",
+     "lastSeen": "2024-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrco.com",
+     "createDate": "2005-09-24",
+     "expiryDate": "2014-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrdo.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicre.com",
+     "createDate": "2023-06-19",
+     "expiryDate": "2024-06-19",
+     "lastSeen": "2024-08-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicreo.com",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2023-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrfo.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrg.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicri.com",
+     "createDate": "2025-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrio.com",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrk.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrl.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrm.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrn.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.adult",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ae",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.africa",
+     "createDate": "2023-06-23",
+     "expiryDate": "2024-06-23",
+     "lastSeen": "2024-07-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.ag",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ai",
+     "createDate": "2023-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.amsterdam",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ar",
+     "createDate": "2019-11-07",
+     "expiryDate": "2024-11-07",
+     "lastSeen": "2024-12-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.archi",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.asia",
+     "createDate": "2008-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.at",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.au",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.autos",
+     "createDate": "2026-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.az",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.bar",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-02-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.bayern",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.be",
+     "createDate": "2001-01-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.beer",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.best",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.bet",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.bio",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.biz",
+     "createDate": "2001-11-17",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.black",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.blog",
+     "createDate": "2016-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.blue",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.boats",
+     "createDate": "2026-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.boston",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.by",
+     "createDate": "2005-02-08",
+     "expiryDate": "2027-03-28",
+     "lastSeen": "2026-02-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.bz",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ca",
+     "createDate": "2005-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.casa",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cc",
+     "createDate": "2009-12-11",
+     "expiryDate": "2027-12-11",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ceo",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cf",
+     "lastSeen": "2023-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ch",
+     "createDate": "1999-10-15",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cloud",
+     "createDate": "2016-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cm",
+     "createDate": "2019-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cn",
+     "createDate": "2003-03-17",
+     "expiryDate": "2031-03-17",
+     "lastSeen": "2026-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cn.com",
+     "createDate": "2025-08-27",
+     "expiryDate": "2026-08-27",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co",
+     "createDate": "2010-07-20",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.id",
+     "createDate": "2010-02-25",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.il",
+     "createDate": "2020-12-16",
+     "expiryDate": "2024-12-16",
+     "lastSeen": "2025-02-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.co.in",
+     "createDate": "2003-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.jp",
+     "createDate": "1996-04-15",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.kr",
+     "createDate": "1997-06-14",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.nz",
+     "createDate": "1997-04-17",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.th",
+     "createDate": "2021-07-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.uk",
+     "createDate": "1999-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.co.za",
+     "createDate": "2025-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.college",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com",
+     "createDate": "1995-04-19",
+     "expiryDate": "2030-04-21",
+     "lastSeen": "2026-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.ar",
+     "createDate": "2014-02-08",
+     "expiryDate": "2024-12-08",
+     "lastSeen": "2024-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.com.au",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.br",
+     "createDate": "1996-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.cn",
+     "createDate": "2001-03-08",
+     "expiryDate": "2031-03-08",
+     "lastSeen": "2026-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.co",
+     "createDate": "2015-10-05",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.hk",
+     "createDate": "1997-11-10",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.mx",
+     "createDate": "2015-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.my",
+     "createDate": "2003-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.pa",
+     "lastSeen": "2025-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.ph",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.pl",
+     "createDate": "2006-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.ru",
+     "createDate": "2003-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.sa",
+     "lastSeen": "2025-01-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.com.sg",
+     "createDate": "2004-11-19",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.tr",
+     "createDate": "2008-11-05",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.tw",
+     "createDate": "1999-02-03",
+     "expiryDate": "2028-03-12",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.com.ua",
+     "createDate": "2021-07-12",
+     "expiryDate": "2028-07-12",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.country",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cymru",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.cz",
+     "createDate": "2003-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.design",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.dev",
+     "createDate": "2019-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.dk",
+     "createDate": "1998-11-09",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.es",
+     "lastSeen": "2026-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.eu",
+     "createDate": "2006-06-03",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fans",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fashion",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fi",
+     "createDate": "2010-10-21",
+     "expiryDate": "2027-10-21",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fishing",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fit",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fm",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fr",
+     "createDate": "1997-03-31",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.fun",
+     "createDate": "2018-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.garden",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 444,
+   "currentPage": 3,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidHJlbmRtaWNyby50bSIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "trendmicro.gq",
+     "lastSeen": "2023-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.gr",
+     "createDate": "2018-09-10",
+     "expiryDate": "2026-08-10",
+     "lastSeen": "2026-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.green",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.help",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.hk",
+     "createDate": "2008-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.homes",
+     "createDate": "2019-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.horse",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.host",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.hu",
+     "createDate": "2026-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.id",
+     "createDate": "2023-02-13",
+     "expiryDate": "2026-02-13",
+     "lastSeen": "2026-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.ie",
+     "createDate": "2003-03-19",
+     "expiryDate": "2027-03-19",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.in",
+     "createDate": "2014-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.in.ua",
+     "createDate": "2021-08-06",
+     "expiryDate": "2028-08-06",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.inc",
+     "createDate": "2020-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.info",
+     "createDate": "2001-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ink",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.io",
+     "createDate": "2017-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ir",
+     "lastSeen": "2023-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ist",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.it",
+     "createDate": "1996-09-27",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.jobs",
+     "createDate": "2007-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.jp",
+     "createDate": "2001-03-26",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.kg",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.kim",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.kiwi",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.kr",
+     "createDate": "2009-12-17",
+     "expiryDate": "2027-12-17",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.kz",
+     "createDate": "2019-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.la",
+     "createDate": "2015-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lat",
+     "createDate": "2026-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.li",
+     "createDate": "2001-04-18",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.link",
+     "createDate": "2016-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lk",
+     "expiryDate": "2031-02-22",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lol",
+     "createDate": "2024-12-07",
+     "expiryDate": "2025-12-07",
+     "lastSeen": "2026-01-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.london",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.love",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lt",
+     "createDate": "2024-10-24",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ltda",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lu",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.lv",
+     "lastSeen": "2025-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ma",
+     "createDate": "2005-09-12",
+     "expiryDate": "2026-09-12",
+     "lastSeen": "2026-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.md",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.me",
+     "createDate": "2009-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.menu",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ml",
+     "lastSeen": "2023-08-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.mn",
+     "createDate": "2018-02-20",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.mobi",
+     "createDate": "2006-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.mom",
+     "createDate": "2026-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.mx",
+     "createDate": "2009-09-01",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.my",
+     "createDate": "2024-11-04",
+     "expiryDate": "2025-11-04",
+     "lastSeen": "2026-01-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.nagoya",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.name",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.net",
+     "createDate": "1998-04-22",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-01-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.net.au",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.net.cn",
+     "createDate": "2019-03-25",
+     "expiryDate": "2021-03-25",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.net.vn",
+     "createDate": "2011-09-28",
+     "expiryDate": "2027-09-28",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.news",
+     "createDate": "2016-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.nl",
+     "createDate": "1999-09-21",
+     "lastSeen": "2025-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.no",
+     "createDate": "2012-10-08",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.nz",
+     "createDate": "2023-02-15",
+     "lastSeen": "2024-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.okinawa",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.one",
+     "createDate": "2026-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.online",
+     "createDate": "2016-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.org",
+     "createDate": "1998-04-22",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2025-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.org.cn",
+     "createDate": "2024-10-31",
+     "expiryDate": "2026-10-31",
+     "lastSeen": "2025-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.org.tw",
+     "createDate": "2015-07-01",
+     "expiryDate": "2025-07-08",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.paris",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.pet",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ph",
+     "createDate": "2009-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.pl",
+     "createDate": "2007-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.poker",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.porn",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.press",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.pro",
+     "createDate": "2021-05-16",
+     "expiryDate": "2022-05-16",
+     "lastSeen": "2022-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.promo",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.pt",
+     "createDate": "2010-01-25",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.pw",
+     "createDate": "2022-05-12",
+     "expiryDate": "2024-05-12",
+     "lastSeen": "2024-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.red",
+     "createDate": "2018-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.rest",
+     "createDate": "2026-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.reviews",
+     "createDate": "2014-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ro",
+     "createDate": "2000-09-07",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.ru",
+     "createDate": "2026-07-28",
+     "expiryDate": "2027-07-28",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sa",
+     "lastSeen": "2023-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.se",
+     "createDate": "2002-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.security",
+     "createDate": "2015-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sex",
+     "createDate": "2015-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sg",
+     "createDate": "2008-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-06-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.shop",
+     "createDate": "2016-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.si",
+     "createDate": "2005-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.site",
+     "createDate": "2015-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sk",
+     "createDate": "2004-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.space",
+     "createDate": "2026-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sr",
+     "createDate": "2011-06-03",
+     "expiryDate": "2023-06-02",
+     "lastSeen": "2026-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.store",
+     "createDate": "2016-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.sucks",
+     "createDate": "2015-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.taipei",
+     "createDate": "2022-12-26",
+     "expiryDate": "2023-12-26",
+     "lastSeen": "2024-02-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tech",
+     "createDate": "2020-05-01",
+     "expiryDate": "2030-05-01",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tel",
+     "createDate": "2009-01-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tj",
+     "createDate": "2018-05-29",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tk",
+     "lastSeen": "2023-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tm",
+     "createDate": "2007-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 444,
+   "currentPage": 4,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidHJlbmRvaWNyby5jb20iLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "trendmicro.tokyo",
+     "createDate": "2014-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.top",
+     "createDate": "2025-08-07",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2026-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.tr",
+     "createDate": "2024-08-27",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tv",
+     "createDate": "2007-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.tw",
+     "createDate": "2008-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.uk",
+     "createDate": "2019-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.uk.com",
+     "createDate": "2025-04-23",
+     "expiryDate": "2026-04-23",
+     "lastSeen": "2026-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.uno",
+     "createDate": "2022-06-26",
+     "expiryDate": "2023-06-26",
+     "lastSeen": "2023-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.us",
+     "createDate": "2016-08-16",
+     "expiryDate": "2027-08-15",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.us.com",
+     "createDate": "2025-09-13",
+     "expiryDate": "2027-09-13",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.us.kg",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro.uz",
+     "createDate": "2018-02-21",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.vip",
+     "createDate": "2016-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.vn",
+     "createDate": "2025-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.website",
+     "createDate": "2016-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.win",
+     "createDate": "2016-06-03",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.work",
+     "createDate": "2025-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.xin",
+     "createDate": "2016-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.xn--tckwe",
+     "createDate": "2016-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.xxx",
+     "createDate": "2011-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.xyz",
+     "createDate": "2024-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicro.zip",
+     "createDate": "2023-05-17",
+     "expiryDate": "2024-05-17",
+     "lastSeen": "2024-05-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicro1.com",
+     "createDate": "2024-03-27",
+     "expiryDate": "2025-03-27",
+     "lastSeen": "2024-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicroa.com",
+     "createDate": "2022-08-26",
+     "expiryDate": "2025-08-26",
+     "lastSeen": "2025-09-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrob.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicroc.com",
+     "createDate": "2023-10-05",
+     "expiryDate": "2024-10-05",
+     "lastSeen": "2023-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrod.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicroe.com",
+     "createDate": "2010-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrof.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicroh.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicroi.com",
+     "createDate": "2006-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicroj.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrol.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrom.com",
+     "createDate": "2020-05-22",
+     "expiryDate": "2021-05-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicron.com",
+     "createDate": "2005-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicron.org",
+     "createDate": "2013-04-07",
+     "expiryDate": "2015-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicroo.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicroo.shop",
+     "createDate": "2022-11-14",
+     "expiryDate": "2022-11-14",
+     "lastSeen": "2023-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrop.com",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicroq.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicror.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicros.com",
+     "createDate": "2002-07-26",
+     "expiryDate": "2030-07-26",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicros.fit",
+     "createDate": "2026-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicros.info",
+     "createDate": "2026-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicros.net",
+     "createDate": "2012-04-07",
+     "expiryDate": "2015-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrot.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrou.com",
+     "createDate": "2006-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrov.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrow.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2024-12-30",
+     "lastSeen": "2025-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrox.com",
+     "createDate": "2025-05-20",
+     "expiryDate": "2026-05-20",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicroz.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrp.com",
+     "createDate": "2025-07-02",
+     "expiryDate": "2026-07-02",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrpo.com",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrro.com",
+     "createDate": "2026-01-25",
+     "expiryDate": "2027-01-25",
+     "lastSeen": "2026-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmicrro.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicrto.com",
+     "createDate": "2023-07-03",
+     "expiryDate": "2024-07-03",
+     "lastSeen": "2023-07-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicru.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicto.com",
+     "createDate": "2010-09-27",
+     "expiryDate": "2027-09-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmictro.com",
+     "createDate": "2022-10-13",
+     "expiryDate": "2024-10-13",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicvo.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmicxro.com",
+     "createDate": "2017-03-10",
+     "expiryDate": "2018-03-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmidcro.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2021-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmidro.com",
+     "createDate": "2020-05-18",
+     "expiryDate": "2021-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmiero.com",
+     "createDate": "2023-12-19",
+     "expiryDate": "2024-12-19",
+     "lastSeen": "2025-01-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmifro.com",
+     "createDate": "2022-01-20",
+     "expiryDate": "2023-01-20",
+     "lastSeen": "2023-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmigro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmiicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmikro.com",
+     "createDate": "2025-05-24",
+     "expiryDate": "2026-05-24",
+     "lastSeen": "2026-08-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmikro.se",
+     "createDate": "2013-06-06",
+     "expiryDate": "2020-06-06",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmilcro.com",
+     "createDate": "2024-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmimcro.com",
+     "createDate": "2022-03-04",
+     "expiryDate": "2023-03-04",
+     "lastSeen": "2023-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmioro.com",
+     "createDate": "2021-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirco.com",
+     "createDate": "2002-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirco.de",
+     "createDate": "2010-01-16",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirco.info",
+     "createDate": "2024-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirco.life",
+     "createDate": "2023-01-26",
+     "expiryDate": "2024-01-26",
+     "lastSeen": "2024-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirco.support",
+     "createDate": "2021-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmircro.com",
+     "createDate": "2004-03-05",
+     "expiryDate": "2030-03-05",
+     "lastSeen": "2026-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmiro.com",
+     "createDate": "2003-07-01",
+     "expiryDate": "2014-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmirro.com",
+     "createDate": "2017-05-20",
+     "expiryDate": "2018-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmisro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmiucro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmivro.com",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmixro.com",
+     "createDate": "2026-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmjcro.com",
+     "createDate": "2022-11-02",
+     "expiryDate": "2023-11-02",
+     "lastSeen": "2023-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmlcro.com",
+     "createDate": "2021-06-27",
+     "expiryDate": "2026-06-27",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmlcro.org",
+     "createDate": "2024-03-07",
+     "expiryDate": "2025-03-07",
+     "lastSeen": "2025-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmlicro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmmcro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmmicro.com",
+     "createDate": "2019-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmnicro.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmnicro.qzz.io",
+     "createDate": "2025-08-13",
+     "expiryDate": "2026-08-13",
+     "lastSeen": "2025-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmocro.com",
+     "createDate": "2019-05-15",
+     "expiryDate": "2026-05-15",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmoicro.com",
+     "createDate": "2023-10-04",
+     "expiryDate": "2024-10-04",
+     "lastSeen": "2024-11-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendmricro.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-03-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmucro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendmycro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendnicro.com",
+     "createDate": "2018-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendnmicro.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendoicro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 444,
+   "currentPage": 5,
+   "totalPages": 5,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "trendomicro.com",
+     "createDate": "2005-11-09",
+     "expiryDate": "2029-11-09",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendpicro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendricro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendrmicro.com",
+     "createDate": "2023-08-17",
+     "expiryDate": "2024-08-17",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendsmicro.ca",
+     "createDate": "2024-10-14",
+     "expiryDate": "2025-10-14",
+     "lastSeen": "2025-12-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendsmicro.com",
+     "createDate": "2005-09-29",
+     "expiryDate": "2027-09-29",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendsmicro.net",
+     "createDate": "2019-02-07",
+     "expiryDate": "2020-02-07",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendsmicro.online",
+     "createDate": "2023-09-30",
+     "expiryDate": "2024-09-30",
+     "lastSeen": "2023-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "trendsmicro.org",
+     "createDate": "2025-05-21",
+     "expiryDate": "2026-05-21",
+     "lastSeen": "2026-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendsmicro.xyz",
+     "createDate": "2021-10-13",
+     "expiryDate": "2022-10-13",
+     "lastSeen": "2022-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendxmicro.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2021-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendymicro.com",
+     "createDate": "2022-01-20",
+     "expiryDate": "2023-01-20",
+     "lastSeen": "2023-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "trendymicro.xyz",
+     "createDate": "2026-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenedmicro.com",
+     "createDate": "2021-07-20",
+     "expiryDate": "2022-07-20",
+     "lastSeen": "2021-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenemicro.com",
+     "createDate": "2005-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenfmicro.com",
+     "createDate": "2024-10-16",
+     "expiryDate": "2026-10-16",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenmdicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenmicro.com",
+     "createDate": "2002-10-11",
+     "expiryDate": "2019-10-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenmicro.de",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenndmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trenrmicro.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2023-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "trensdmicro.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2023-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "trensmicro.com",
+     "createDate": "2010-09-27",
+     "expiryDate": "2026-09-27",
+     "lastSeen": "2025-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trentmicro.com",
+     "createDate": "2012-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "trerdmicro.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "trerndmicro.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "tresndmicro.com",
+     "createDate": "2024-03-01",
+     "expiryDate": "2025-03-01",
+     "lastSeen": "2024-03-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "treudmicro.com",
+     "createDate": "2022-10-24",
+     "expiryDate": "2024-10-24",
+     "lastSeen": "2024-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "trewndmicro.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2023-12-30",
+     "lastSeen": "2024-03-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "trfendmicro.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2022-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "triendmicro.com",
+     "createDate": "2021-07-20",
+     "expiryDate": "2022-07-20",
+     "lastSeen": "2021-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "trindmicro.com",
+     "createDate": "2004-01-19",
+     "expiryDate": "2028-01-19",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "trndmicro.club",
+     "createDate": "2020-10-28",
+     "expiryDate": "2021-10-28",
+     "lastSeen": "2021-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "trndmicro.com",
+     "createDate": "2012-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "trndmicro.de",
+     "lastSeen": "2024-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trnedmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trnendmicro.com",
+     "createDate": "2021-12-30",
+     "expiryDate": "2022-12-30",
+     "lastSeen": "2023-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "trrendmicro.com",
+     "createDate": "2015-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "trrndmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "trtendmicro.com",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-16",
+     "lastSeen": "2022-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "trwndmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "ttendmicro.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "ttrendmicro.com",
+     "createDate": "2014-08-08",
+     "expiryDate": "2015-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "tyrendmicro.com",
+     "createDate": "2019-08-11",
+     "expiryDate": "2021-08-11",
+     "lastSeen": "2019-08-12",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

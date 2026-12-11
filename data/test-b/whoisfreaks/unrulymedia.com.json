@@ -1,0 +1,326 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 46,
+   "currentPage": 1,
+   "totalPages": 1,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "unburymedia.com",
+     "createDate": "2019-05-02",
+     "expiryDate": "2021-05-02",
+     "lastSeen": "2021-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "unbusymedia.com",
+     "createDate": "2017-08-05",
+     "expiryDate": "2018-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "unholymedia.com",
+     "createDate": "2021-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "uniflymedia.com",
+     "createDate": "2024-01-18",
+     "expiryDate": "2025-01-18",
+     "lastSeen": "2025-03-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "uniflymedia.in",
+     "createDate": "2024-01-23",
+     "expiryDate": "2025-01-23",
+     "lastSeen": "2025-01-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "uniflymedia.shop",
+     "createDate": "2026-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrldmedia.co.uk",
+     "createDate": "2025-04-23",
+     "expiryDate": "2026-04-23",
+     "lastSeen": "2026-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "unrlmedia.com",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrollmedia.com",
+     "createDate": "2026-05-12",
+     "expiryDate": "2027-05-12",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrollmedia.nl",
+     "createDate": "2023-01-06",
+     "expiryDate": "2025-03-17",
+     "lastSeen": "2025-02-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "unroolymedia.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "unruhlymedia.com",
+     "createDate": "2012-11-28",
+     "expiryDate": "2014-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "unruhmedia.com",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "unruledmedia.com",
+     "createDate": "2021-07-08",
+     "expiryDate": "2023-07-08",
+     "lastSeen": "2021-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulesmedia.com",
+     "createDate": "2026-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrullymedia.com",
+     "createDate": "2021-05-20",
+     "expiryDate": "2022-05-20",
+     "lastSeen": "2022-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "unruly-media.com",
+     "createDate": "2024-01-24",
+     "expiryDate": "2026-01-24",
+     "lastSeen": "2026-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "unrulyamedia.com",
+     "createDate": "2020-11-02",
+     "expiryDate": "2021-11-02",
+     "lastSeen": "2020-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.biz",
+     "createDate": "2014-08-14",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.ca",
+     "createDate": "2025-07-14",
+     "expiryDate": "2027-07-14",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.cn",
+     "createDate": "2024-09-11",
+     "expiryDate": "2025-09-11",
+     "lastSeen": "2025-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.co",
+     "createDate": "2014-08-14",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.co.uk",
+     "createDate": "2008-04-10",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.com",
+     "createDate": "2006-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.com.br",
+     "createDate": "2015-07-08",
+     "expiryDate": "2020-09-08",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "unrulymedia.cz",
+     "createDate": "2009-09-08",
+     "expiryDate": "2020-09-08",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.de",
+     "createDate": "2009-09-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.fr",
+     "createDate": "2009-09-01",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.holdings",
+     "createDate": "2014-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.in",
+     "createDate": "2009-09-08",
+     "expiryDate": "2027-09-08",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.it",
+     "createDate": "2009-09-03",
+     "expiryDate": "2027-08-22",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.marketing",
+     "createDate": "2014-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.net",
+     "createDate": "2009-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.nl",
+     "createDate": "2009-09-08",
+     "lastSeen": "2026-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.online",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.org",
+     "createDate": "2009-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.pl",
+     "createDate": "2009-09-08",
+     "expiryDate": "2020-09-08",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.se",
+     "createDate": "2011-08-03",
+     "expiryDate": "2020-08-03",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "unrulymedia.store",
+     "createDate": "2023-10-24",
+     "expiryDate": "2024-10-24",
+     "lastSeen": "2024-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedia.us",
+     "createDate": "2012-01-18",
+     "expiryDate": "2015-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "unrulymedia.xyz",
+     "createDate": "2026-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymediaco.co.za",
+     "createDate": "2025-05-20",
+     "expiryDate": "2026-05-20",
+     "lastSeen": "2026-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymedlia.com",
+     "createDate": "2017-03-13",
+     "expiryDate": "2018-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "unrulymeta.com",
+     "createDate": "2021-12-07",
+     "expiryDate": "2024-12-07",
+     "lastSeen": "2025-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "unutymedia.de",
+     "createDate": "2023-04-24",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "urlymedia.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2026-05-28",
+     "lastSeen": "2026-07-10",
+     "isDropped": true
+    }
+   ]
+  }
+ }
+]

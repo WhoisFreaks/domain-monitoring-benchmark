@@ -1,0 +1,3389 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 490,
+   "currentPage": 1,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGlnaXRhbGVvY2Vhbi5jb20iLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "ddigitalocean.com",
+     "createDate": "2022-11-21",
+     "expiryDate": "2023-11-21",
+     "lastSeen": "2022-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "degetalocean.com",
+     "createDate": "2021-10-28",
+     "expiryDate": "2024-10-28",
+     "lastSeen": "2024-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "degitalocean.com",
+     "createDate": "2025-06-08",
+     "expiryDate": "2026-06-08",
+     "lastSeen": "2026-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "dgiitalocean.com",
+     "createDate": "2022-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "dgitalocean.com",
+     "createDate": "2026-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "dibitalocean.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-10-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "dicitalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "didgitalocean.com",
+     "createDate": "2022-09-23",
+     "expiryDate": "2023-09-23",
+     "lastSeen": "2023-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "diditalocean.com",
+     "createDate": "2024-08-05",
+     "expiryDate": "2025-08-05",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "difitalocean.com",
+     "createDate": "2024-09-09",
+     "expiryDate": "2025-09-09",
+     "lastSeen": "2024-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digatalocean.com",
+     "createDate": "2018-08-05",
+     "expiryDate": "2019-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digetalocean.com",
+     "createDate": "2025-06-12",
+     "expiryDate": "2026-06-12",
+     "lastSeen": "2026-07-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "digfitalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "diggitalocean.com",
+     "createDate": "2022-11-21",
+     "expiryDate": "2023-11-21",
+     "lastSeen": "2022-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "dightalocean.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digi1talocean.com",
+     "createDate": "2022-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2022-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digialocean.com",
+     "createDate": "2013-12-15",
+     "expiryDate": "2027-12-15",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "digiatlocean.com",
+     "createDate": "2022-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digidalocean.com",
+     "createDate": "2022-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2022-01-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digifalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digigalocean.com",
+     "createDate": "2023-12-18",
+     "expiryDate": "2024-12-18",
+     "lastSeen": "2025-02-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digigtalocean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digiitalocean.com",
+     "createDate": "2024-06-25",
+     "expiryDate": "2025-06-25",
+     "lastSeen": "2024-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "digilalocean.com",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digilatocean.com",
+     "createDate": "2021-09-14",
+     "expiryDate": "2022-09-14",
+     "lastSeen": "2021-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "diginalocean.com",
+     "createDate": "2025-03-11",
+     "expiryDate": "2026-03-11",
+     "lastSeen": "2025-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digipalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digiralocean.com",
+     "createDate": "2019-03-13",
+     "expiryDate": "2026-03-13",
+     "lastSeen": "2026-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digita1ocean.com",
+     "createDate": "2019-11-18",
+     "expiryDate": "2020-11-18",
+     "lastSeen": "2019-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaalocean.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitadsocean.store",
+     "createDate": "2024-01-29",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2025-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaiocean.com",
+     "createDate": "2020-02-29",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaiocean.site",
+     "createDate": "2022-01-28",
+     "expiryDate": "2023-01-28",
+     "lastSeen": "2023-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitakocean.com",
+     "createDate": "2019-12-12",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-bean.co.uk",
+     "createDate": "2026-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-bean.com",
+     "createDate": "2024-11-27",
+     "expiryDate": "2025-11-27",
+     "lastSeen": "2024-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-bean.nl",
+     "createDate": "2024-08-06",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-bean.org",
+     "createDate": "2025-01-09",
+     "expiryDate": "2026-01-09",
+     "lastSeen": "2026-02-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-clan.com",
+     "createDate": "2021-01-17",
+     "expiryDate": "2025-01-17",
+     "lastSeen": "2024-02-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-clean.com",
+     "createDate": "2022-02-01",
+     "expiryDate": "2023-02-01",
+     "lastSeen": "2022-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-clean.de",
+     "lastSeen": "2024-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-lean.com",
+     "createDate": "2015-08-12",
+     "expiryDate": "2026-08-12",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-lean.fun",
+     "createDate": "2023-11-29",
+     "expiryDate": "2024-11-29",
+     "lastSeen": "2025-01-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-lean.org",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-lean.pl",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-lean.solutions",
+     "createDate": "2022-01-21",
+     "expiryDate": "2023-01-21",
+     "lastSeen": "2023-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.biz",
+     "createDate": "2017-05-03",
+     "expiryDate": "2020-05-02",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.biz.id",
+     "createDate": "2025-02-23",
+     "expiryDate": "2026-02-23",
+     "lastSeen": "2026-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.cfd",
+     "createDate": "2025-04-26",
+     "expiryDate": "2026-04-26",
+     "lastSeen": "2026-06-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.cloud",
+     "createDate": "2025-07-02",
+     "expiryDate": "2026-07-02",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.co.uk",
+     "createDate": "2023-11-18",
+     "expiryDate": "2024-11-18",
+     "lastSeen": "2024-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.com",
+     "createDate": "2023-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.eu",
+     "createDate": "2024-06-29",
+     "lastSeen": "2024-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.fr",
+     "createDate": "2019-02-12",
+     "expiryDate": "2021-02-12",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.ga",
+     "lastSeen": "2023-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.in",
+     "createDate": "2021-03-26",
+     "expiryDate": "2031-03-26",
+     "lastSeen": "2025-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.ir",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.it",
+     "createDate": "2017-04-26",
+     "expiryDate": "2027-04-26",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.my.id",
+     "createDate": "2026-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.net",
+     "createDate": "2010-06-19",
+     "expiryDate": "2030-06-19",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.net.ru",
+     "createDate": "2025-03-11",
+     "expiryDate": "2026-04-11",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.one",
+     "createDate": "2022-11-06",
+     "expiryDate": "2023-11-06",
+     "lastSeen": "2024-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.online",
+     "createDate": "2022-11-08",
+     "expiryDate": "2023-11-08",
+     "lastSeen": "2023-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.org",
+     "createDate": "2023-07-10",
+     "expiryDate": "2026-07-10",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.ovh",
+     "createDate": "2025-03-08",
+     "expiryDate": "2028-03-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.ru",
+     "createDate": "2018-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.science",
+     "createDate": "2015-03-26",
+     "expiryDate": "2029-03-25",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.shop",
+     "createDate": "2023-04-24",
+     "expiryDate": "2025-04-24",
+     "lastSeen": "2024-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.site",
+     "createDate": "2023-06-04",
+     "expiryDate": "2024-06-04",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.srl",
+     "createDate": "2017-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.tech",
+     "createDate": "2023-09-01",
+     "expiryDate": "2025-09-01",
+     "lastSeen": "2025-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.uk",
+     "createDate": "2023-11-18",
+     "expiryDate": "2024-11-18",
+     "lastSeen": "2024-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-ocean.us",
+     "createDate": "2014-11-12",
+     "expiryDate": "2015-11-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.uz",
+     "createDate": "2025-04-24",
+     "expiryDate": "2026-04-28",
+     "lastSeen": "2026-05-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-ocean.xyz",
+     "createDate": "2026-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-oceann.site",
+     "createDate": "2024-04-19",
+     "expiryDate": "2025-04-19",
+     "lastSeen": "2025-06-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digital-oceans.com",
+     "createDate": "2021-11-05",
+     "expiryDate": "2026-11-05",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital-oceans.net",
+     "createDate": "2013-02-26",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital0cean.com",
+     "createDate": "2025-12-11",
+     "expiryDate": "2027-12-11",
+     "lastSeen": "2025-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital0cean.de",
+     "createDate": "2021-10-06",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital0cean.digital",
+     "createDate": "2025-04-22",
+     "expiryDate": "2026-04-22",
+     "lastSeen": "2026-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digital4ocean.com",
+     "createDate": "2019-08-28",
+     "expiryDate": "2020-08-28",
+     "lastSeen": "2019-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalacean.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2023-01-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalaocean.com",
+     "createDate": "2021-10-13",
+     "expiryDate": "2022-10-13",
+     "lastSeen": "2022-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalasean.com",
+     "createDate": "2021-09-05",
+     "expiryDate": "2026-09-05",
+     "lastSeen": "2025-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalasean.org",
+     "createDate": "2026-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalasean.tech",
+     "createDate": "2023-02-28",
+     "expiryDate": "2024-02-28",
+     "lastSeen": "2023-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalccean.com",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2025-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalcean.com",
+     "createDate": "2026-03-28",
+     "expiryDate": "2028-03-28",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalcean.net",
+     "createDate": "2017-05-17",
+     "expiryDate": "2018-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalclean.nl",
+     "createDate": "2008-08-01",
+     "lastSeen": "2026-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalclean.se",
+     "createDate": "2022-07-02",
+     "expiryDate": "2023-07-02",
+     "lastSeen": "2023-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalcocean.com",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2025-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalcocean.dpdns.org",
+     "createDate": "2025-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalcoean.com",
+     "createDate": "2022-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalcoran.com",
+     "createDate": "2005-11-17",
+     "expiryDate": "2022-11-17",
+     "lastSeen": "2022-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaldecan.com",
+     "createDate": "2018-08-09",
+     "expiryDate": "2019-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalecean.com",
+     "createDate": "2024-03-11",
+     "expiryDate": "2025-03-11",
+     "lastSeen": "2024-03-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaleocean.com",
+     "createDate": "2025-06-08",
+     "expiryDate": "2026-06-08",
+     "lastSeen": "2026-07-22",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 490,
+   "currentPage": 2,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGlnaXRhbG9jZWFuLmZpbmFuY2UiLCJjdXJyZW50UGFnZSI6Mn0=",
+   "domains": [
+    {
+     "domainName": "digitalgcean.com",
+     "createDate": "2024-08-16",
+     "expiryDate": "2025-08-16",
+     "lastSeen": "2025-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalicean.com",
+     "createDate": "2019-09-21",
+     "expiryDate": "2026-09-21",
+     "lastSeen": "2026-12-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaliocean.com",
+     "createDate": "2022-11-02",
+     "expiryDate": "2023-11-02",
+     "lastSeen": "2024-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalkcean.com",
+     "createDate": "2024-08-16",
+     "expiryDate": "2025-08-16",
+     "lastSeen": "2025-11-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalkocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitallcean.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitallocean.com",
+     "createDate": "2016-03-10",
+     "expiryDate": "2027-03-10",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitallocean.net",
+     "createDate": "2019-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalmcean.com",
+     "createDate": "2024-08-16",
+     "expiryDate": "2025-08-16",
+     "lastSeen": "2025-09-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalmocean.com",
+     "createDate": "2024-12-23",
+     "expiryDate": "2025-12-23",
+     "lastSeen": "2024-12-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalmocean.net",
+     "createDate": "2010-01-29",
+     "expiryDate": "2015-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloacean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocaean.com",
+     "createDate": "2023-05-15",
+     "expiryDate": "2024-05-15",
+     "lastSeen": "2023-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocaen.com",
+     "createDate": "2025-06-08",
+     "expiryDate": "2026-06-08",
+     "lastSeen": "2026-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocan.co",
+     "createDate": "2023-03-25",
+     "expiryDate": "2024-03-25",
+     "lastSeen": "2024-05-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocan.com",
+     "createDate": "2025-11-05",
+     "expiryDate": "2026-11-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloccean.app",
+     "createDate": "2025-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloccean.com",
+     "createDate": "2024-06-25",
+     "expiryDate": "2025-06-25",
+     "lastSeen": "2024-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocea.com",
+     "createDate": "2016-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2025-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceaan.co",
+     "createDate": "2023-08-28",
+     "expiryDate": "2024-08-28",
+     "lastSeen": "2024-09-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceaan.com",
+     "createDate": "2023-07-22",
+     "expiryDate": "2024-07-22",
+     "lastSeen": "2024-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceab.com",
+     "createDate": "2025-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceacn.com",
+     "createDate": "2023-08-10",
+     "expiryDate": "2024-08-10",
+     "lastSeen": "2024-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceaen.com",
+     "createDate": "2022-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceah.com",
+     "createDate": "2021-05-08",
+     "expiryDate": "2022-05-08",
+     "lastSeen": "2022-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceal.com",
+     "createDate": "2023-01-07",
+     "expiryDate": "2024-01-07",
+     "lastSeen": "2024-02-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceam.com",
+     "createDate": "2026-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ae",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.agency",
+     "createDate": "2022-10-21",
+     "expiryDate": "2023-10-21",
+     "lastSeen": "2024-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ai",
+     "createDate": "2021-04-05",
+     "expiryDate": "2029-04-05",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.app",
+     "createDate": "2025-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.aquila.it",
+     "lastSeen": "2025-11-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ar",
+     "createDate": "2022-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.asia",
+     "createDate": "2024-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.at",
+     "lastSeen": "2026-08-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.au",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.bio",
+     "createDate": "2023-10-27",
+     "expiryDate": "2024-10-27",
+     "lastSeen": "2024-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.biz",
+     "createDate": "2011-05-17",
+     "expiryDate": "2023-05-16",
+     "lastSeen": "2023-06-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.biz.id",
+     "createDate": "2024-01-28",
+     "expiryDate": "2030-01-28",
+     "lastSeen": "2025-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.blog",
+     "createDate": "2024-12-14",
+     "expiryDate": "2025-12-14",
+     "lastSeen": "2026-03-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.blog.br",
+     "lastSeen": "2022-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.blue",
+     "createDate": "2022-05-31",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.boutique",
+     "createDate": "2021-12-14",
+     "expiryDate": "2022-12-14",
+     "lastSeen": "2023-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.buzz",
+     "createDate": "2022-07-20",
+     "expiryDate": "2023-07-20",
+     "lastSeen": "2023-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.by",
+     "createDate": "2017-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ca",
+     "createDate": "2021-12-15",
+     "expiryDate": "2027-12-15",
+     "lastSeen": "2026-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cam",
+     "createDate": "2024-01-25",
+     "expiryDate": "2025-01-25",
+     "lastSeen": "2025-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cc",
+     "createDate": "2023-12-02",
+     "expiryDate": "2024-12-02",
+     "lastSeen": "2024-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cfd",
+     "createDate": "2024-10-05",
+     "expiryDate": "2025-10-05",
+     "lastSeen": "2025-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.ch",
+     "lastSeen": "2025-02-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.cl",
+     "createDate": "2024-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2025-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.click",
+     "createDate": "2026-06-27",
+     "expiryDate": "2027-06-27",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cloud",
+     "createDate": "2016-01-21",
+     "expiryDate": "2028-01-21",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.club",
+     "createDate": "2024-06-03",
+     "expiryDate": "2025-06-03",
+     "lastSeen": "2025-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cm",
+     "createDate": "2020-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cn",
+     "createDate": "2014-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cn.com",
+     "createDate": "2026-04-24",
+     "expiryDate": "2027-04-24",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co",
+     "createDate": "2011-05-17",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co.il",
+     "createDate": "2019-06-12",
+     "expiryDate": "2025-06-12",
+     "lastSeen": "2025-02-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.co.in",
+     "createDate": "2024-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co.kr",
+     "createDate": "2010-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2023-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co.nz",
+     "createDate": "2025-06-01",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co.uk",
+     "createDate": "1999-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2025-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.co.za",
+     "createDate": "2016-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com",
+     "createDate": "2000-04-12",
+     "expiryDate": "2030-04-12",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.ar",
+     "createDate": "2022-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.au",
+     "lastSeen": "2025-09-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.com.br",
+     "createDate": "2012-01-10",
+     "expiryDate": "2029-01-10",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.cn",
+     "createDate": "2019-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.co",
+     "createDate": "2022-10-27",
+     "expiryDate": "2024-10-27",
+     "lastSeen": "2024-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.com.de",
+     "createDate": "2026-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.es",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.my",
+     "createDate": "2020-08-28",
+     "expiryDate": "2026-08-28",
+     "lastSeen": "2025-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.com.ng",
+     "createDate": "2022-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.np",
+     "createDate": "2020-08-11",
+     "lastSeen": "2026-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.ru",
+     "createDate": "2024-04-13",
+     "expiryDate": "2026-04-13",
+     "lastSeen": "2025-04-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.com.sg",
+     "createDate": "2023-12-06",
+     "expiryDate": "2027-12-06",
+     "lastSeen": "2026-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.com.tr",
+     "createDate": "2024-01-30",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2026-02-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.company",
+     "createDate": "2024-12-12",
+     "expiryDate": "2025-12-12",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.computer",
+     "createDate": "2021-12-01",
+     "expiryDate": "2022-12-01",
+     "lastSeen": "2023-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.coupons",
+     "createDate": "2024-01-22",
+     "expiryDate": "2025-01-22",
+     "lastSeen": "2025-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cyou",
+     "createDate": "2020-12-15",
+     "expiryDate": "2022-12-15",
+     "lastSeen": "2023-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.cz",
+     "createDate": "2019-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.de",
+     "createDate": "2011-05-03",
+     "expiryDate": "2026-11-03",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.design",
+     "createDate": "2025-02-14",
+     "expiryDate": "2026-02-14",
+     "lastSeen": "2026-03-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.dev",
+     "createDate": "2021-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.digital",
+     "createDate": "2024-09-27",
+     "expiryDate": "2025-09-27",
+     "lastSeen": "2025-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.dk",
+     "createDate": "2015-10-13",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.domains",
+     "createDate": "2019-01-06",
+     "expiryDate": "2021-01-06",
+     "lastSeen": "2020-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.dpdns.org",
+     "createDate": "2025-05-02",
+     "expiryDate": "2026-05-02",
+     "lastSeen": "2026-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.email",
+     "createDate": "2025-06-09",
+     "expiryDate": "2026-06-09",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.engineer",
+     "createDate": "2024-04-22",
+     "expiryDate": "2025-04-22",
+     "lastSeen": "2025-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.engineering",
+     "createDate": "2020-10-27",
+     "expiryDate": "2026-10-27",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.es",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.eu",
+     "createDate": "2020-01-12",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.eu.com",
+     "createDate": "2025-12-15",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.eu.org",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.expert",
+     "createDate": "2023-04-20",
+     "expiryDate": "2025-04-20",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.fi",
+     "createDate": "2020-11-20",
+     "expiryDate": "2021-11-20",
+     "lastSeen": "2021-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.finance",
+     "createDate": "2021-08-11",
+     "expiryDate": "2022-08-11",
+     "lastSeen": "2021-08-14",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 490,
+   "currentPage": 3,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGlnaXRhbG9jZWFuLnRlY2giLCJjdXJyZW50UGFnZSI6M30=",
+   "domains": [
+    {
+     "domainName": "digitalocean.fr",
+     "createDate": "2015-08-19",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.fun",
+     "createDate": "2025-08-07",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2026-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.games",
+     "createDate": "2024-06-23",
+     "expiryDate": "2026-06-23",
+     "lastSeen": "2025-07-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.ge",
+     "createDate": "2025-02-27",
+     "expiryDate": "2026-02-28",
+     "lastSeen": "2026-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.global",
+     "createDate": "2025-10-16",
+     "expiryDate": "2026-10-16",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.group",
+     "createDate": "2018-12-25",
+     "expiryDate": "2022-12-25",
+     "lastSeen": "2023-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.guru",
+     "createDate": "2025-03-22",
+     "expiryDate": "2026-03-22",
+     "lastSeen": "2026-04-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.help",
+     "createDate": "2018-02-25",
+     "expiryDate": "2023-02-25",
+     "lastSeen": "2022-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.hk",
+     "createDate": "2014-06-26",
+     "expiryDate": "2027-06-26",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.host",
+     "createDate": "2023-12-29",
+     "expiryDate": "2024-12-29",
+     "lastSeen": "2025-02-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.hosting",
+     "createDate": "2026-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ia.br",
+     "createDate": "2025-09-02",
+     "expiryDate": "2026-09-02",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.icu",
+     "createDate": "2025-06-14",
+     "expiryDate": "2026-06-14",
+     "lastSeen": "2026-08-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.id",
+     "createDate": "2020-02-20",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ie",
+     "createDate": "2014-04-27",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.in",
+     "createDate": "2014-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.info",
+     "createDate": "2011-05-17",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ink",
+     "createDate": "2025-10-17",
+     "expiryDate": "2026-10-17",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.io",
+     "createDate": "2015-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.io.vn",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ir",
+     "lastSeen": "2022-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.it",
+     "createDate": "2019-07-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.kr",
+     "createDate": "2013-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.lat",
+     "createDate": "2024-01-28",
+     "expiryDate": "2025-01-28",
+     "lastSeen": "2025-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.legal",
+     "createDate": "2023-02-18",
+     "expiryDate": "2024-02-18",
+     "lastSeen": "2024-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.life",
+     "createDate": "2024-04-19",
+     "expiryDate": "2025-04-19",
+     "lastSeen": "2025-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.link",
+     "createDate": "2021-04-02",
+     "expiryDate": "2022-04-02",
+     "lastSeen": "2022-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.live",
+     "createDate": "2025-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.lk",
+     "lastSeen": "2025-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.llc",
+     "createDate": "2022-10-27",
+     "expiryDate": "2024-10-27",
+     "lastSeen": "2024-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.love",
+     "createDate": "2024-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.lt",
+     "createDate": "2025-01-08",
+     "expiryDate": "2026-01-09",
+     "lastSeen": "2025-10-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.ltd",
+     "createDate": "2025-11-08",
+     "expiryDate": "2027-11-08",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.lv",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ma",
+     "createDate": "2026-11-09",
+     "expiryDate": "2027-11-09",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.me",
+     "createDate": "2026-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.media",
+     "createDate": "2017-07-21",
+     "expiryDate": "2018-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ml",
+     "lastSeen": "2023-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.mobi",
+     "createDate": "2019-02-17",
+     "expiryDate": "2021-02-17",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.moe",
+     "createDate": "2024-03-29",
+     "expiryDate": "2025-03-29",
+     "lastSeen": "2024-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.money",
+     "createDate": "2022-02-18",
+     "expiryDate": "2024-02-18",
+     "lastSeen": "2024-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.monster",
+     "createDate": "2024-03-13",
+     "expiryDate": "2026-03-13",
+     "lastSeen": "2025-04-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.mx",
+     "createDate": "2019-02-11",
+     "expiryDate": "2028-02-11",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.my",
+     "createDate": "2024-09-12",
+     "expiryDate": "2025-09-12",
+     "lastSeen": "2025-11-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.my.id",
+     "createDate": "2026-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.name.ng",
+     "createDate": "2025-05-31",
+     "expiryDate": "2026-05-31",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.net",
+     "createDate": "2010-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.net.ar",
+     "createDate": "2022-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.net.br",
+     "createDate": "2024-03-21",
+     "expiryDate": "2025-03-21",
+     "lastSeen": "2025-04-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.net.cn",
+     "createDate": "2025-07-25",
+     "expiryDate": "2026-07-25",
+     "lastSeen": "2026-08-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.netlib.re",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.network",
+     "createDate": "2023-05-23",
+     "expiryDate": "2024-05-23",
+     "lastSeen": "2024-07-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.news",
+     "createDate": "2020-06-04",
+     "expiryDate": "2021-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ninja",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.nl",
+     "createDate": "2013-02-08",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.no",
+     "createDate": "2016-07-18",
+     "lastSeen": "2026-09-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.nom.es",
+     "lastSeen": "2024-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.one",
+     "createDate": "2021-12-20",
+     "expiryDate": "2022-12-20",
+     "lastSeen": "2023-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.onl",
+     "createDate": "2020-02-12",
+     "expiryDate": "2023-02-12",
+     "lastSeen": "2022-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.online",
+     "createDate": "2026-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.org",
+     "createDate": "2015-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.org.il",
+     "createDate": "2019-06-11",
+     "expiryDate": "2025-06-11",
+     "lastSeen": "2024-06-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.org.in",
+     "createDate": "2025-01-13",
+     "expiryDate": "2026-01-13",
+     "lastSeen": "2026-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.org.uk",
+     "createDate": "2018-01-19",
+     "expiryDate": "2021-01-19",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ovh",
+     "createDate": "2025-10-08",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.page",
+     "createDate": "2025-10-22",
+     "expiryDate": "2026-10-22",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pages.dev",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.party",
+     "createDate": "2017-06-19",
+     "expiryDate": "2018-06-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pe",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pk",
+     "createDate": "2023-12-21",
+     "expiryDate": "2027-12-21",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pl",
+     "createDate": "2013-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pro",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.productions",
+     "createDate": "2017-07-21",
+     "expiryDate": "2018-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.pw",
+     "createDate": "2023-04-22",
+     "expiryDate": "2025-04-22",
+     "lastSeen": "2024-05-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.ro",
+     "createDate": "2018-09-10",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.rocks",
+     "createDate": "2018-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ru",
+     "createDate": "2012-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.sa",
+     "lastSeen": "2024-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.sbs",
+     "createDate": "2023-04-18",
+     "expiryDate": "2024-04-18",
+     "lastSeen": "2024-05-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.science",
+     "createDate": "2017-06-07",
+     "expiryDate": "2018-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.se",
+     "createDate": "2023-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.services",
+     "createDate": "2021-07-30",
+     "expiryDate": "2026-07-30",
+     "lastSeen": "2025-09-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.sexy",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.sg",
+     "createDate": "2019-10-04",
+     "expiryDate": "2025-10-04",
+     "lastSeen": "2025-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.shop",
+     "createDate": "2026-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.si",
+     "createDate": "2026-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.site",
+     "createDate": "2025-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.sk",
+     "createDate": "2023-04-06",
+     "expiryDate": "2028-04-06",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.social",
+     "createDate": "2026-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.software",
+     "createDate": "2024-04-22",
+     "expiryDate": "2025-04-22",
+     "lastSeen": "2025-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.solutions",
+     "createDate": "2020-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.space",
+     "createDate": "2026-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.srl",
+     "createDate": "2017-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.store",
+     "createDate": "2026-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.studio",
+     "createDate": "2025-12-24",
+     "expiryDate": "2030-12-24",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.su",
+     "createDate": "2014-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.support",
+     "createDate": "2021-07-30",
+     "expiryDate": "2026-07-30",
+     "lastSeen": "2025-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.systems",
+     "createDate": "2019-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.team",
+     "createDate": "2025-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.tech",
+     "createDate": "2021-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 490,
+   "currentPage": 4,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiZGlnaXRhbG9jZXJhbi5jb20iLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "digitalocean.tf",
+     "createDate": "2023-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.tk",
+     "lastSeen": "2024-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.tm",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.tools",
+     "createDate": "2019-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.top",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2026-02-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.tv",
+     "createDate": "2011-05-17",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.tw",
+     "createDate": "2024-11-16",
+     "expiryDate": "2025-11-16",
+     "lastSeen": "2025-12-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.uk",
+     "createDate": "2021-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.uk.com",
+     "createDate": "2025-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.uno",
+     "createDate": "2023-05-16",
+     "expiryDate": "2024-05-16",
+     "lastSeen": "2024-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.us",
+     "createDate": "2024-01-09",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2026-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.uz",
+     "createDate": "2023-03-10",
+     "expiryDate": "2027-03-11",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.ventures",
+     "createDate": "2021-04-02",
+     "expiryDate": "2027-04-02",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.vip",
+     "createDate": "2024-06-29",
+     "expiryDate": "2026-06-29",
+     "lastSeen": "2026-08-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.vn",
+     "createDate": "2021-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.web.id",
+     "createDate": "2025-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.website",
+     "createDate": "2021-07-28",
+     "expiryDate": "2024-07-28",
+     "lastSeen": "2024-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean.work",
+     "createDate": "2020-04-16",
+     "expiryDate": "2032-04-16",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.works",
+     "createDate": "2023-11-22",
+     "expiryDate": "2024-11-22",
+     "lastSeen": "2025-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.world",
+     "createDate": "2025-10-05",
+     "expiryDate": "2026-10-05",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.wtf",
+     "createDate": "2022-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.xyz",
+     "createDate": "2026-04-22",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean.zip",
+     "createDate": "2023-05-17",
+     "expiryDate": "2024-05-17",
+     "lastSeen": "2024-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean1.com",
+     "createDate": "2022-01-14",
+     "expiryDate": "2023-01-14",
+     "lastSeen": "2022-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean1.dpdns.org",
+     "createDate": "2025-11-28",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2025-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean1.online",
+     "createDate": "2023-05-31",
+     "expiryDate": "2024-05-31",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean2.com",
+     "createDate": "2014-03-01",
+     "expiryDate": "2015-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean2.top",
+     "createDate": "2016-04-25",
+     "expiryDate": "2017-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean3.com",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2025-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocean5.com",
+     "createDate": "2013-11-27",
+     "expiryDate": "2014-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean7.com",
+     "createDate": "2021-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocean8.com",
+     "createDate": "2025-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceana.com",
+     "createDate": "2019-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceana.top",
+     "createDate": "2025-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceanb.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceanc.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceand.com",
+     "createDate": "2025-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceane.com",
+     "createDate": "2025-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceang.shop",
+     "createDate": "2026-05-18",
+     "expiryDate": "2027-05-18",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceani.cfd",
+     "createDate": "2024-12-22",
+     "expiryDate": "2025-12-22",
+     "lastSeen": "2026-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceani.com",
+     "createDate": "2023-05-16",
+     "expiryDate": "2024-05-16",
+     "lastSeen": "2023-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceanj.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceank.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.app",
+     "createDate": "2023-08-17",
+     "expiryDate": "2024-08-17",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.com",
+     "createDate": "2023-10-10",
+     "expiryDate": "2024-10-10",
+     "lastSeen": "2024-11-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.dev",
+     "createDate": "2023-07-21",
+     "expiryDate": "2024-07-21",
+     "lastSeen": "2024-10-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.me",
+     "createDate": "2024-01-10",
+     "expiryDate": "2026-01-10",
+     "lastSeen": "2025-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.shop",
+     "createDate": "2023-12-25",
+     "expiryDate": "2024-12-25",
+     "lastSeen": "2025-02-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceann.us",
+     "createDate": "2026-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceann.xyz",
+     "createDate": "2024-12-23",
+     "expiryDate": "2025-12-23",
+     "lastSeen": "2026-02-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceano.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceano.com.br",
+     "createDate": "2025-05-13",
+     "expiryDate": "2028-05-13",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceanq.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.biz",
+     "createDate": "2018-02-14",
+     "expiryDate": "2019-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.ca",
+     "createDate": "2021-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.cn",
+     "createDate": "2023-07-19",
+     "expiryDate": "2028-07-19",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.co.in",
+     "createDate": "2022-11-14",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.co.uk",
+     "createDate": "2021-12-16",
+     "expiryDate": "2022-12-16",
+     "lastSeen": "2023-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.com",
+     "createDate": "2002-05-27",
+     "expiryDate": "2032-05-27",
+     "lastSeen": "2026-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.de",
+     "createDate": "2022-11-08",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.dev",
+     "createDate": "2021-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.digital",
+     "createDate": "2026-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.dk",
+     "createDate": "2021-12-10",
+     "expiryDate": "2023-12-09",
+     "lastSeen": "2023-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.ga",
+     "lastSeen": "2023-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.in",
+     "createDate": "2025-05-16",
+     "expiryDate": "2026-05-16",
+     "lastSeen": "2026-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.info",
+     "createDate": "2021-10-23",
+     "expiryDate": "2022-10-23",
+     "lastSeen": "2022-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.io",
+     "createDate": "2026-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.live",
+     "createDate": "2024-07-16",
+     "expiryDate": "2025-07-16",
+     "lastSeen": "2025-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.me",
+     "createDate": "2022-09-26",
+     "expiryDate": "2023-09-26",
+     "lastSeen": "2023-11-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.mom",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.net",
+     "createDate": "2015-11-10",
+     "expiryDate": "2016-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.online",
+     "createDate": "2023-04-02",
+     "expiryDate": "2024-04-02",
+     "lastSeen": "2024-04-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.org",
+     "createDate": "2019-07-17",
+     "expiryDate": "2032-07-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.ru",
+     "createDate": "2022-04-22",
+     "expiryDate": "2023-05-23",
+     "lastSeen": "2022-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.shop",
+     "createDate": "2026-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.store",
+     "createDate": "2023-03-30",
+     "expiryDate": "2024-03-30",
+     "lastSeen": "2024-05-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.tech",
+     "createDate": "2025-05-09",
+     "expiryDate": "2026-05-09",
+     "lastSeen": "2026-06-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceans.tk",
+     "lastSeen": "2023-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.vip",
+     "createDate": "2026-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceans.xyz",
+     "createDate": "2026-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceant.shop",
+     "createDate": "2026-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceanx.com",
+     "createDate": "2021-08-14",
+     "expiryDate": "2022-08-14",
+     "lastSeen": "2022-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceanx.tech",
+     "createDate": "2023-07-25",
+     "expiryDate": "2024-07-25",
+     "lastSeen": "2024-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceanz.space",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-10-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceao.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceaon.com",
+     "createDate": "2024-12-17",
+     "expiryDate": "2025-12-17",
+     "lastSeen": "2024-12-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocear.com",
+     "createDate": "2023-10-11",
+     "expiryDate": "2024-10-11",
+     "lastSeen": "2024-11-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocearn.com",
+     "createDate": "2021-04-29",
+     "expiryDate": "2022-04-29",
+     "lastSeen": "2022-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceazn.com",
+     "createDate": "2025-09-22",
+     "expiryDate": "2026-09-22",
+     "lastSeen": "2025-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocecan.com",
+     "createDate": "2023-05-15",
+     "expiryDate": "2024-05-15",
+     "lastSeen": "2023-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocecn.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceean.com",
+     "createDate": "2022-08-28",
+     "expiryDate": "2023-08-28",
+     "lastSeen": "2023-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocen.com",
+     "createDate": "2013-12-01",
+     "expiryDate": "2026-12-01",
+     "lastSeen": "2026-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocen.online",
+     "createDate": "2026-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocen.rest",
+     "createDate": "2024-07-12",
+     "expiryDate": "2025-07-12",
+     "lastSeen": "2025-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocena.com",
+     "createDate": "2026-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocenan.com",
+     "createDate": "2013-11-27",
+     "expiryDate": "2014-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceon.com",
+     "createDate": "2025-06-08",
+     "expiryDate": "2026-06-08",
+     "lastSeen": "2026-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloceqn.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloceran.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-30",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 490,
+   "currentPage": 5,
+   "totalPages": 5,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "digitalocesan.com",
+     "createDate": "2023-03-07",
+     "expiryDate": "2024-03-07",
+     "lastSeen": "2024-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocesn.com",
+     "createDate": "2019-10-18",
+     "expiryDate": "2026-10-18",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocewn.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalochean.com",
+     "createDate": "2023-03-14",
+     "expiryDate": "2024-03-14",
+     "lastSeen": "2023-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocian.com",
+     "createDate": "2025-06-08",
+     "expiryDate": "2026-06-08",
+     "lastSeen": "2026-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalociean.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloclean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocran.com",
+     "createDate": "2023-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocrean.com",
+     "createDate": "2021-12-10",
+     "expiryDate": "2022-12-10",
+     "lastSeen": "2021-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalocsan.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocuan.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalocwan.com",
+     "createDate": "2025-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalodean.com",
+     "createDate": "2023-10-23",
+     "expiryDate": "2024-10-23",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloean.cloud",
+     "createDate": "2026-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloean.com",
+     "createDate": "2017-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloecan.com",
+     "createDate": "2018-08-07",
+     "expiryDate": "2027-08-07",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloecean.com",
+     "createDate": "2022-05-19",
+     "expiryDate": "2023-05-19",
+     "lastSeen": "2023-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalofean.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalogean.com",
+     "createDate": "2023-01-02",
+     "expiryDate": "2024-01-02",
+     "lastSeen": "2024-02-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalokean.com",
+     "createDate": "2025-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-09-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloncean.com",
+     "createDate": "2023-01-07",
+     "expiryDate": "2024-01-07",
+     "lastSeen": "2024-02-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalonean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloocean.com",
+     "createDate": "2018-08-07",
+     "expiryDate": "2019-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaloscean.us",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalosean.com",
+     "createDate": "2024-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalovean.com",
+     "createDate": "2022-12-01",
+     "expiryDate": "2023-12-01",
+     "lastSeen": "2024-02-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloxcean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloxean.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-10-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaloyean.com",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2023-01-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalozean.com",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2025-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalpcean.com",
+     "createDate": "2014-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalpocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalsocean.com",
+     "createDate": "2023-03-21",
+     "expiryDate": "2026-03-21",
+     "lastSeen": "2026-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitalucean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalyocean.online",
+     "createDate": "2024-05-27",
+     "expiryDate": "2026-05-27",
+     "lastSeen": "2025-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitalzocean.biz.id",
+     "createDate": "2025-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitamlocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitamocean.com",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2024-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitanocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaocean.com",
+     "createDate": "2016-02-04",
+     "expiryDate": "2027-02-04",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaocean.page",
+     "createDate": "2020-06-01",
+     "expiryDate": "2021-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitaocean.ru",
+     "createDate": "2018-12-30",
+     "expiryDate": "2020-12-30",
+     "lastSeen": "2020-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaocean.xyz",
+     "createDate": "2022-11-26",
+     "expiryDate": "2024-11-26",
+     "lastSeen": "2025-01-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaolcean.com",
+     "createDate": "2025-02-11",
+     "expiryDate": "2026-02-11",
+     "lastSeen": "2025-02-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaolocean.com",
+     "createDate": "2025-03-11",
+     "expiryDate": "2026-03-11",
+     "lastSeen": "2025-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitapocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitaylocean.com",
+     "createDate": "2025-09-22",
+     "expiryDate": "2026-09-22",
+     "lastSeen": "2025-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitcalocean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitealocean.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitelocean.com",
+     "createDate": "2023-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitgalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitialocean.com",
+     "createDate": "2015-06-01",
+     "expiryDate": "2027-06-01",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitialocean.shop",
+     "createDate": "2024-07-28",
+     "expiryDate": "2025-07-28",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitilocean.com",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2024-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitlaocean.com",
+     "createDate": "2022-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitlocean.com",
+     "createDate": "2024-04-09",
+     "expiryDate": "2026-04-09",
+     "lastSeen": "2026-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitolocean.com",
+     "createDate": "2014-03-22",
+     "expiryDate": "2015-03-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitqlocean.com",
+     "createDate": "2016-07-13",
+     "expiryDate": "2017-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitralocean.com",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitsalocean.com",
+     "createDate": "2024-07-22",
+     "expiryDate": "2025-07-22",
+     "lastSeen": "2025-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitslocean.com",
+     "createDate": "2023-04-28",
+     "expiryDate": "2025-04-28",
+     "lastSeen": "2024-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "digittalocean.com",
+     "createDate": "2021-06-26",
+     "expiryDate": "2022-06-26",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digitulocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digitzalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digiutalocean.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "digiyalocean.com",
+     "createDate": "2021-06-26",
+     "expiryDate": "2023-06-26",
+     "lastSeen": "2023-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digiyalocean.page",
+     "createDate": "2020-07-25",
+     "expiryDate": "2021-07-25",
+     "lastSeen": "2020-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "digizalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digltalocean.com",
+     "createDate": "2025-08-28",
+     "expiryDate": "2026-08-28",
+     "lastSeen": "2025-08-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "digmtalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "digotalocean.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "digtalocean.com",
+     "createDate": "2025-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "digtialocean.com",
+     "createDate": "2025-04-28",
+     "expiryDate": "2026-04-28",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "digtitalocean.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "digutalocean.com",
+     "createDate": "2023-03-02",
+     "expiryDate": "2024-03-02",
+     "lastSeen": "2024-04-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "digytalocean.com",
+     "createDate": "2025-09-16",
+     "expiryDate": "2026-09-16",
+     "lastSeen": "2025-09-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "dihitalocean.com",
+     "createDate": "2021-06-26",
+     "expiryDate": "2022-06-26",
+     "lastSeen": "2022-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "diigitalocean.com",
+     "createDate": "2024-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2025-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "diigtalocean.com",
+     "createDate": "2023-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "diitalocean.com",
+     "createDate": "2025-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "dijitalocean.com",
+     "createDate": "2021-11-10",
+     "expiryDate": "2023-11-10",
+     "lastSeen": "2023-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "diogitalocean.com",
+     "createDate": "2025-09-09",
+     "expiryDate": "2026-09-09",
+     "lastSeen": "2025-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "diqitalocean.ir",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "ditgitalocean.com",
+     "createDate": "2024-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2025-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "dititalocean.com",
+     "createDate": "2023-03-24",
+     "expiryDate": "2024-03-24",
+     "lastSeen": "2023-03-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "dizitalocean.com",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2025-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "dlgitalocean.com",
+     "createDate": "2022-11-02",
+     "expiryDate": "2023-11-02",
+     "lastSeen": "2024-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "dligitalocean.com",
+     "createDate": "2022-11-04",
+     "expiryDate": "2023-11-04",
+     "lastSeen": "2023-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "dogitalocean.com",
+     "createDate": "2023-04-28",
+     "expiryDate": "2025-04-28",
+     "lastSeen": "2024-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "dugitalocean.com",
+     "createDate": "2023-04-28",
+     "expiryDate": "2025-04-28",
+     "lastSeen": "2024-05-19",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

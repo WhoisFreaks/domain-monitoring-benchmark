@@ -1,0 +1,3548 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 1,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWFpbnBhbmVsLnN1IiwiY3VycmVudFBhZ2UiOjF9",
+   "domains": [
+    {
+     "domainName": "m-cpanel.com",
+     "createDate": "2026-07-15",
+     "expiryDate": "2027-07-15",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "m11panel.com",
+     "createDate": "2018-01-12",
+     "expiryDate": "2019-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "m13panel.com",
+     "createDate": "2013-09-09",
+     "expiryDate": "2014-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "m1nxpanel.com",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "m1nxpanel.net",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "m1nxpanel.shop",
+     "createDate": "2026-08-03",
+     "expiryDate": "2027-08-03",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "m2mpanel.com",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "m3-panel.dk",
+     "createDate": "2019-10-16",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "m3upanel.stream",
+     "createDate": "2026-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "m3upanel.xyz",
+     "createDate": "2022-02-26",
+     "expiryDate": "2023-02-26",
+     "lastSeen": "2023-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "m80panel.store",
+     "createDate": "2023-01-02",
+     "expiryDate": "2024-01-02",
+     "lastSeen": "2024-02-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "m9bpanel.club",
+     "createDate": "2021-10-20",
+     "expiryDate": "2022-10-20",
+     "lastSeen": "2022-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "ma-panel.com",
+     "createDate": "2024-05-05",
+     "expiryDate": "2025-05-05",
+     "lastSeen": "2025-07-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "mabpanel.com",
+     "createDate": "2023-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.ch",
+     "lastSeen": "2024-10-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "macpanel.cn",
+     "createDate": "2019-09-10",
+     "expiryDate": "2027-09-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.co",
+     "createDate": "2025-07-03",
+     "expiryDate": "2026-07-03",
+     "lastSeen": "2026-08-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "macpanel.co.uk",
+     "createDate": "2021-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.com",
+     "createDate": "1995-09-10",
+     "expiryDate": "2034-09-09",
+     "lastSeen": "2026-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.com.cn",
+     "createDate": "2026-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.de",
+     "createDate": "2008-07-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.eu",
+     "createDate": "2008-07-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.info",
+     "createDate": "2022-07-09",
+     "expiryDate": "2023-07-09",
+     "lastSeen": "2023-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.net",
+     "createDate": "2013-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.org",
+     "createDate": "2021-11-01",
+     "expiryDate": "2022-11-01",
+     "lastSeen": "2022-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.ru",
+     "createDate": "2024-03-05",
+     "expiryDate": "2025-04-08",
+     "lastSeen": "2025-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "macpanel.shop",
+     "createDate": "2022-09-14",
+     "expiryDate": "2023-09-14",
+     "lastSeen": "2023-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.uk",
+     "createDate": "2020-01-21",
+     "expiryDate": "2026-01-21",
+     "lastSeen": "2026-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "macpanel.xyz",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "madpanel.com",
+     "createDate": "2010-06-14",
+     "expiryDate": "2024-06-14",
+     "lastSeen": "2024-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "madpanel.pw",
+     "createDate": "2023-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2024-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "madpanel.top",
+     "createDate": "2023-06-27",
+     "expiryDate": "2024-06-27",
+     "lastSeen": "2024-09-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "madxpanel.com",
+     "createDate": "2018-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mafpanel.com",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "magpanel.com",
+     "createDate": "2020-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "magpanel.ir",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "magpanel.net",
+     "createDate": "2013-11-01",
+     "expiryDate": "2014-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "magpanel.pro",
+     "createDate": "2026-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "magpanel.ru",
+     "createDate": "2026-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "magxpanel.com",
+     "createDate": "2016-02-03",
+     "expiryDate": "2017-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mahpanel.ir",
+     "lastSeen": "2024-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "maicpanel.com",
+     "createDate": "2025-09-27",
+     "expiryDate": "2026-09-27",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "maidpanel.cc",
+     "createDate": "2026-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "maidpanel.com",
+     "createDate": "2026-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "maidpanel.net",
+     "createDate": "2026-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.app",
+     "createDate": "2026-11-30",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.aquila.it",
+     "lastSeen": "2025-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.autos",
+     "createDate": "2026-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.cloud",
+     "createDate": "2021-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2023-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.co",
+     "createDate": "2023-04-12",
+     "expiryDate": "2024-04-12",
+     "lastSeen": "2024-06-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mailpanel.co.za",
+     "createDate": "2023-02-04",
+     "expiryDate": "2024-02-04",
+     "lastSeen": "2024-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.com",
+     "createDate": "2000-03-02",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.com.tr",
+     "createDate": "2023-08-18",
+     "expiryDate": "2028-08-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.de",
+     "createDate": "2007-10-16",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.dk",
+     "createDate": "2008-02-20",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.dpdns.org",
+     "createDate": "2024-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.fr",
+     "createDate": "2026-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.hu",
+     "createDate": "2015-01-07",
+     "expiryDate": "2031-01-07",
+     "lastSeen": "2026-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.in",
+     "createDate": "2020-10-15",
+     "expiryDate": "2024-10-15",
+     "lastSeen": "2024-12-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "mailpanel.info",
+     "createDate": "2014-01-20",
+     "expiryDate": "2015-01-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.io",
+     "createDate": "2017-07-03",
+     "expiryDate": "2020-07-03",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.ir",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.net",
+     "createDate": "2018-01-30",
+     "expiryDate": "2029-01-30",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.online",
+     "createDate": "2023-11-21",
+     "expiryDate": "2024-11-21",
+     "lastSeen": "2025-01-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mailpanel.org",
+     "createDate": "2025-07-22",
+     "expiryDate": "2026-07-22",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.pro",
+     "createDate": "2026-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.ru",
+     "createDate": "2021-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.se",
+     "createDate": "2009-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.tr",
+     "createDate": "2024-08-26",
+     "expiryDate": "2027-08-25",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.us",
+     "createDate": "2025-11-17",
+     "expiryDate": "2026-11-17",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mailpanel.us.kg",
+     "isDropped": true
+    },
+    {
+     "domainName": "mailpanel.xyz",
+     "createDate": "2026-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.ai",
+     "createDate": "2026-12-02",
+     "expiryDate": "2028-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.app",
+     "createDate": "2026-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.cfd",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.click",
+     "createDate": "2024-10-26",
+     "expiryDate": "2025-10-26",
+     "lastSeen": "2025-12-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.cloud",
+     "createDate": "2024-10-21",
+     "expiryDate": "2025-10-21",
+     "lastSeen": "2025-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.co",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.co.uk",
+     "createDate": "2024-10-26",
+     "expiryDate": "2025-10-26",
+     "lastSeen": "2025-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.com",
+     "createDate": "2018-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.dev",
+     "createDate": "2024-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.dpdns.org",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.icu",
+     "createDate": "2025-01-15",
+     "expiryDate": "2026-01-15",
+     "lastSeen": "2026-03-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.info",
+     "createDate": "2026-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.ink",
+     "createDate": "2025-10-10",
+     "expiryDate": "2026-10-10",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.io",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.lat",
+     "createDate": "2025-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.llc",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.men",
+     "createDate": "2026-10-26",
+     "expiryDate": "2027-10-26",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.my.id",
+     "createDate": "2025-05-12",
+     "expiryDate": "2026-05-12",
+     "lastSeen": "2026-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.net",
+     "createDate": "2023-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.nl",
+     "createDate": "2024-03-05",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.online",
+     "createDate": "2024-10-17",
+     "expiryDate": "2026-10-17",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.org",
+     "createDate": "2023-07-30",
+     "expiryDate": "2024-07-30",
+     "lastSeen": "2024-09-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.pro",
+     "createDate": "2025-04-16",
+     "expiryDate": "2026-04-16",
+     "lastSeen": "2026-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.ru",
+     "createDate": "2026-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.shop",
+     "createDate": "2025-06-13",
+     "expiryDate": "2026-06-13",
+     "lastSeen": "2026-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.site",
+     "createDate": "2022-11-08",
+     "expiryDate": "2023-11-08",
+     "lastSeen": "2023-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.store",
+     "createDate": "2022-11-14",
+     "expiryDate": "2023-11-14",
+     "lastSeen": "2023-12-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainpanel.su",
+     "createDate": "2025-08-31",
+     "expiryDate": "2026-08-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 2,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWF4cGFuZWwuZnVuIiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "mainpanel.tech",
+     "createDate": "2024-10-26",
+     "expiryDate": "2025-10-26",
+     "lastSeen": "2025-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mainpanel.xyz",
+     "createDate": "2026-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mainxpanel.org",
+     "createDate": "2022-02-06",
+     "expiryDate": "2023-02-06",
+     "lastSeen": "2022-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "maipanel.com",
+     "createDate": "2024-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "maipanel.dpdns.org",
+     "createDate": "2026-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-01-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "maipanel.fun",
+     "createDate": "2025-05-08",
+     "expiryDate": "2026-05-08",
+     "lastSeen": "2026-06-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "maispanel.co.id",
+     "createDate": "2025-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "maispanel.com",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "maispanel.net",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "maitpanel.com",
+     "createDate": "2025-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "majpanel.com",
+     "createDate": "2022-02-24",
+     "expiryDate": "2024-02-24",
+     "lastSeen": "2024-04-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "majpanel.in",
+     "createDate": "2026-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "makpanel.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mampanel.com",
+     "createDate": "2008-06-26",
+     "expiryDate": "2014-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.co.kr",
+     "createDate": "2018-06-20",
+     "expiryDate": "2027-06-20",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.com",
+     "createDate": "2008-09-24",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.kr",
+     "createDate": "2018-06-20",
+     "expiryDate": "2026-06-20",
+     "lastSeen": "2026-06-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "manpanel.net",
+     "createDate": "2013-07-23",
+     "expiryDate": "2014-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.org",
+     "createDate": "2013-05-19",
+     "expiryDate": "2015-05-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.site",
+     "createDate": "2026-10-11",
+     "expiryDate": "2027-10-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "manpanel.store",
+     "createDate": "2025-01-28",
+     "expiryDate": "2026-01-28",
+     "lastSeen": "2026-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mappanel.app",
+     "createDate": "2026-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mappanel.com",
+     "createDate": "2025-12-27",
+     "expiryDate": "2027-12-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mappanel.ru",
+     "createDate": "2026-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mappanel.xyz",
+     "createDate": "2026-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "maqpanel.cl",
+     "createDate": "2018-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2025-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "marixpanel.ga",
+     "lastSeen": "2023-08-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "marpanel.com.ua",
+     "createDate": "2025-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "marpanel.de",
+     "createDate": "2024-06-03",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "marpanel.pl",
+     "createDate": "2020-06-08",
+     "expiryDate": "2028-06-08",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "marpanel.sk",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "maspanel.com",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "maspanel.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "maspanel.es",
+     "lastSeen": "2024-10-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "maspanel.net",
+     "createDate": "2020-11-14",
+     "expiryDate": "2021-11-14",
+     "lastSeen": "2020-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "matpanel.com",
+     "createDate": "2025-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "matpanel.my.id",
+     "createDate": "2023-12-20",
+     "expiryDate": "2024-12-20",
+     "lastSeen": "2025-01-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "maupanel.com",
+     "createDate": "2024-06-04",
+     "expiryDate": "2025-06-04",
+     "lastSeen": "2025-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mavpanel.com",
+     "createDate": "2019-07-02",
+     "expiryDate": "2020-07-02",
+     "lastSeen": "2019-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mavpanel.site",
+     "createDate": "2026-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.casa",
+     "createDate": "2026-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.com",
+     "createDate": "2026-03-04",
+     "expiryDate": "2031-03-04",
+     "lastSeen": "2026-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.com.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "max-panel.info",
+     "createDate": "2026-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.monster",
+     "createDate": "2023-10-02",
+     "expiryDate": "2026-10-02",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.one",
+     "createDate": "2022-10-03",
+     "expiryDate": "2023-10-03",
+     "lastSeen": "2023-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.online",
+     "createDate": "2026-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.org",
+     "createDate": "2026-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.ru",
+     "createDate": "2026-04-05",
+     "expiryDate": "2027-04-05",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.st",
+     "createDate": "2026-04-05",
+     "expiryDate": "2027-04-05",
+     "lastSeen": "2026-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.top",
+     "createDate": "2026-05-25",
+     "expiryDate": "2027-05-25",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.uz",
+     "createDate": "2024-04-21",
+     "expiryDate": "2027-04-22",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "max-panel.xyz",
+     "createDate": "2025-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxapanel.com",
+     "createDate": "2018-02-25",
+     "expiryDate": "2019-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.co.uk",
+     "createDate": "2014-04-30",
+     "expiryDate": "2024-04-30",
+     "lastSeen": "2024-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxipanel.com",
+     "createDate": "2016-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.com.mx",
+     "createDate": "2025-04-01",
+     "expiryDate": "2028-04-01",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.de",
+     "createDate": "2026-04-06",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.mx",
+     "createDate": "2026-08-06",
+     "expiryDate": "2027-08-06",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.site",
+     "createDate": "2022-08-12",
+     "expiryDate": "2023-08-12",
+     "lastSeen": "2023-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxipanel.uk",
+     "createDate": "2019-06-11",
+     "expiryDate": "2020-06-11",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpabel.de",
+     "createDate": "2013-07-22",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.app",
+     "createDate": "2026-02-23",
+     "expiryDate": "2027-02-23",
+     "lastSeen": "2026-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.cl",
+     "createDate": "2026-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.co.uk",
+     "createDate": "2024-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.com",
+     "createDate": "2014-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.com.ar",
+     "createDate": "2026-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.com.mx",
+     "createDate": "2022-09-01",
+     "expiryDate": "2023-09-01",
+     "lastSeen": "2023-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.cz",
+     "createDate": "2026-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.de",
+     "createDate": "2026-03-26",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.dk",
+     "createDate": "2023-08-13",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.it",
+     "createDate": "2023-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.mx",
+     "lastSeen": "2025-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpadel.nl",
+     "createDate": "2024-11-28",
+     "expiryDate": "2026-05-10",
+     "lastSeen": "2026-04-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpadel.no",
+     "createDate": "2020-09-21",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.org",
+     "createDate": "2026-05-06",
+     "expiryDate": "2027-05-06",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.pl",
+     "createDate": "2025-01-09",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2026-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.ru",
+     "createDate": "2024-09-27",
+     "expiryDate": "2027-09-27",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.sbs",
+     "createDate": "2025-09-04",
+     "expiryDate": "2027-09-04",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpadel.se",
+     "createDate": "2022-06-14",
+     "expiryDate": "2023-06-14",
+     "lastSeen": "2023-06-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpadel.store",
+     "createDate": "2026-10-21",
+     "expiryDate": "2027-10-21",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpagel.com",
+     "createDate": "2024-08-17",
+     "expiryDate": "2026-08-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpainel.com",
+     "createDate": "2025-05-08",
+     "expiryDate": "2026-05-08",
+     "lastSeen": "2026-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpainel.com.br",
+     "createDate": "2026-11-19",
+     "expiryDate": "2027-11-19",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpainel.net",
+     "createDate": "2025-04-06",
+     "expiryDate": "2027-04-06",
+     "lastSeen": "2026-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpainel.online",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.agency",
+     "createDate": "2023-04-09",
+     "expiryDate": "2024-04-09",
+     "lastSeen": "2024-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.cc",
+     "createDate": "2023-06-27",
+     "expiryDate": "2029-06-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.cl",
+     "createDate": "2026-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.co",
+     "createDate": "2023-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.co.ke",
+     "createDate": "2022-07-21",
+     "expiryDate": "2023-07-21",
+     "lastSeen": "2023-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.co.uk",
+     "createDate": "2026-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-03-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.com",
+     "createDate": "2004-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.com.ar",
+     "createDate": "2026-01-09",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2026-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.com.tr",
+     "createDate": "2024-09-09",
+     "expiryDate": "2025-09-08",
+     "lastSeen": "2025-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.com.ve",
+     "createDate": "2016-11-09",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.cx",
+     "createDate": "2022-04-06",
+     "expiryDate": "2025-04-06",
+     "lastSeen": "2025-04-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.de",
+     "createDate": "2024-02-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.es",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.fun",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2026-09-19",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 3,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWlwYW5lbC5jbG91ZCIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "maxpanel.hu",
+     "createDate": "2026-04-14",
+     "expiryDate": "2028-04-14",
+     "lastSeen": "2026-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.id",
+     "createDate": "2024-10-20",
+     "expiryDate": "2025-10-20",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.in",
+     "createDate": "2023-05-11",
+     "expiryDate": "2025-05-11",
+     "lastSeen": "2024-07-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.info",
+     "createDate": "2026-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.io",
+     "createDate": "2022-06-09",
+     "expiryDate": "2026-06-09",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.ir",
+     "lastSeen": "2025-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.live",
+     "createDate": "2026-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.me",
+     "createDate": "2024-02-22",
+     "expiryDate": "2026-02-22",
+     "lastSeen": "2026-04-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.net",
+     "createDate": "2026-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.online",
+     "createDate": "2023-06-27",
+     "expiryDate": "2024-06-27",
+     "lastSeen": "2024-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.org",
+     "createDate": "2025-05-19",
+     "expiryDate": "2026-05-19",
+     "lastSeen": "2026-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.pro",
+     "createDate": "2025-01-31",
+     "expiryDate": "2026-01-31",
+     "lastSeen": "2026-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.ru",
+     "createDate": "2025-11-25",
+     "expiryDate": "2026-11-25",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.site",
+     "createDate": "2026-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.space",
+     "createDate": "2026-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.store",
+     "createDate": "2026-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.top",
+     "createDate": "2023-09-13",
+     "expiryDate": "2025-09-13",
+     "lastSeen": "2025-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.us.cc",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpanel.uz",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel.xyz",
+     "createDate": "2026-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel1.org",
+     "createDate": "2023-05-08",
+     "expiryDate": "2024-05-08",
+     "lastSeen": "2024-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel1.pages.dev",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanel2.com",
+     "createDate": "2023-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2026-09-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxpaneli.ru",
+     "createDate": "2026-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanell.ir",
+     "lastSeen": "2025-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanels.ca",
+     "createDate": "2023-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanels.com",
+     "createDate": "2021-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanels.world",
+     "createDate": "2025-10-15",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpanes.com",
+     "createDate": "2025-10-28",
+     "expiryDate": "2026-10-28",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpaney.com",
+     "createDate": "2021-04-02",
+     "expiryDate": "2022-04-02",
+     "lastSeen": "2021-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpapel.com",
+     "createDate": "2012-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpatel.co",
+     "createDate": "2026-02-24",
+     "expiryDate": "2028-02-24",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpatel.com",
+     "createDate": "2019-03-19",
+     "expiryDate": "2026-03-19",
+     "lastSeen": "2025-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpatel.in",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpatel.nyc",
+     "createDate": "2019-03-19",
+     "expiryDate": "2027-03-19",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxpenel.com",
+     "createDate": "2019-09-08",
+     "expiryDate": "2025-09-08",
+     "lastSeen": "2024-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxsanel.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "maxxpanel.com",
+     "createDate": "2001-09-24",
+     "expiryDate": "2026-09-24",
+     "lastSeen": "2025-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "maxxpanel.net",
+     "createDate": "2026-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "maypanel.com",
+     "createDate": "2019-01-17",
+     "expiryDate": "2025-01-17",
+     "lastSeen": "2024-01-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "maypanel.com.tr",
+     "createDate": "2025-01-17",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "maypanel.online",
+     "createDate": "2026-07-24",
+     "expiryDate": "2027-07-24",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "maypanel.site",
+     "createDate": "2026-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "maypanel.xyz",
+     "createDate": "2025-01-17",
+     "expiryDate": "2026-01-17",
+     "lastSeen": "2026-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mazpanel.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "mbapanel.com",
+     "createDate": "2000-06-21",
+     "expiryDate": "2028-06-21",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mbcpanel.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "mboxpanel.com",
+     "createDate": "2022-04-15",
+     "expiryDate": "2023-04-14",
+     "lastSeen": "2023-03-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mbspanel.xyz",
+     "createDate": "2026-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mbzpanel.com",
+     "createDate": "2026-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mc-panel.com",
+     "createDate": "2023-11-22",
+     "expiryDate": "2024-11-22",
+     "lastSeen": "2024-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mc-panel.my.id",
+     "createDate": "2023-12-23",
+     "expiryDate": "2024-12-23",
+     "lastSeen": "2024-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mc-panel.org",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mcapanel.com",
+     "createDate": "2016-06-11",
+     "expiryDate": "2017-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "mccpanel.in",
+     "createDate": "2013-08-14",
+     "expiryDate": "2023-08-14",
+     "lastSeen": "2023-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mdxpanel.shop",
+     "createDate": "2023-01-08",
+     "expiryDate": "2024-01-08",
+     "lastSeen": "2024-02-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mexpanel.com",
+     "createDate": "2023-09-23",
+     "expiryDate": "2033-09-23",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mexpanel.it",
+     "createDate": "2026-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mfxpanel.com.tr",
+     "createDate": "2026-04-09",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mhxpanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mi-panel.com",
+     "createDate": "2022-03-04",
+     "expiryDate": "2026-03-04",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mi-panel.org",
+     "createDate": "2026-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mi-panel.xyz",
+     "createDate": "2022-10-22",
+     "expiryDate": "2023-10-22",
+     "lastSeen": "2023-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mi8panel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "miapanel.com",
+     "createDate": "2026-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "micpanel.com",
+     "createDate": "2025-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "micpanel.host",
+     "createDate": "2022-07-01",
+     "expiryDate": "2023-07-01",
+     "lastSeen": "2023-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "micpanel.net",
+     "createDate": "2014-07-26",
+     "expiryDate": "2015-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "micpanel.online",
+     "createDate": "2024-10-28",
+     "expiryDate": "2025-10-28",
+     "lastSeen": "2025-12-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "midpanel.com",
+     "createDate": "2016-08-29",
+     "expiryDate": "2027-08-29",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "midpanel.com.br",
+     "createDate": "2022-04-02",
+     "expiryDate": "2025-04-02",
+     "lastSeen": "2025-06-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "midpanel.mx",
+     "createDate": "2021-12-04",
+     "expiryDate": "2026-12-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "midpanel.net",
+     "createDate": "2013-10-27",
+     "expiryDate": "2014-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "midpanel.top",
+     "createDate": "2023-03-27",
+     "expiryDate": "2024-03-27",
+     "lastSeen": "2024-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "migpanel.com",
+     "createDate": "2025-12-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "migpanel.ltd",
+     "createDate": "2021-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "migpanel.net",
+     "createDate": "2026-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mihpanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "miipanel.click",
+     "createDate": "2021-06-23",
+     "expiryDate": "2022-06-23",
+     "lastSeen": "2022-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "miipanel.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "miixpanel.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2023-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mikpanel.com",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mikpanel.net",
+     "createDate": "2014-06-06",
+     "expiryDate": "2015-06-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "milpanel.co",
+     "createDate": "2022-11-27",
+     "expiryDate": "2023-11-27",
+     "lastSeen": "2024-01-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "milpanel.com",
+     "createDate": "2022-05-13",
+     "expiryDate": "2023-05-13",
+     "lastSeen": "2023-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mimpanel.com",
+     "createDate": "2024-11-06",
+     "expiryDate": "2026-11-06",
+     "lastSeen": "2026-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "minpanel.com",
+     "createDate": "2023-12-26",
+     "expiryDate": "2027-12-26",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "minpanel.fun",
+     "createDate": "2026-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "minpanel.ru",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-08-07",
+     "lastSeen": "2025-07-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "minpanel.se",
+     "createDate": "2019-06-29",
+     "expiryDate": "2020-06-29",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "minxpanel.com",
+     "createDate": "2022-09-23",
+     "expiryDate": "2023-09-23",
+     "lastSeen": "2023-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.app",
+     "createDate": "2024-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2026-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.ar",
+     "createDate": "2026-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.biz",
+     "createDate": "2013-09-08",
+     "expiryDate": "2022-09-07",
+     "lastSeen": "2022-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.ca",
+     "createDate": "2024-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.cc",
+     "createDate": "2024-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.cf",
+     "lastSeen": "2022-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.cl",
+     "createDate": "2023-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.click",
+     "createDate": "2024-05-29",
+     "expiryDate": "2025-05-29",
+     "lastSeen": "2025-07-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.cloud",
+     "createDate": "2021-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 4,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWl4cGFuZWwuY2xvdWQiLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "mipanel.co",
+     "createDate": "2020-10-05",
+     "expiryDate": "2028-10-05",
+     "lastSeen": "2026-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.com",
+     "createDate": "2026-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.com.ar",
+     "createDate": "2026-08-07",
+     "expiryDate": "2027-08-07",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.com.es",
+     "lastSeen": "2024-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.com.mx",
+     "createDate": "2023-01-18",
+     "expiryDate": "2026-01-18",
+     "lastSeen": "2026-01-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.com.tr",
+     "createDate": "2024-12-31",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.eu",
+     "createDate": "2006-04-07",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.info",
+     "createDate": "2018-01-27",
+     "expiryDate": "2019-01-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.ir",
+     "lastSeen": "2022-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.it",
+     "createDate": "2025-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2026-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.live",
+     "createDate": "2020-07-07",
+     "expiryDate": "2021-07-07",
+     "lastSeen": "2020-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.me",
+     "createDate": "2023-01-18",
+     "expiryDate": "2025-01-18",
+     "lastSeen": "2024-02-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.mx",
+     "createDate": "2013-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.net",
+     "createDate": "2015-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.one",
+     "createDate": "2019-10-22",
+     "expiryDate": "2026-10-22",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.online",
+     "createDate": "2024-11-07",
+     "expiryDate": "2028-11-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.org",
+     "createDate": "2024-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.pro",
+     "createDate": "2018-12-14",
+     "expiryDate": "2019-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.pw",
+     "createDate": "2024-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.red",
+     "createDate": "2026-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.sbs",
+     "createDate": "2025-05-30",
+     "expiryDate": "2026-05-30",
+     "lastSeen": "2026-08-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.shop",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.site",
+     "createDate": "2026-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.social",
+     "createDate": "2023-09-09",
+     "expiryDate": "2024-09-09",
+     "lastSeen": "2024-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.store",
+     "createDate": "2026-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.stream",
+     "createDate": "2025-05-15",
+     "expiryDate": "2028-05-15",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.tk",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.top",
+     "createDate": "2025-03-04",
+     "expiryDate": "2026-03-04",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.tr",
+     "createDate": "2024-12-31",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-03-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.uk",
+     "createDate": "2026-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.uno",
+     "createDate": "2024-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.us",
+     "createDate": "2015-04-20",
+     "expiryDate": "2016-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mipanel.vip",
+     "createDate": "2026-09-09",
+     "expiryDate": "2027-09-09",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.website",
+     "createDate": "2018-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipanel.xyz",
+     "createDate": "2021-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mippanel.com",
+     "createDate": "2023-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mipxanel.com",
+     "createDate": "2024-12-17",
+     "expiryDate": "2027-12-17",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mirpanel.com",
+     "createDate": "2025-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mirpanel.ir",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mirpanel.my.id",
+     "createDate": "2024-12-16",
+     "expiryDate": "2025-12-16",
+     "lastSeen": "2026-02-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mirpanel.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "mirpanel.org",
+     "createDate": "2011-04-20",
+     "expiryDate": "2015-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mirpanel.ru",
+     "createDate": "2025-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mirpanel.xyz",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "mispanel.click",
+     "createDate": "2022-04-02",
+     "expiryDate": "2023-04-02",
+     "lastSeen": "2023-05-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mispanel.com",
+     "createDate": "2002-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mispanel.com.tr",
+     "createDate": "2026-02-21",
+     "expiryDate": "2028-02-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mispanel.ir",
+     "lastSeen": "2023-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mispanel.site",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mitpanel.com",
+     "createDate": "2012-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mitpanel.dk",
+     "createDate": "2011-12-08",
+     "expiryDate": "2027-12-31",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mitpanel.ir",
+     "lastSeen": "2024-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "miupanel.click",
+     "createDate": "2021-06-14",
+     "expiryDate": "2022-06-14",
+     "lastSeen": "2022-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "miupanel.cloud",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-04-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "miupanel.com",
+     "createDate": "2015-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "miupanel.it",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "miupanel.store",
+     "createDate": "2017-02-07",
+     "expiryDate": "2018-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "miuxpanel.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2024-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "miwpanel.com",
+     "createDate": "2018-07-28",
+     "expiryDate": "2019-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mix-panel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mix-panel.ro",
+     "createDate": "2022-03-23",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mix0anel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixanel.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixapanel.com",
+     "createDate": "2019-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-10-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixapnel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixepanel.com",
+     "createDate": "2014-11-17",
+     "expiryDate": "2015-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixipanel.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixoanel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2024-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpabel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpadel.club",
+     "createDate": "2020-04-25",
+     "expiryDate": "2021-04-25",
+     "lastSeen": "2020-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpadel.com",
+     "createDate": "2024-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpadel.de",
+     "createDate": "2026-04-21",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpadel.nu",
+     "createDate": "2022-01-09",
+     "expiryDate": "2023-01-09",
+     "lastSeen": "2023-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpadel.se",
+     "createDate": "2020-04-25",
+     "expiryDate": "2023-04-25",
+     "lastSeen": "2022-05-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpael.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2023-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpafel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpajel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2024-03-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpalel.com",
+     "createDate": "2024-12-16",
+     "expiryDate": "2025-12-16",
+     "lastSeen": "2024-12-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpamel.com",
+     "createDate": "2023-09-17",
+     "expiryDate": "2024-09-17",
+     "lastSeen": "2024-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanal.com",
+     "createDate": "2025-08-21",
+     "expiryDate": "2026-08-21",
+     "lastSeen": "2025-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanal.top",
+     "createDate": "2026-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpandel.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpandl.com",
+     "createDate": "2022-12-07",
+     "expiryDate": "2023-12-07",
+     "lastSeen": "2022-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpane.com",
+     "createDate": "2024-08-31",
+     "expiryDate": "2025-08-31",
+     "lastSeen": "2024-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpane1.com",
+     "createDate": "2023-06-12",
+     "expiryDate": "2024-06-12",
+     "lastSeen": "2024-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpaned.com",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2024-12-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpaneel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpaneh.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanek.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2024-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.ai",
+     "createDate": "2023-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2025-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.app",
+     "createDate": "2021-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.ar",
+     "createDate": "2021-11-18",
+     "expiryDate": "2024-11-17",
+     "lastSeen": "2024-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.be",
+     "createDate": "2019-07-19",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.biz",
+     "createDate": "2021-12-04",
+     "expiryDate": "2023-12-04",
+     "lastSeen": "2024-02-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.ca",
+     "createDate": "2019-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.cc",
+     "createDate": "2026-06-16",
+     "expiryDate": "2027-06-16",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.ch",
+     "createDate": "2010-02-13",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.click",
+     "createDate": "2021-06-23",
+     "expiryDate": "2023-06-23",
+     "lastSeen": "2022-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.cloud",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 5,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibXJ4cGFuZWwub3JnIiwiY3VycmVudFBhZ2UiOjV9",
+   "domains": [
+    {
+     "domainName": "mixpanel.club",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.cm",
+     "createDate": "2022-12-03",
+     "expiryDate": "2024-12-03",
+     "lastSeen": "2023-12-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.cn",
+     "createDate": "2025-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.co",
+     "createDate": "2025-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.co.in",
+     "createDate": "2014-01-21",
+     "expiryDate": "2023-01-21",
+     "lastSeen": "2023-02-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.co.kr",
+     "createDate": "2011-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.co.uk",
+     "createDate": "2023-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.com",
+     "createDate": "2007-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.com.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.com.br",
+     "createDate": "2022-11-24",
+     "expiryDate": "2023-11-24",
+     "lastSeen": "2023-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.com.cn",
+     "createDate": "2013-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.de",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.design",
+     "createDate": "2018-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.dev",
+     "createDate": "2019-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.engineering",
+     "createDate": "2020-01-04",
+     "expiryDate": "2021-01-04",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.es",
+     "lastSeen": "2025-10-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.eu",
+     "createDate": "2025-08-02",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.fr",
+     "createDate": "2026-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.guru",
+     "createDate": "2023-12-05",
+     "expiryDate": "2024-12-05",
+     "lastSeen": "2025-01-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.help",
+     "createDate": "2025-07-01",
+     "expiryDate": "2026-07-01",
+     "lastSeen": "2026-09-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.in",
+     "createDate": "2023-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.info",
+     "createDate": "2021-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.io",
+     "createDate": "2021-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.ir",
+     "lastSeen": "2025-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.it",
+     "createDate": "2025-09-23",
+     "expiryDate": "2027-09-23",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.jp",
+     "createDate": "2020-02-03",
+     "expiryDate": "2026-02-28",
+     "lastSeen": "2025-12-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.kr",
+     "createDate": "2011-09-26",
+     "expiryDate": "2026-09-26",
+     "lastSeen": "2025-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.life",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.live",
+     "createDate": "2026-01-10",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.md",
+     "createDate": "2026-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.me",
+     "createDate": "2026-08-07",
+     "expiryDate": "2027-08-07",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.net",
+     "createDate": "2009-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.nl",
+     "createDate": "2025-06-14",
+     "lastSeen": "2026-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.online",
+     "createDate": "2026-11-26",
+     "expiryDate": "2027-11-26",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.org",
+     "createDate": "2009-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.pro",
+     "createDate": "2021-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.quest",
+     "createDate": "2022-06-27",
+     "expiryDate": "2023-06-27",
+     "lastSeen": "2023-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.rest",
+     "createDate": "2025-08-08",
+     "expiryDate": "2026-08-08",
+     "lastSeen": "2026-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.ru",
+     "createDate": "2025-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.shop",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.si",
+     "createDate": "2026-09-27",
+     "expiryDate": "2027-09-27",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.site",
+     "createDate": "2023-07-10",
+     "expiryDate": "2025-07-10",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.store",
+     "createDate": "2026-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.support",
+     "createDate": "2026-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.tech",
+     "createDate": "2026-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.tk",
+     "lastSeen": "2023-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.top",
+     "createDate": "2024-01-22",
+     "expiryDate": "2025-01-22",
+     "lastSeen": "2025-04-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.uk",
+     "createDate": "2022-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.vip",
+     "createDate": "2023-10-07",
+     "expiryDate": "2024-10-07",
+     "lastSeen": "2024-11-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanel.work",
+     "createDate": "2025-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanel.xyz",
+     "createDate": "2026-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanelk.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanell.com",
+     "createDate": "2026-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanell.tech",
+     "createDate": "2022-09-20",
+     "expiryDate": "2023-09-20",
+     "lastSeen": "2023-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanelo.online",
+     "createDate": "2022-08-12",
+     "expiryDate": "2023-08-12",
+     "lastSeen": "2023-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanels.com",
+     "createDate": "2011-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanem.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2025-12-11",
+     "lastSeen": "2024-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanen.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanerl.com",
+     "createDate": "2025-04-07",
+     "expiryDate": "2026-04-07",
+     "lastSeen": "2025-04-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpangl.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanl.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanle.com",
+     "createDate": "2025-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2025-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpanlel.com",
+     "createDate": "2026-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanml.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpannel.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanrl.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2024-03-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpantel.com",
+     "createDate": "2022-10-25",
+     "expiryDate": "2023-10-25",
+     "lastSeen": "2022-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpanul.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpaoel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpapel.com",
+     "createDate": "2019-09-06",
+     "expiryDate": "2020-09-06",
+     "lastSeen": "2019-09-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpapel.com.br",
+     "createDate": "2012-09-07",
+     "expiryDate": "2030-09-07",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpasnel.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpawel.com",
+     "createDate": "2020-03-27",
+     "expiryDate": "2021-03-27",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpcnel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpenel.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2024-12-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpinel.com",
+     "createDate": "2022-12-07",
+     "expiryDate": "2023-12-07",
+     "lastSeen": "2024-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixplanel.com",
+     "createDate": "2019-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpnael.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2024-05-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpnel.com",
+     "createDate": "2021-08-28",
+     "expiryDate": "2022-08-28",
+     "lastSeen": "2021-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixpoanel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2024-03-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixpqnel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixqanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixranel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixspanel.com",
+     "createDate": "2024-09-23",
+     "expiryDate": "2025-09-23",
+     "lastSeen": "2025-11-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixtanel.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2025-12-04",
+     "lastSeen": "2024-12-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mixxanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mixxpanel.com",
+     "createDate": "2025-02-14",
+     "expiryDate": "2026-02-14",
+     "lastSeen": "2026-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "miypanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mizpanel.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2023-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "mizxpanel.com",
+     "createDate": "2023-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-07-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "mkixpanel.com",
+     "createDate": "2023-03-03",
+     "expiryDate": "2024-03-03",
+     "lastSeen": "2023-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mkxpanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mlxpanel.com",
+     "createDate": "2025-11-08",
+     "expiryDate": "2026-11-08",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mmxpanel.com",
+     "createDate": "2019-01-10",
+     "expiryDate": "2020-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "moxpanel.com",
+     "createDate": "2024-12-10",
+     "expiryDate": "2030-12-10",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mrxpanel.com",
+     "createDate": "2022-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mrxpanel.my.id",
+     "createDate": "2023-11-11",
+     "expiryDate": "2024-11-11",
+     "lastSeen": "2025-01-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "mrxpanel.net",
+     "createDate": "2020-06-05",
+     "expiryDate": "2023-06-05",
+     "lastSeen": "2023-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mrxpanel.org",
+     "createDate": "2020-06-09",
+     "expiryDate": "2021-06-09",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 516,
+   "currentPage": 6,
+   "totalPages": 6,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "mrxpanel.pro",
+     "createDate": "2023-12-21",
+     "expiryDate": "2024-12-21",
+     "lastSeen": "2025-02-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "muxpanel.com",
+     "createDate": "2026-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mvxpanel.com",
+     "createDate": "2023-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.cc",
+     "createDate": "2026-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.com",
+     "createDate": "2025-01-10",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.com.br",
+     "createDate": "2026-05-29",
+     "expiryDate": "2028-05-29",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.ir",
+     "lastSeen": "2024-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.it",
+     "createDate": "2022-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.net",
+     "createDate": "2010-12-13",
+     "expiryDate": "2014-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.pl",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.ru",
+     "createDate": "2025-10-21",
+     "expiryDate": "2027-10-21",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mxpanel.xyz",
+     "createDate": "2021-07-28",
+     "expiryDate": "2022-07-28",
+     "lastSeen": "2021-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "myxpanel.com",
+     "createDate": "2019-01-11",
+     "expiryDate": "2020-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "myxpanel.live",
+     "createDate": "2026-01-04",
+     "expiryDate": "2028-01-04",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "myxpanel.pro",
+     "createDate": "2024-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "myxpanel.top",
+     "createDate": "2026-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

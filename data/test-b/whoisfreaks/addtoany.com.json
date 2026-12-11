@@ -1,0 +1,1592 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 233,
+   "currentPage": 1,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiYWRkdG9idXkuc2hvcCIsImN1cnJlbnRQYWdlIjoxfQ==",
+   "domains": [
+    {
+     "domainName": "adatany.com",
+     "createDate": "2012-10-16",
+     "expiryDate": "2022-10-16",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "adatany.org",
+     "createDate": "2020-06-12",
+     "expiryDate": "2029-06-12",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "adatony.com",
+     "createDate": "2016-04-02",
+     "expiryDate": "2017-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "adatony.top",
+     "createDate": "2021-12-04",
+     "expiryDate": "2022-12-04",
+     "lastSeen": "2023-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "add-many.com",
+     "createDate": "2023-10-15",
+     "expiryDate": "2025-10-15",
+     "lastSeen": "2025-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "add-to-any.com",
+     "createDate": "2020-06-14",
+     "expiryDate": "2024-06-14",
+     "lastSeen": "2024-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "add2any.com",
+     "createDate": "2008-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addany.asia",
+     "createDate": "2014-11-19",
+     "expiryDate": "2015-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "addany.com",
+     "createDate": "2024-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "addany.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "addany.org",
+     "createDate": "2018-10-30",
+     "expiryDate": "2023-10-30",
+     "lastSeen": "2024-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "addany.xyz",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "addhony.com",
+     "createDate": "2020-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "addioan.com",
+     "createDate": "2021-07-30",
+     "expiryDate": "2024-07-30",
+     "lastSeen": "2024-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "addiodany.com",
+     "createDate": "2026-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.co",
+     "createDate": "2013-05-14",
+     "expiryDate": "2023-05-13",
+     "lastSeen": "2022-07-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloan.co.kr",
+     "createDate": "2024-11-14",
+     "expiryDate": "2025-11-14",
+     "lastSeen": "2025-01-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloan.com",
+     "createDate": "2007-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.info",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloan.net",
+     "createDate": "2013-05-14",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.online",
+     "createDate": "2021-05-04",
+     "expiryDate": "2022-05-04",
+     "lastSeen": "2022-06-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.shop",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-01-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloan.store",
+     "createDate": "2026-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.top",
+     "createDate": "2018-04-04",
+     "expiryDate": "2021-04-04",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloan.xyz",
+     "createDate": "2025-07-18",
+     "expiryDate": "2026-07-18",
+     "lastSeen": "2026-08-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloans.com",
+     "createDate": "2024-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addloans.in",
+     "createDate": "2023-02-24",
+     "expiryDate": "2024-02-24",
+     "lastSeen": "2024-02-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "addloans.xyz",
+     "createDate": "2025-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addmany.com",
+     "createDate": "2025-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "addmany.in",
+     "createDate": "2020-11-08",
+     "expiryDate": "2024-11-08",
+     "lastSeen": "2025-01-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "addmony.club",
+     "createDate": "2019-11-19",
+     "expiryDate": "2020-11-19",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "addmony.com",
+     "createDate": "2023-01-17",
+     "expiryDate": "2024-01-17",
+     "lastSeen": "2024-02-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "addmony.live",
+     "createDate": "2024-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "addoan.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "addonay.com",
+     "createDate": "2025-01-25",
+     "expiryDate": "2026-01-25",
+     "lastSeen": "2026-04-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "addonay.online",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2024-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addony.com",
+     "createDate": "2014-10-08",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "addony.net",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "addony.pl",
+     "createDate": "2019-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "addony.tk",
+     "lastSeen": "2023-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "addoony.com",
+     "createDate": "2012-08-03",
+     "expiryDate": "2027-08-03",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addoony.shop",
+     "createDate": "2024-06-15",
+     "expiryDate": "2025-06-15",
+     "lastSeen": "2025-07-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "addorny.com",
+     "createDate": "2020-08-04",
+     "expiryDate": "2021-08-04",
+     "lastSeen": "2020-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addroany.com",
+     "createDate": "2024-02-24",
+     "expiryDate": "2025-02-24",
+     "lastSeen": "2025-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addropny.com",
+     "createDate": "2014-05-25",
+     "expiryDate": "2015-05-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "addsany.world",
+     "createDate": "2019-04-11",
+     "expiryDate": "2020-04-11",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addsmany.com",
+     "createDate": "2013-07-29",
+     "expiryDate": "2014-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtan.co.uk",
+     "createDate": "2015-07-05",
+     "expiryDate": "2020-07-05",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtan.com",
+     "createDate": "2021-09-22",
+     "expiryDate": "2024-09-22",
+     "lastSeen": "2024-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtang.com",
+     "createDate": "2026-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtank.com",
+     "createDate": "2014-01-20",
+     "expiryDate": "2015-01-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtank.info",
+     "createDate": "2017-05-23",
+     "expiryDate": "2018-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtank.lol",
+     "createDate": "2017-03-21",
+     "expiryDate": "2018-03-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtank.quest",
+     "createDate": "2021-10-24",
+     "expiryDate": "2022-10-24",
+     "lastSeen": "2022-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtank.xyz",
+     "createDate": "2021-10-13",
+     "expiryDate": "2022-10-13",
+     "lastSeen": "2022-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtanu.com",
+     "createDate": "2026-05-12",
+     "expiryDate": "2027-05-12",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtany.com",
+     "createDate": "2014-03-05",
+     "expiryDate": "2016-03-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "addthank.shop",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addthank.xyz",
+     "createDate": "2026-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addthant.com",
+     "createDate": "2022-01-06",
+     "expiryDate": "2023-01-06",
+     "lastSeen": "2023-02-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtiny.com",
+     "createDate": "2026-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtiny.house",
+     "createDate": "2022-08-19",
+     "expiryDate": "2023-08-19",
+     "lastSeen": "2023-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoa.top",
+     "createDate": "2021-03-28",
+     "expiryDate": "2022-03-28",
+     "lastSeen": "2022-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoad.com",
+     "createDate": "2018-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoad.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoad.us",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoadd.com",
+     "createDate": "2026-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoadd.men",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoadd.net",
+     "createDate": "2017-05-11",
+     "expiryDate": "2018-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoads.com",
+     "createDate": "2022-09-03",
+     "expiryDate": "2026-09-03",
+     "lastSeen": "2026-10-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoai.com",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoall.com",
+     "createDate": "2010-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoan.com",
+     "createDate": "2013-10-29",
+     "expiryDate": "2014-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoanny.com",
+     "createDate": "2021-06-28",
+     "expiryDate": "2022-06-28",
+     "lastSeen": "2022-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoansy.com",
+     "createDate": "2022-09-08",
+     "expiryDate": "2023-09-08",
+     "lastSeen": "2023-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.co",
+     "createDate": "2026-03-20",
+     "expiryDate": "2027-03-20",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.com",
+     "createDate": "2006-03-10",
+     "expiryDate": "2027-03-10",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.com.de",
+     "createDate": "2024-10-29",
+     "expiryDate": "2025-10-29",
+     "lastSeen": "2025-12-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.info",
+     "createDate": "2023-02-02",
+     "expiryDate": "2026-02-02",
+     "lastSeen": "2025-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.io",
+     "createDate": "2018-01-16",
+     "expiryDate": "2023-01-16",
+     "lastSeen": "2023-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.me",
+     "createDate": "2024-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2025-09-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.monster",
+     "createDate": "2023-02-17",
+     "expiryDate": "2024-02-17",
+     "lastSeen": "2024-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.my",
+     "createDate": "2025-03-14",
+     "expiryDate": "2026-03-14",
+     "lastSeen": "2026-05-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.net",
+     "createDate": "2020-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.org",
+     "createDate": "2010-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.pl",
+     "createDate": "2024-03-13",
+     "expiryDate": "2025-04-12",
+     "lastSeen": "2025-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.review",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoany.social",
+     "createDate": "2025-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.uk.com",
+     "createDate": "2025-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.us.com",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoany.xyz",
+     "lastSeen": "2024-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoapp.com",
+     "createDate": "2010-08-13",
+     "expiryDate": "2024-11-14",
+     "lastSeen": "2024-12-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoart.com",
+     "createDate": "2026-05-23",
+     "expiryDate": "2031-05-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoart.in",
+     "createDate": "2023-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoasny.com",
+     "createDate": "2012-03-20",
+     "expiryDate": "2015-03-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtobank.com",
+     "createDate": "2021-08-23",
+     "expiryDate": "2022-08-23",
+     "lastSeen": "2022-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtobuy.com",
+     "createDate": "2014-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtobuy.in",
+     "createDate": "2014-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtobuy.org",
+     "createDate": "2015-08-21",
+     "expiryDate": "2016-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtobuy.shop",
+     "createDate": "2023-07-16",
+     "expiryDate": "2024-07-16",
+     "lastSeen": "2024-08-28",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 233,
+   "currentPage": 2,
+   "totalPages": 3,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoiYXRvYW55LnVrIiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "addtobuy.us",
+     "createDate": "2015-03-18",
+     "expiryDate": "2016-03-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtobuy.xyz",
+     "createDate": "2015-11-20",
+     "expiryDate": "2016-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoday.com",
+     "createDate": "2016-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoday.info",
+     "createDate": "2017-06-29",
+     "expiryDate": "2018-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoday.xyz",
+     "createDate": "2025-11-25",
+     "expiryDate": "2026-11-25",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtodnc.com",
+     "createDate": "2016-06-16",
+     "expiryDate": "2017-06-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoeasy.com",
+     "createDate": "2020-07-30",
+     "expiryDate": "2021-07-30",
+     "lastSeen": "2020-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoeng.com",
+     "createDate": "2023-06-05",
+     "expiryDate": "2026-06-05",
+     "lastSeen": "2026-08-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtofan.com",
+     "createDate": "2021-08-19",
+     "expiryDate": "2022-08-19",
+     "lastSeen": "2021-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoinc.com",
+     "createDate": "2005-10-17",
+     "expiryDate": "2028-10-17",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoly.com",
+     "createDate": "2022-07-11",
+     "expiryDate": "2023-07-11",
+     "lastSeen": "2023-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomany.com",
+     "createDate": "2009-04-20",
+     "expiryDate": "2027-04-20",
+     "lastSeen": "2026-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.co.uk",
+     "createDate": "2013-05-13",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.com",
+     "createDate": "2015-11-05",
+     "expiryDate": "2026-11-05",
+     "lastSeen": "2025-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.mortgage",
+     "createDate": "2020-03-02",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.net",
+     "createDate": "2009-08-12",
+     "expiryDate": "2014-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.shop",
+     "createDate": "2020-07-06",
+     "expiryDate": "2023-07-06",
+     "lastSeen": "2023-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtomy.uk",
+     "createDate": "2017-10-16",
+     "expiryDate": "2020-10-16",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "addton.co",
+     "createDate": "2025-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-07-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "addton.com",
+     "createDate": "2017-12-04",
+     "expiryDate": "2026-12-04",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "addton.in.th",
+     "createDate": "2024-08-27",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addton.io",
+     "createDate": "2025-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtonay.com",
+     "createDate": "2019-09-16",
+     "expiryDate": "2020-09-16",
+     "lastSeen": "2019-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtone.com",
+     "createDate": "2024-10-29",
+     "expiryDate": "2025-10-29",
+     "lastSeen": "2024-10-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtone.net",
+     "createDate": "2022-01-25",
+     "expiryDate": "2023-01-25",
+     "lastSeen": "2023-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtony.com",
+     "createDate": "2009-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtooany.com",
+     "createDate": "2021-07-03",
+     "expiryDate": "2023-07-03",
+     "lastSeen": "2023-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoon.com",
+     "createDate": "2022-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoon.site",
+     "createDate": "2023-12-19",
+     "expiryDate": "2024-12-19",
+     "lastSeen": "2025-02-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoons.com",
+     "createDate": "2009-01-06",
+     "expiryDate": "2014-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtopay.com",
+     "createDate": "2021-08-31",
+     "expiryDate": "2029-09-01",
+     "lastSeen": "2025-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtory.com",
+     "createDate": "2021-03-24",
+     "expiryDate": "2022-03-24",
+     "lastSeen": "2022-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtowant.com",
+     "createDate": "2012-10-12",
+     "expiryDate": "2014-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtowant.net",
+     "createDate": "2012-10-12",
+     "expiryDate": "2014-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtown.com",
+     "createDate": "2018-04-19",
+     "expiryDate": "2024-04-19",
+     "lastSeen": "2024-06-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtown.xyz",
+     "createDate": "2026-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoy.com",
+     "createDate": "2025-07-23",
+     "expiryDate": "2026-07-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoy.icu",
+     "createDate": "2025-06-19",
+     "expiryDate": "2026-06-19",
+     "lastSeen": "2026-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "addtoy.shop",
+     "createDate": "2020-11-25",
+     "expiryDate": "2021-11-25",
+     "lastSeen": "2020-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoy.top",
+     "createDate": "2016-08-11",
+     "expiryDate": "2017-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtoy.xyz",
+     "createDate": "2026-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtran.com",
+     "createDate": "2004-08-18",
+     "expiryDate": "2029-08-18",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtran.org",
+     "createDate": "2009-08-18",
+     "expiryDate": "2029-08-18",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtrang.com",
+     "createDate": "2015-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtrans.com",
+     "createDate": "2002-04-03",
+     "expiryDate": "2028-04-03",
+     "lastSeen": "2024-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtrans.de",
+     "createDate": "2009-06-08",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "addtuan.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "addyonny.com",
+     "createDate": "2018-10-04",
+     "expiryDate": "2019-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "adetony.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "adhtoay.com.cn",
+     "createDate": "2026-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "aditiany.com",
+     "createDate": "2010-10-12",
+     "expiryDate": "2028-10-12",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "admtony.fr",
+     "createDate": "2025-10-16",
+     "expiryDate": "2028-10-16",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "adntony.com",
+     "createDate": "2019-12-08",
+     "expiryDate": "2020-12-08",
+     "lastSeen": "2019-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "adstany.com",
+     "createDate": "2024-08-08",
+     "expiryDate": "2025-08-08",
+     "lastSeen": "2025-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "adstony.com",
+     "createDate": "2024-04-08",
+     "expiryDate": "2025-04-08",
+     "lastSeen": "2025-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "adtoan.com",
+     "createDate": "2023-08-15",
+     "expiryDate": "2028-08-15",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "adtoany.com",
+     "createDate": "2008-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "adtoay.club",
+     "createDate": "2024-09-11",
+     "expiryDate": "2025-09-11",
+     "lastSeen": "2025-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "adtonay.com",
+     "createDate": "2021-05-05",
+     "expiryDate": "2023-05-05",
+     "lastSeen": "2023-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "adtony.com",
+     "createDate": "2025-09-29",
+     "expiryDate": "2026-09-29",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "adtony.top",
+     "createDate": "2026-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "aggtoany.com",
+     "createDate": "2023-03-25",
+     "expiryDate": "2024-03-25",
+     "lastSeen": "2024-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "aidoany.com",
+     "createDate": "2026-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "aidtomany.com",
+     "createDate": "2010-08-28",
+     "expiryDate": "2014-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "aidtomany.org",
+     "createDate": "2010-08-29",
+     "expiryDate": "2014-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "aidtony.dpdns.org",
+     "createDate": "2026-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "aidtony.qzz.io",
+     "createDate": "2026-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "aitoany.com",
+     "createDate": "2023-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "aitoany.men",
+     "createDate": "2023-05-14",
+     "expiryDate": "2024-05-14",
+     "lastSeen": "2024-06-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "alltoany.com",
+     "createDate": "2025-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "andoany.com",
+     "createDate": "2020-07-11",
+     "expiryDate": "2025-07-11",
+     "lastSeen": "2024-08-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "andoany.net",
+     "createDate": "2012-03-29",
+     "expiryDate": "2015-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "andtoand.club",
+     "createDate": "2019-01-20",
+     "expiryDate": "2020-01-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "andtoand.com",
+     "createDate": "2007-01-05",
+     "expiryDate": "2028-01-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "andtoand.kr",
+     "createDate": "2023-12-22",
+     "expiryDate": "2026-12-22",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "andtonny.com",
+     "createDate": "2026-11-08",
+     "expiryDate": "2027-11-08",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "andtony.com",
+     "createDate": "2025-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.ai",
+     "createDate": "2024-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.app",
+     "createDate": "2026-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.biz",
+     "createDate": "2002-08-28",
+     "expiryDate": "2027-08-27",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.cn",
+     "createDate": "2024-12-05",
+     "expiryDate": "2028-12-05",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.com",
+     "createDate": "2003-07-23",
+     "expiryDate": "2017-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.dev",
+     "createDate": "2026-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.digital",
+     "createDate": "2015-07-22",
+     "expiryDate": "2018-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.eu",
+     "lastSeen": "2025-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "anytoany.fun",
+     "createDate": "2026-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.info",
+     "createDate": "2015-09-30",
+     "expiryDate": "2016-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.io",
+     "createDate": "2022-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.net",
+     "createDate": "2024-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.online",
+     "createDate": "2025-09-26",
+     "expiryDate": "2028-09-26",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.org",
+     "createDate": "2025-06-25",
+     "expiryDate": "2026-06-25",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.ru",
+     "createDate": "2026-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.tech",
+     "createDate": "2026-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.us",
+     "createDate": "2025-12-24",
+     "expiryDate": "2027-12-24",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "anytoany.xyz",
+     "createDate": "2025-12-24",
+     "expiryDate": "2026-12-24",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "apptoany.com",
+     "createDate": "2014-01-31",
+     "expiryDate": "2015-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "arttoany.com",
+     "createDate": "2026-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "atoany.com",
+     "createDate": "2011-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "atoany.net",
+     "createDate": "2024-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "atoany.uk",
+     "createDate": "2024-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 233,
+   "currentPage": 3,
+   "totalPages": 3,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "audioany.com",
+     "createDate": "2024-07-20",
+     "expiryDate": "2028-07-20",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "audioany.xyz",
+     "createDate": "2017-01-13",
+     "expiryDate": "2018-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "audtocny.com",
+     "createDate": "2018-07-17",
+     "expiryDate": "2019-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.ai",
+     "createDate": "2026-08-23",
+     "expiryDate": "2028-08-23",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.app",
+     "createDate": "2024-03-06",
+     "expiryDate": "2025-03-06",
+     "lastSeen": "2025-04-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "autoany.cf",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.chat",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.cloud",
+     "createDate": "2024-03-06",
+     "expiryDate": "2025-03-06",
+     "lastSeen": "2025-04-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "autoany.com",
+     "createDate": "2009-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.fit",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.ga",
+     "lastSeen": "2023-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "autoany.gq",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.info",
+     "createDate": "2025-08-19",
+     "expiryDate": "2026-08-19",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.ink",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.io",
+     "createDate": "2025-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.live",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.me",
+     "createDate": "2018-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.ml",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "autoany.net",
+     "createDate": "2012-08-07",
+     "expiryDate": "2017-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.online",
+     "createDate": "2025-08-19",
+     "expiryDate": "2026-08-19",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.org",
+     "createDate": "2025-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.ru",
+     "createDate": "2025-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.site",
+     "createDate": "2025-08-19",
+     "expiryDate": "2026-08-19",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.space",
+     "createDate": "2025-08-19",
+     "expiryDate": "2026-08-19",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.store",
+     "createDate": "2025-12-05",
+     "expiryDate": "2027-12-05",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.tk",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.us",
+     "createDate": "2018-10-03",
+     "expiryDate": "2027-10-03",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.work",
+     "createDate": "2025-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.world",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "autoany.xyz",
+     "createDate": "2025-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "avdtoxany.com",
+     "createDate": "2013-10-24",
+     "expiryDate": "2014-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "avtoany.ru",
+     "createDate": "2014-11-16",
+     "expiryDate": "2024-12-17",
+     "lastSeen": "2023-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "axdtozny.com",
+     "createDate": "2014-12-06",
+     "expiryDate": "2015-12-06",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,13 @@
+fuzzer,domain,dns_a,dns_mx,dns_ns
+*original,newrelic.com,151.101.130.217,alt1.aspmx.l.google.com,dns1.p07.nsone.net
+addition,newrelics.com,66.96.130.5,mx.newrelics.com,ns1.ipower.com
+bitsquatting,neurelic.com,15.197.148.33,,ns55.domaincontrol.com
+homoglyph,mewrelic.com,16.15.173.48,,ns-12.awsdns-01.com
+homoglyph,nevvrelic.com,217.19.248.132,,dns1.idp365.net
+homoglyph,newreilc.com,,,dns1.idp365.net
+hyphenation,new-relic.com,,,dns1.p06.nsone.net
+insertion,newsrelic.com,216.239.32.21,mx.zoho.com,dns1.bigrock.in
+insertion,newrrelic.com,52.54.37.95,,dns.rebel.com
+omission,newrelc.com,217.19.248.132,mail.idp365.net,dns1.idp365.net
+omission,newreli.com,,,dns1.p09.nsone.net
+repetition,newrellic.com,,,dns1.idp365.net

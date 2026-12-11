@@ -1,0 +1,2850 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 438,
+   "currentPage": 1,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidC1vbmxpbWUudXMiLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "t--online.biz",
+     "createDate": "2004-02-03",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t--online.com",
+     "createDate": "2022-10-11",
+     "expiryDate": "2023-10-11",
+     "lastSeen": "2023-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t--online.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t--online.info",
+     "createDate": "2022-09-17",
+     "expiryDate": "2023-09-17",
+     "lastSeen": "2023-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "t--online.net",
+     "createDate": "2004-02-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t--online.org",
+     "createDate": "2004-02-03",
+     "expiryDate": "2015-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-0nline.biz",
+     "createDate": "2004-01-29",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-0nline.com",
+     "createDate": "2023-06-23",
+     "expiryDate": "2024-06-23",
+     "lastSeen": "2024-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-0nline.de",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-0nline.net",
+     "createDate": "2022-02-09",
+     "expiryDate": "2023-02-09",
+     "lastSeen": "2022-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-0nline.org",
+     "createDate": "2004-01-29",
+     "expiryDate": "2015-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-1online.com",
+     "createDate": "2019-06-12",
+     "expiryDate": "2025-06-12",
+     "lastSeen": "2025-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-9nline.de",
+     "createDate": "2023-11-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-9online.de",
+     "lastSeen": "2024-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-anline.com",
+     "createDate": "2013-12-03",
+     "expiryDate": "2015-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-conline.com",
+     "createDate": "2023-01-03",
+     "expiryDate": "2024-01-03",
+     "lastSeen": "2024-02-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-donline.com",
+     "createDate": "2004-10-13",
+     "expiryDate": "2024-10-13",
+     "lastSeen": "2024-11-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-donline.live",
+     "createDate": "2025-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-donline.site",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-enline.de",
+     "lastSeen": "2026-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-gonline.de",
+     "lastSeen": "2024-07-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-inline.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ionline.de",
+     "lastSeen": "2024-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-knline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-konline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-lnline.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-lonline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-monline.com",
+     "createDate": "2024-02-12",
+     "expiryDate": "2025-02-12",
+     "lastSeen": "2025-03-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-noline.de",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-o0nline.de",
+     "lastSeen": "2024-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-o9nline.de",
+     "lastSeen": "2024-01-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-obline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-obnline.de",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ofline.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-ohline.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ohnline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oinline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ojline.de",
+     "createDate": "2024-07-14",
+     "lastSeen": "2026-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-ojnline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oknline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-olline.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-olnine.de",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-olnline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-omline.com",
+     "createDate": "2025-02-05",
+     "expiryDate": "2026-02-05",
+     "lastSeen": "2026-04-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-omline.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-omline.net",
+     "createDate": "2011-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-omline.org",
+     "createDate": "2021-09-16",
+     "expiryDate": "2022-09-16",
+     "lastSeen": "2021-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-omnline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-on-line.de",
+     "createDate": "2006-05-25",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-on-line.hu",
+     "createDate": "2004-11-08",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-on-line.net",
+     "createDate": "2003-09-11",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-on1ine.com",
+     "createDate": "2026-09-11",
+     "expiryDate": "2027-09-11",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-on1ine.de",
+     "lastSeen": "2022-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-on1ine.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onbline.de",
+     "createDate": "2022-06-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oneline.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oneline.help",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oneline.site",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oneline.top",
+     "createDate": "2026-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onhline.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniine.com",
+     "createDate": "2022-02-09",
+     "expiryDate": "2027-02-09",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniine.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniine.net",
+     "createDate": "2026-06-23",
+     "expiryDate": "2027-06-23",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniine.org",
+     "createDate": "2019-03-16",
+     "expiryDate": "2023-03-16",
+     "lastSeen": "2022-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniline.biz",
+     "createDate": "2013-09-03",
+     "expiryDate": "2014-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oniline.us",
+     "createDate": "2016-06-10",
+     "expiryDate": "2017-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onilne.com",
+     "createDate": "2019-05-14",
+     "expiryDate": "2027-05-14",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onilne.cz",
+     "createDate": "2017-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onilne.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onilne.net",
+     "createDate": "2009-12-30",
+     "expiryDate": "2015-12-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onjline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onkine.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onkline.de",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onl8ne.de",
+     "createDate": "2008-05-06",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onl9ne.de",
+     "createDate": "2023-11-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onleine.com",
+     "createDate": "2004-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onleine.de",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlene.de",
+     "createDate": "2022-06-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onli9ne.de",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlibe.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlibne.de",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlien.cfd",
+     "createDate": "2021-12-02",
+     "expiryDate": "2022-12-02",
+     "lastSeen": "2023-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlien.com",
+     "createDate": "2024-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2025-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlien.de",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlien.net",
+     "createDate": "2024-09-19",
+     "expiryDate": "2025-09-19",
+     "lastSeen": "2025-11-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onliene.de",
+     "lastSeen": "2026-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlihe.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlihne.de",
+     "createDate": "2012-04-18",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onliine.com",
+     "createDate": "2021-11-17",
+     "expiryDate": "2022-11-17",
+     "lastSeen": "2023-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onliine.de",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onliine.gq",
+     "lastSeen": "2023-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onliine.net",
+     "createDate": "2014-06-20",
+     "expiryDate": "2015-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlije.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlijne.de",
+     "createDate": "2010-02-03",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlikne.de",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlilne.de",
+     "createDate": "2008-09-19",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlime.com",
+     "createDate": "2024-08-29",
+     "expiryDate": "2025-08-29",
+     "lastSeen": "2025-10-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlime.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlime.us",
+     "createDate": "2015-07-15",
+     "expiryDate": "2016-07-14",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 438,
+   "currentPage": 2,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidC1vbmxpbmUubmV0IiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "t-onlimne.de",
+     "createDate": "2019-06-04",
+     "lastSeen": "2026-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlin3.de",
+     "createDate": "2008-05-06",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlin4.de",
+     "createDate": "2023-11-24",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlina.com",
+     "createDate": "2018-01-29",
+     "expiryDate": "2019-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlina.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinbe.de",
+     "createDate": "2007-05-10",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinc.com",
+     "createDate": "2022-08-01",
+     "expiryDate": "2023-08-01",
+     "lastSeen": "2023-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlind.de",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinde.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinde.net",
+     "createDate": "2018-01-18",
+     "expiryDate": "2019-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.agency",
+     "createDate": "2024-09-16",
+     "expiryDate": "2025-09-16",
+     "lastSeen": "2025-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ai",
+     "createDate": "2023-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.app",
+     "createDate": "2018-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.asia",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.at",
+     "createDate": "2000-08-25",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.au",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ba",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.be",
+     "createDate": "1999-11-01",
+     "lastSeen": "2026-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.bet",
+     "createDate": "2023-05-24",
+     "expiryDate": "2025-05-24",
+     "lastSeen": "2024-06-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.bg",
+     "lastSeen": "2024-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.bio",
+     "createDate": "2022-10-06",
+     "expiryDate": "2023-10-06",
+     "lastSeen": "2022-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.biz",
+     "createDate": "2002-03-27",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.biz.id",
+     "createDate": "2026-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.blog",
+     "createDate": "2024-09-04",
+     "expiryDate": "2025-09-04",
+     "lastSeen": "2025-11-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.ca",
+     "createDate": "2026-07-06",
+     "expiryDate": "2027-07-06",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cam",
+     "createDate": "2023-06-16",
+     "expiryDate": "2024-06-16",
+     "lastSeen": "2024-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.casa",
+     "createDate": "2021-01-11",
+     "expiryDate": "2022-01-11",
+     "lastSeen": "2022-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cc",
+     "createDate": "2002-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cd",
+     "createDate": "2021-01-15",
+     "expiryDate": "2024-06-30",
+     "lastSeen": "2025-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ch",
+     "createDate": "1998-09-22",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.click",
+     "createDate": "2026-07-14",
+     "expiryDate": "2027-07-14",
+     "lastSeen": "2026-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cloud",
+     "createDate": "2026-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.club",
+     "createDate": "2022-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2024-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cm",
+     "createDate": "2021-12-25",
+     "expiryDate": "2022-12-25",
+     "lastSeen": "2022-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cn",
+     "createDate": "2003-03-17",
+     "expiryDate": "2026-03-17",
+     "lastSeen": "2026-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.co",
+     "createDate": "2025-06-05",
+     "expiryDate": "2026-06-05",
+     "lastSeen": "2026-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.co.at",
+     "createDate": "2000-08-25",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.co.hu",
+     "createDate": "2003-07-28",
+     "expiryDate": "2026-07-30",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.co.uk",
+     "createDate": "2004-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.com",
+     "createDate": "1997-12-26",
+     "expiryDate": "2027-12-25",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.com.cn",
+     "createDate": "2025-01-06",
+     "expiryDate": "2027-01-06",
+     "lastSeen": "2026-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.com.de",
+     "createDate": "2026-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.com.fr",
+     "createDate": "2008-03-28",
+     "expiryDate": "2026-04-04",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.com.tr",
+     "createDate": "2004-06-25",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.company",
+     "createDate": "2023-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.cz",
+     "createDate": "2001-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.de",
+     "createDate": "1995-08-17",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.de.com",
+     "createDate": "2025-07-23",
+     "expiryDate": "2026-07-23",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.delivery",
+     "createDate": "2020-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.dev",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.digital",
+     "createDate": "2020-11-24",
+     "expiryDate": "2021-11-24",
+     "lastSeen": "2020-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.dk",
+     "createDate": "1998-10-31",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ee",
+     "createDate": "2010-07-04",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.email",
+     "createDate": "2015-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.es",
+     "createDate": "2002-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.eu",
+     "createDate": "2006-03-15",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.fi",
+     "createDate": "2004-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.fm",
+     "createDate": "2002-08-16",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.forum",
+     "createDate": "2026-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.forum.hu",
+     "createDate": "2004-11-08",
+     "expiryDate": "2026-11-08",
+     "lastSeen": "2025-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.fr",
+     "createDate": "2007-06-25",
+     "expiryDate": "2026-03-26",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.fun",
+     "createDate": "2022-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2023-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.gl",
+     "createDate": "2009-09-07",
+     "expiryDate": "2027-01-01",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.gr",
+     "createDate": "2001-04-19",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.group",
+     "createDate": "2018-07-26",
+     "expiryDate": "2019-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.help",
+     "createDate": "2025-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-09-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.hu",
+     "createDate": "2000-03-22",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.icu",
+     "createDate": "2022-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2023-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ie",
+     "createDate": "2002-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.info",
+     "createDate": "2001-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.info.hu",
+     "createDate": "2004-11-08",
+     "expiryDate": "2026-11-08",
+     "lastSeen": "2025-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ink",
+     "createDate": "2022-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2024-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.international",
+     "createDate": "2016-02-02",
+     "expiryDate": "2017-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.io",
+     "createDate": "2025-04-10",
+     "expiryDate": "2026-04-10",
+     "lastSeen": "2026-02-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ir",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.is",
+     "createDate": "2004-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.it",
+     "createDate": "2000-02-02",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.jobs",
+     "createDate": "2025-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.kg",
+     "createDate": "2004-03-26",
+     "expiryDate": "2020-04-18",
+     "lastSeen": "2020-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.kim",
+     "createDate": "2023-08-15",
+     "expiryDate": "2024-08-15",
+     "lastSeen": "2024-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.koeln",
+     "createDate": "2020-12-18",
+     "expiryDate": "2027-12-18",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.li",
+     "createDate": "1999-10-26",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.life",
+     "createDate": "2022-08-20",
+     "expiryDate": "2023-08-20",
+     "lastSeen": "2023-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.link",
+     "createDate": "2021-01-15",
+     "expiryDate": "2023-01-15",
+     "lastSeen": "2022-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.live",
+     "createDate": "2026-04-05",
+     "expiryDate": "2027-04-05",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.lk",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.lol",
+     "createDate": "2026-10-24",
+     "expiryDate": "2027-10-24",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.love",
+     "createDate": "2022-11-12",
+     "expiryDate": "2023-11-12",
+     "lastSeen": "2024-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.lt",
+     "createDate": "2000-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ltd",
+     "createDate": "2025-10-21",
+     "expiryDate": "2026-10-21",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.lu",
+     "createDate": "2002-01-14",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.lv",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.md",
+     "createDate": "2000-04-18",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.mk",
+     "createDate": "2008-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.mobi",
+     "createDate": "2006-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.monster",
+     "createDate": "2021-01-11",
+     "expiryDate": "2022-01-11",
+     "lastSeen": "2022-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.mt",
+     "createDate": "2020-09-15",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.my",
+     "createDate": "2026-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.name",
+     "createDate": "2004-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.net",
+     "createDate": "1997-11-12",
+     "expiryDate": "2026-11-11",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 438,
+   "currentPage": 3,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidC1vbmxpbm5lLmNvbSIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "t-online.network",
+     "createDate": "2023-06-19",
+     "expiryDate": "2024-06-19",
+     "lastSeen": "2024-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.news",
+     "createDate": "2019-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.nl",
+     "createDate": "2000-08-09",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.no",
+     "createDate": "2017-09-20",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.nu",
+     "createDate": "2020-01-24",
+     "expiryDate": "2021-01-24",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.observer",
+     "createDate": "2023-11-11",
+     "expiryDate": "2024-11-11",
+     "lastSeen": "2024-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.one",
+     "createDate": "2025-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.online",
+     "createDate": "2024-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.or.at",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.org",
+     "createDate": "1997-12-03",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.org.uk",
+     "createDate": "2004-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ovh",
+     "createDate": "2018-05-13",
+     "expiryDate": "2023-05-13",
+     "lastSeen": "2023-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.pages.dev",
+     "lastSeen": "2025-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.pics",
+     "createDate": "2023-06-16",
+     "expiryDate": "2024-06-16",
+     "lastSeen": "2024-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.pl",
+     "createDate": "1999-11-25",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.plus",
+     "createDate": "2021-03-04",
+     "expiryDate": "2023-03-04",
+     "lastSeen": "2022-03-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.pro",
+     "createDate": "2017-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.pt",
+     "createDate": "2002-01-26",
+     "expiryDate": "2027-01-02",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.quest",
+     "createDate": "2024-03-08",
+     "expiryDate": "2025-03-08",
+     "lastSeen": "2025-04-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.red",
+     "createDate": "2023-10-30",
+     "expiryDate": "2024-10-30",
+     "lastSeen": "2024-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.reisen",
+     "createDate": "2016-06-26",
+     "expiryDate": "2017-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ro",
+     "createDate": "2000-06-26",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.rs",
+     "createDate": "2008-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.rsvp",
+     "createDate": "2023-08-18",
+     "expiryDate": "2024-08-18",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.ru",
+     "createDate": "2000-03-14",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.sale",
+     "createDate": "2026-03-23",
+     "expiryDate": "2027-03-23",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.sd",
+     "createDate": "2005-09-15",
+     "expiryDate": "2027-09-15",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.se",
+     "createDate": "2004-02-26",
+     "expiryDate": "2027-02-26",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.servepics.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.services",
+     "createDate": "2017-07-25",
+     "expiryDate": "2018-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.shop",
+     "createDate": "2016-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.shop.hu",
+     "createDate": "2004-11-08",
+     "expiryDate": "2027-11-08",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.si",
+     "createDate": "2005-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.site",
+     "createDate": "2026-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.sk",
+     "createDate": "2003-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.sm",
+     "createDate": "2005-05-17",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.space",
+     "createDate": "2024-06-01",
+     "expiryDate": "2025-06-01",
+     "lastSeen": "2024-08-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.store",
+     "createDate": "2025-05-14",
+     "expiryDate": "2026-05-14",
+     "lastSeen": "2026-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.su",
+     "createDate": "2024-01-03",
+     "expiryDate": "2025-01-03",
+     "lastSeen": "2025-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.support",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.surf",
+     "createDate": "2021-01-11",
+     "expiryDate": "2024-01-11",
+     "lastSeen": "2024-02-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.team",
+     "createDate": "2026-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.tech",
+     "createDate": "2022-07-19",
+     "expiryDate": "2024-07-19",
+     "lastSeen": "2024-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.tel",
+     "createDate": "2009-01-22",
+     "expiryDate": "2027-03-22",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.tk",
+     "lastSeen": "2023-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.to",
+     "createDate": "2025-06-03",
+     "expiryDate": "2030-06-03",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.top",
+     "createDate": "2025-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.tv",
+     "createDate": "2000-06-16",
+     "expiryDate": "2026-06-16",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.ua",
+     "createDate": "2003-07-28",
+     "expiryDate": "2027-07-28",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.uk",
+     "createDate": "2018-05-30",
+     "expiryDate": "2023-05-30",
+     "lastSeen": "2022-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.uno",
+     "createDate": "2023-11-12",
+     "expiryDate": "2024-11-12",
+     "lastSeen": "2025-01-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.us",
+     "createDate": "2002-04-19",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.uz",
+     "createDate": "2006-07-17",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.vin",
+     "createDate": "2023-03-09",
+     "expiryDate": "2024-03-09",
+     "lastSeen": "2024-05-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.vip",
+     "createDate": "2025-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.website",
+     "createDate": "2023-06-17",
+     "expiryDate": "2024-06-17",
+     "lastSeen": "2024-08-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.wiki",
+     "createDate": "2018-06-18",
+     "expiryDate": "2027-06-18",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.work",
+     "createDate": "2021-01-11",
+     "expiryDate": "2024-01-11",
+     "lastSeen": "2024-02-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.world",
+     "createDate": "2023-08-09",
+     "expiryDate": "2024-08-09",
+     "lastSeen": "2024-10-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online.ws",
+     "createDate": "2002-05-10",
+     "expiryDate": "2027-05-10",
+     "lastSeen": "2026-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online.xyz",
+     "createDate": "2025-09-13",
+     "expiryDate": "2026-09-13",
+     "lastSeen": "2026-11-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online1.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online3.de",
+     "createDate": "2010-03-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online4.de",
+     "createDate": "2026-05-13",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online5.de",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online5.help",
+     "createDate": "2026-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-online5.site",
+     "createDate": "2023-11-21",
+     "expiryDate": "2024-11-21",
+     "lastSeen": "2023-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-online7.de",
+     "createDate": "2026-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlined.be",
+     "createDate": "2013-02-18",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlined.com",
+     "createDate": "2015-03-10",
+     "expiryDate": "2016-03-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlined.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinee.com",
+     "createDate": "2022-05-11",
+     "expiryDate": "2023-05-11",
+     "lastSeen": "2023-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinee.de",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinee.sytes.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlinel.de",
+     "lastSeen": "2022-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinen.de",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onliner.de",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.com",
+     "createDate": "2007-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.de",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.info",
+     "createDate": "2020-03-23",
+     "expiryDate": "2021-03-23",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.life",
+     "createDate": "2024-06-24",
+     "expiryDate": "2025-06-24",
+     "lastSeen": "2025-08-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.net",
+     "createDate": "2007-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.online",
+     "createDate": "2025-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlines.org",
+     "createDate": "2023-09-27",
+     "expiryDate": "2024-09-27",
+     "lastSeen": "2024-02-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlines.su",
+     "createDate": "2024-09-30",
+     "expiryDate": "2025-09-30",
+     "lastSeen": "2025-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlinet.store",
+     "createDate": "2024-07-13",
+     "expiryDate": "2026-07-13",
+     "lastSeen": "2025-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlineu.com",
+     "createDate": "2024-10-10",
+     "expiryDate": "2025-10-10",
+     "lastSeen": "2025-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlinew.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinhe.de",
+     "createDate": "2020-05-08",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlini.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinie.biz",
+     "createDate": "2017-09-26",
+     "expiryDate": "2020-09-26",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinie.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinie.net",
+     "createDate": "2014-02-10",
+     "expiryDate": "2015-02-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinje.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinl.life",
+     "createDate": "2022-08-14",
+     "expiryDate": "2023-08-14",
+     "lastSeen": "2023-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinl.live",
+     "createDate": "2022-08-14",
+     "expiryDate": "2024-08-14",
+     "lastSeen": "2023-09-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onlinl.today",
+     "createDate": "2022-08-14",
+     "expiryDate": "2023-08-14",
+     "lastSeen": "2023-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinle.de",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinme.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinne.com",
+     "createDate": "2022-08-06",
+     "expiryDate": "2023-08-06",
+     "lastSeen": "2023-09-22",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 438,
+   "currentPage": 4,
+   "totalPages": 5,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoidDNvbmxpbmUubmV0IiwiY3VycmVudFBhZ2UiOjR9",
+   "domains": [
+    {
+     "domainName": "t-onlinne.de",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlino.com",
+     "createDate": "2022-11-24",
+     "expiryDate": "2023-11-24",
+     "lastSeen": "2023-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinr.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinr.fr",
+     "createDate": "2017-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinr.life",
+     "createDate": "2022-07-31",
+     "expiryDate": "2023-07-31",
+     "lastSeen": "2023-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinr.live",
+     "createDate": "2022-07-31",
+     "expiryDate": "2023-07-31",
+     "lastSeen": "2023-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinr.today",
+     "createDate": "2022-07-31",
+     "expiryDate": "2023-07-31",
+     "lastSeen": "2023-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinre.de",
+     "createDate": "2020-05-08",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlins.com",
+     "createDate": "2017-08-12",
+     "expiryDate": "2018-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlins.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinse.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinw.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlinwe.de",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlione.de",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlire.de",
+     "createDate": "2024-12-11",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlire.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onliune.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlive.com",
+     "createDate": "2000-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlive.net",
+     "createDate": "2000-10-16",
+     "expiryDate": "2014-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlive.org",
+     "createDate": "2000-10-16",
+     "expiryDate": "2014-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onljine.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onljne.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlkine.de",
+     "createDate": "2020-05-08",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlkne.de",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlline.com",
+     "createDate": "2025-09-15",
+     "expiryDate": "2026-09-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlline.de",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlline.net",
+     "createDate": "2022-08-22",
+     "expiryDate": "2023-08-22",
+     "lastSeen": "2023-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlline.us",
+     "createDate": "2013-03-21",
+     "expiryDate": "2014-03-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onllne.com",
+     "createDate": "2026-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onllne.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlnie.cc",
+     "createDate": "2024-12-18",
+     "expiryDate": "2025-12-18",
+     "lastSeen": "2026-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlnie.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlnine.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onloine.de",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlone.com",
+     "createDate": "2019-06-30",
+     "expiryDate": "2020-06-30",
+     "lastSeen": "2019-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlone.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlpine.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onluine.de",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlune.de",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onlwne.de",
+     "lastSeen": "2024-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onmine.de",
+     "createDate": "2023-04-01",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onmline.de",
+     "createDate": "2025-10-20",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onnine.de",
+     "createDate": "2011-12-08",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onnline.de",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onoine.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onoline.de",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onpine.de",
+     "createDate": "2024-11-20",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onpline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ontine.cfd",
+     "createDate": "2023-11-27",
+     "expiryDate": "2024-11-27",
+     "lastSeen": "2025-01-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onuline.com",
+     "createDate": "2023-11-10",
+     "expiryDate": "2024-11-10",
+     "lastSeen": "2024-12-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-onwine.com",
+     "createDate": "2015-05-28",
+     "expiryDate": "2027-05-28",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-onwine.de",
+     "createDate": "2000-02-18",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ooline.de",
+     "createDate": "2005-10-04",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oonline.cam",
+     "createDate": "2025-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-oonline.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-opnline.de",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-orline.de",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-ouline.de",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-pnline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-ponline.de",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-tonline.com",
+     "createDate": "2019-11-11",
+     "expiryDate": "2024-11-11",
+     "lastSeen": "2023-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-tonline.de",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-unline.com",
+     "createDate": "2025-06-22",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2026-08-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-unline.de",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "t-wonline.com",
+     "createDate": "2022-11-16",
+     "expiryDate": "2024-11-16",
+     "lastSeen": "2024-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-wonline.org",
+     "createDate": "2022-11-16",
+     "expiryDate": "2024-11-16",
+     "lastSeen": "2024-02-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "t-yonline.com",
+     "createDate": "2020-01-26",
+     "expiryDate": "2021-01-26",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t0online.de",
+     "createDate": "2026-04-10",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1-online.ca",
+     "createDate": "2025-05-05",
+     "expiryDate": "2028-05-05",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1-online.co.uk",
+     "createDate": "2019-06-24",
+     "expiryDate": "2020-06-24",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1-online.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1-online.de",
+     "createDate": "2022-05-03",
+     "lastSeen": "2026-04-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t1-online.eu",
+     "createDate": "2023-01-18",
+     "lastSeen": "2026-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.ca",
+     "createDate": "2025-05-05",
+     "expiryDate": "2028-05-05",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.club",
+     "createDate": "2023-05-27",
+     "expiryDate": "2024-05-27",
+     "lastSeen": "2023-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.co.uk",
+     "createDate": "2011-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.com",
+     "createDate": "2011-08-08",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.com.au",
+     "lastSeen": "2026-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.ru",
+     "createDate": "2026-01-03",
+     "expiryDate": "2027-02-03",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.store",
+     "createDate": "2026-01-03",
+     "expiryDate": "2027-01-03",
+     "lastSeen": "2026-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t1online.top",
+     "createDate": "2025-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2-online.ca",
+     "createDate": "2025-02-01",
+     "expiryDate": "2028-02-01",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2-online.com",
+     "createDate": "2015-05-08",
+     "expiryDate": "2027-05-08",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2-online.de",
+     "createDate": "2000-09-24",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2-online.ru",
+     "createDate": "2023-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.ca",
+     "createDate": "2025-01-27",
+     "expiryDate": "2028-01-27",
+     "lastSeen": "2025-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.co.in",
+     "createDate": "2016-09-09",
+     "expiryDate": "2020-09-09",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t2online.co.kr",
+     "createDate": "2010-10-22",
+     "expiryDate": "2025-10-22",
+     "lastSeen": "2025-06-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.co.za",
+     "createDate": "2008-01-31",
+     "expiryDate": "2026-01-31",
+     "lastSeen": "2025-02-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.com",
+     "createDate": "2002-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.in",
+     "createDate": "2012-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "t2online.ru",
+     "createDate": "2021-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3-online.com",
+     "createDate": "2017-04-04",
+     "expiryDate": "2018-04-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3-online.de",
+     "createDate": "2011-11-02",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3online.co.uk",
+     "createDate": "2016-12-27",
+     "expiryDate": "2024-12-27",
+     "lastSeen": "2025-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3online.com",
+     "createDate": "2002-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3online.com.br",
+     "createDate": "2024-04-15",
+     "expiryDate": "2025-04-15",
+     "lastSeen": "2024-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3online.de",
+     "createDate": "2007-06-25",
+     "lastSeen": "2026-05-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "t3online.info",
+     "createDate": "2021-05-18",
+     "expiryDate": "2022-05-18",
+     "lastSeen": "2021-05-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "t3online.net",
+     "createDate": "2025-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 438,
+   "currentPage": 5,
+   "totalPages": 5,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "t3online.tk",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t4online.ca",
+     "createDate": "2010-01-26",
+     "expiryDate": "2020-01-25",
+     "lastSeen": "2020-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4online.co.za",
+     "createDate": "2023-05-20",
+     "expiryDate": "2025-05-20",
+     "lastSeen": "2025-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "t4online.com",
+     "createDate": "2024-11-01",
+     "expiryDate": "2025-11-01",
+     "lastSeen": "2026-01-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "t4online.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "t5-online.com",
+     "createDate": "2013-04-14",
+     "expiryDate": "2026-04-14",
+     "lastSeen": "2026-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "t5-online.de",
+     "lastSeen": "2024-01-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t5online.com",
+     "createDate": "2010-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t5online.de",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "t5online.eu",
+     "lastSeen": "2025-12-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "t6-online.de",
+     "lastSeen": "2022-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t6online.id",
+     "createDate": "2026-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "t6online.site",
+     "createDate": "2025-02-21",
+     "expiryDate": "2026-02-21",
+     "lastSeen": "2026-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7-online.com",
+     "createDate": "2021-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.cn",
+     "createDate": "2024-11-09",
+     "expiryDate": "2026-11-09",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.com",
+     "createDate": "2000-03-14",
+     "expiryDate": "2027-03-14",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.com.cn",
+     "createDate": "2025-05-23",
+     "expiryDate": "2027-05-23",
+     "lastSeen": "2026-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.de",
+     "createDate": "2002-10-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.mobi",
+     "createDate": "2015-11-08",
+     "expiryDate": "2018-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "t7online.net",
+     "isDropped": false
+    },
+    {
+     "domainName": "t9online.com",
+     "createDate": "2022-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "ta-online.ch",
+     "createDate": "2003-01-22",
+     "lastSeen": "2023-09-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "ta-online.co.za",
+     "createDate": "2025-12-04",
+     "expiryDate": "2026-12-04",
+     "lastSeen": "2025-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "ta-online.info",
+     "createDate": "2001-09-20",
+     "expiryDate": "2026-09-20",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "ta-online.pro",
+     "createDate": "2024-10-20",
+     "expiryDate": "2026-10-20",
+     "lastSeen": "2025-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.cn",
+     "createDate": "2026-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.com",
+     "createDate": "1996-09-19",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.com.br",
+     "lastSeen": "2022-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.email",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.info",
+     "createDate": "2005-11-04",
+     "expiryDate": "2026-11-04",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.it",
+     "createDate": "2004-01-12",
+     "expiryDate": "2025-04-07",
+     "lastSeen": "2024-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.jp",
+     "createDate": "2014-09-25",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.net.br",
+     "createDate": "2026-08-09",
+     "expiryDate": "2027-08-09",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.online",
+     "createDate": "2023-08-29",
+     "expiryDate": "2024-08-29",
+     "lastSeen": "2023-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.pt",
+     "createDate": "2023-01-13",
+     "expiryDate": "2026-01-13",
+     "lastSeen": "2025-10-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "taonline.se",
+     "createDate": "2014-08-15",
+     "expiryDate": "2024-08-15",
+     "lastSeen": "2024-08-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "taonline.site",
+     "createDate": "2026-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "taonline.website",
+     "createDate": "2026-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

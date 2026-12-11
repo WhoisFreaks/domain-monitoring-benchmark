@@ -1,0 +1,7 @@
+fuzzer,domain,dns_a,dns_aaaa,dns_mx,dns_ns
+*original,addtoany.com,104.20.20.192,2606:4700:10::6814:14c0,alt1.aspmx.l.google.com,bob.ns.cloudflare.com
+omission,adtoany.com,104.21.19.15,2606:4700:3032::ac43:b872,route1.mx.cloudflare.net,cody.ns.cloudflare.com
+omission,addtony.com,64.190.63.111,,localhost,ns1.sedoparking.com
+subdomain,add.toany.com,13.248.169.48,,,ns1.afternic.com
+subdomain,addt.oany.com,13.248.169.48,,,ns1.namefind.com
+subdomain,addto.any.com,5.22.145.121,2a00:18e0:5:2:7577:4e4d:413b:f507,,

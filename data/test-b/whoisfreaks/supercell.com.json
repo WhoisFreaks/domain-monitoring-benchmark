@@ -1,0 +1,4799 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 1,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZWNlbGwub25saW5lIiwiY3VycmVudFBhZ2UiOjF9",
+   "domains": [
+    {
+     "domainName": "sabercell.online",
+     "createDate": "2023-01-20",
+     "expiryDate": "2024-01-20",
+     "lastSeen": "2024-02-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "sabercell.shop",
+     "createDate": "2023-02-18",
+     "expiryDate": "2024-02-18",
+     "lastSeen": "2024-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "safercell.co.uk",
+     "createDate": "2005-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "safercell.com",
+     "createDate": "2015-07-05",
+     "expiryDate": "2027-07-05",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "saiercell.com",
+     "createDate": "2025-06-26",
+     "expiryDate": "2026-06-26",
+     "lastSeen": "2026-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "saparcell.com",
+     "createDate": "2025-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "savercell.com",
+     "createDate": "2018-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "sdpurcell.com",
+     "createDate": "2025-01-26",
+     "expiryDate": "2028-01-26",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "sehercell.com.br",
+     "createDate": "2016-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "sempercell.com",
+     "createDate": "2026-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "sepehrcell.ir",
+     "lastSeen": "2024-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "sepetcell.com",
+     "createDate": "2022-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "sheercell.com",
+     "createDate": "2023-07-05",
+     "expiryDate": "2024-07-05",
+     "lastSeen": "2024-07-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "sibercell.com",
+     "createDate": "2016-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "sibercell.icu",
+     "createDate": "2024-05-09",
+     "expiryDate": "2025-05-09",
+     "lastSeen": "2025-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "sibercell.ru",
+     "createDate": "2019-05-11",
+     "expiryDate": "2020-05-11",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "simercell.cn",
+     "createDate": "2026-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "simercell.com",
+     "createDate": "2021-02-04",
+     "expiryDate": "2026-02-04",
+     "lastSeen": "2026-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "simercell.net",
+     "createDate": "2021-02-04",
+     "expiryDate": "2026-02-04",
+     "lastSeen": "2026-03-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "sisupercell.com",
+     "createDate": "2026-10-13",
+     "expiryDate": "2027-10-13",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "sjpurcell.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "smpurcell.com",
+     "createDate": "2018-09-28",
+     "expiryDate": "2019-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "snipercell.com",
+     "createDate": "2007-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "sobercell.com",
+     "createDate": "2013-04-26",
+     "expiryDate": "2015-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "solercell.com",
+     "createDate": "2025-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "sopercell.com",
+     "createDate": "2015-09-08",
+     "expiryDate": "2016-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "sopercell.online",
+     "createDate": "2025-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "sopercell.store",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "soppercell.com",
+     "createDate": "2015-11-28",
+     "expiryDate": "2016-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "soupercell.store",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "souperwell.com",
+     "createDate": "2022-04-01",
+     "expiryDate": "2035-04-01",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "sovercell.com",
+     "createDate": "2025-03-04",
+     "expiryDate": "2026-03-04",
+     "lastSeen": "2026-04-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "spercell.biz",
+     "createDate": "2026-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "spercell.com",
+     "createDate": "2026-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "spercell.net",
+     "createDate": "2015-12-11",
+     "expiryDate": "2016-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "spermcell.com",
+     "createDate": "2002-03-18",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "spermcell.fun",
+     "createDate": "2026-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "spermcell.life",
+     "createDate": "2019-07-05",
+     "expiryDate": "2020-07-05",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "spermcell.net",
+     "createDate": "2017-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "spermcell.xyz",
+     "createDate": "2026-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "sphercell.ru",
+     "createDate": "2024-11-20",
+     "expiryDate": "2025-12-23",
+     "lastSeen": "2025-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "spparcell.com",
+     "createDate": "2024-07-22",
+     "expiryDate": "2025-07-22",
+     "lastSeen": "2025-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "spparcell.express",
+     "createDate": "2024-07-23",
+     "expiryDate": "2025-07-23",
+     "lastSeen": "2025-08-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "ssupercell.com",
+     "createDate": "2024-09-04",
+     "expiryDate": "2025-09-04",
+     "lastSeen": "2025-10-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "steercell.xyz",
+     "createDate": "2026-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "su-percell.com",
+     "createDate": "2014-07-29",
+     "expiryDate": "2015-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "su-percell.us",
+     "createDate": "2014-08-05",
+     "expiryDate": "2015-08-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "suberbell.org",
+     "createDate": "2021-02-04",
+     "expiryDate": "2023-02-04",
+     "lastSeen": "2022-03-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "suberwell.com",
+     "createDate": "2026-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "sudarcell.com",
+     "createDate": "2022-05-24",
+     "expiryDate": "2023-05-24",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "sueexcell.com",
+     "createDate": "2010-06-30",
+     "expiryDate": "2014-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "sueprcell.store",
+     "createDate": "2026-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "suercell.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "suercell.store",
+     "createDate": "2025-01-06",
+     "expiryDate": "2026-01-06",
+     "lastSeen": "2026-03-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.club",
+     "lastSeen": "2020-11-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.co",
+     "createDate": "2023-09-06",
+     "expiryDate": "2024-09-06",
+     "lastSeen": "2024-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "sugarcell.co.uk",
+     "createDate": "2007-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "sugarcell.com",
+     "createDate": "2003-06-27",
+     "expiryDate": "2027-06-27",
+     "lastSeen": "2026-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "sugarcell.net",
+     "createDate": "2007-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "sugarcell.online",
+     "createDate": "2023-09-06",
+     "expiryDate": "2024-09-06",
+     "lastSeen": "2024-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.org",
+     "lastSeen": "2020-11-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.site",
+     "createDate": "2021-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-05-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.store",
+     "createDate": "2023-09-06",
+     "expiryDate": "2024-09-06",
+     "lastSeen": "2024-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugarcell.vip",
+     "createDate": "2023-09-06",
+     "expiryDate": "2024-09-06",
+     "lastSeen": "2024-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "sugerbell.com",
+     "createDate": "2026-10-16",
+     "expiryDate": "2031-10-16",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "sugerwell.com",
+     "createDate": "2024-12-03",
+     "expiryDate": "2026-12-03",
+     "lastSeen": "2026-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "sulercell.com",
+     "createDate": "2024-02-23",
+     "expiryDate": "2025-02-23",
+     "lastSeen": "2025-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "sumbercell.co.id",
+     "lastSeen": "2025-05-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "sumbercell.com",
+     "createDate": "2006-06-08",
+     "expiryDate": "2025-06-08",
+     "lastSeen": "2025-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "sumbercell.shop",
+     "createDate": "2023-01-12",
+     "expiryDate": "2024-01-12",
+     "lastSeen": "2023-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumer-cell.com",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumer-cell.net",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumer-cell.org",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumercall.com",
+     "createDate": "2018-03-18",
+     "expiryDate": "2025-03-18",
+     "lastSeen": "2025-05-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "sumercell.com",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumercell.net",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumercell.org",
+     "createDate": "2003-10-04",
+     "expiryDate": "2029-10-04",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumercell.top",
+     "createDate": "2024-12-10",
+     "expiryDate": "2025-12-10",
+     "lastSeen": "2026-02-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "sumerwell.com",
+     "createDate": "2023-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "sumerwell.org",
+     "createDate": "2024-08-23",
+     "expiryDate": "2026-08-23",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "summercell.com",
+     "createDate": "2018-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "suneocell.shop",
+     "createDate": "2023-01-25",
+     "expiryDate": "2024-01-25",
+     "lastSeen": "2023-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "sunerwell.com",
+     "createDate": "2026-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "sunescell.info",
+     "createDate": "2026-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "suoercell.co",
+     "createDate": "2024-09-17",
+     "expiryDate": "2025-09-17",
+     "lastSeen": "2025-11-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "suoercell.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "suoercell.store",
+     "createDate": "2024-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2026-01-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "sup3rc3ll.art",
+     "createDate": "2022-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "sup3rc3ll.com",
+     "createDate": "2022-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "sup3rc3ll.net",
+     "createDate": "2022-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "sup3rc3ll.org",
+     "createDate": "2022-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "sup3rc3ll.space",
+     "createDate": "2022-04-04",
+     "expiryDate": "2027-04-04",
+     "lastSeen": "2026-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "suparcela.cl",
+     "createDate": "2015-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2025-01-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "suparcela.com",
+     "createDate": "2024-02-10",
+     "expiryDate": "2025-02-10",
+     "lastSeen": "2025-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "suparcell.com",
+     "createDate": "2016-03-01",
+     "expiryDate": "2017-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "suparsell.com",
+     "createDate": "2024-09-02",
+     "expiryDate": "2025-09-02",
+     "lastSeen": "2024-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "supdrcell.com",
+     "createDate": "2025-01-03",
+     "expiryDate": "2026-01-03",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "supecell.com",
+     "createDate": "2017-05-20",
+     "expiryDate": "2028-05-20",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supecell.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "supecell.online",
+     "createDate": "2023-02-02",
+     "expiryDate": "2024-02-02",
+     "lastSeen": "2024-03-11",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 2,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZXJjYWxsLm14IiwiY3VycmVudFBhZ2UiOjJ9",
+   "domains": [
+    {
+     "domainName": "supecell.store",
+     "createDate": "2026-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supeercell.com",
+     "createDate": "2017-09-09",
+     "expiryDate": "2018-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supeercell.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "supeircell.com",
+     "createDate": "2015-07-10",
+     "expiryDate": "2016-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-all.com",
+     "createDate": "2024-12-28",
+     "expiryDate": "2026-12-28",
+     "lastSeen": "2026-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-all.in",
+     "createDate": "2014-10-26",
+     "expiryDate": "2020-10-26",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-bell.com",
+     "createDate": "2023-01-07",
+     "expiryDate": "2026-01-07",
+     "lastSeen": "2026-02-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-call.cn",
+     "createDate": "2025-08-12",
+     "expiryDate": "2026-08-12",
+     "lastSeen": "2026-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-call.com",
+     "createDate": "2023-05-09",
+     "expiryDate": "2025-05-09",
+     "lastSeen": "2024-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-call.de",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-call.ru",
+     "createDate": "2025-12-30",
+     "expiryDate": "2026-12-30",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.ai",
+     "createDate": "2025-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.club",
+     "createDate": "2025-07-04",
+     "expiryDate": "2026-07-04",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.co",
+     "createDate": "2024-09-17",
+     "expiryDate": "2025-09-17",
+     "lastSeen": "2024-09-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-cell.com",
+     "createDate": "2016-02-03",
+     "expiryDate": "2028-02-03",
+     "lastSeen": "2025-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.de",
+     "createDate": "2006-10-13",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.fun",
+     "createDate": "2025-02-13",
+     "expiryDate": "2026-02-13",
+     "lastSeen": "2026-03-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-cell.host",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-cell.mobi",
+     "createDate": "2015-06-20",
+     "expiryDate": "2016-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.net",
+     "createDate": "2018-04-25",
+     "expiryDate": "2027-04-25",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.online",
+     "createDate": "2024-04-27",
+     "expiryDate": "2025-04-27",
+     "lastSeen": "2025-06-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-cell.org",
+     "createDate": "2010-07-28",
+     "expiryDate": "2014-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.site",
+     "createDate": "2024-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2025-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "super-cell.store",
+     "createDate": "2025-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cell.top",
+     "createDate": "2024-02-12",
+     "expiryDate": "2031-02-12",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cells.com",
+     "createDate": "2019-01-07",
+     "expiryDate": "2026-01-07",
+     "lastSeen": "2025-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cells.jp",
+     "createDate": "2022-12-05",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-cells.net",
+     "createDate": "2022-12-05",
+     "expiryDate": "2024-12-05",
+     "lastSeen": "2024-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-dell.com",
+     "createDate": "2025-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-ela.com",
+     "createDate": "2018-05-06",
+     "expiryDate": "2024-05-06",
+     "lastSeen": "2023-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "super-well.com",
+     "createDate": "2018-06-10",
+     "expiryDate": "2028-06-11",
+     "lastSeen": "2023-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "super8fll.com",
+     "createDate": "2013-11-22",
+     "expiryDate": "2024-11-22",
+     "lastSeen": "2023-12-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "superacell.com",
+     "createDate": "2020-07-03",
+     "expiryDate": "2021-07-03",
+     "lastSeen": "2020-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "superacell.store",
+     "createDate": "2024-11-21",
+     "expiryDate": "2025-11-21",
+     "lastSeen": "2026-01-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "superacellc.com",
+     "createDate": "2017-12-23",
+     "expiryDate": "2025-12-23",
+     "lastSeen": "2025-02-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.africa",
+     "createDate": "2022-06-02",
+     "expiryDate": "2023-06-02",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.app",
+     "createDate": "2026-04-23",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.at",
+     "lastSeen": "2022-06-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.cfd",
+     "createDate": "2024-12-27",
+     "expiryDate": "2025-12-27",
+     "lastSeen": "2026-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "superball.cloud",
+     "createDate": "2025-11-15",
+     "expiryDate": "2026-11-15",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.co.il",
+     "createDate": "2014-11-19",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2025-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.com",
+     "createDate": "1998-05-27",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.com.br",
+     "createDate": "2016-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.de",
+     "lastSeen": "2025-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.fun",
+     "createDate": "2025-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.group",
+     "createDate": "2020-02-28",
+     "expiryDate": "2023-02-28",
+     "lastSeen": "2022-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.info",
+     "createDate": "2026-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.it",
+     "createDate": "2014-01-11",
+     "expiryDate": "2025-02-07",
+     "lastSeen": "2024-03-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.life",
+     "createDate": "2025-10-21",
+     "expiryDate": "2026-10-21",
+     "lastSeen": "2026-03-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.live",
+     "createDate": "2025-01-12",
+     "expiryDate": "2026-01-12",
+     "lastSeen": "2025-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.marketing",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-11-15",
+     "lastSeen": "2023-12-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.name",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.one",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.online",
+     "createDate": "2022-08-29",
+     "expiryDate": "2023-08-29",
+     "lastSeen": "2022-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.org",
+     "createDate": "2000-05-01",
+     "expiryDate": "2026-05-01",
+     "lastSeen": "2025-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.ru",
+     "createDate": "2026-08-07",
+     "expiryDate": "2027-09-07",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.run",
+     "createDate": "2026-06-17",
+     "expiryDate": "2027-06-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.shop",
+     "createDate": "2026-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.su",
+     "createDate": "2023-11-15",
+     "expiryDate": "2024-11-15",
+     "lastSeen": "2024-11-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "superball.tech",
+     "createDate": "2025-06-04",
+     "expiryDate": "2026-06-04",
+     "lastSeen": "2026-07-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "superball.uk",
+     "createDate": "2019-08-26",
+     "expiryDate": "2026-08-26",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superball.us",
+     "createDate": "2022-11-25",
+     "expiryDate": "2023-11-25",
+     "lastSeen": "2023-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbcell.com",
+     "createDate": "2020-07-03",
+     "expiryDate": "2021-07-03",
+     "lastSeen": "2020-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.cn",
+     "createDate": "2026-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.com",
+     "createDate": "1998-11-08",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.com.au",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.com.cn",
+     "createDate": "2026-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.lol",
+     "createDate": "2022-08-03",
+     "expiryDate": "2023-08-03",
+     "lastSeen": "2022-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.me",
+     "createDate": "2024-01-29",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2025-02-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "superbell.net",
+     "createDate": "2013-04-27",
+     "expiryDate": "2014-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.org",
+     "createDate": "2026-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "superbell.xyz",
+     "createDate": "2025-10-24",
+     "expiryDate": "2026-10-24",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.ai",
+     "createDate": "2020-02-05",
+     "expiryDate": "2028-02-05",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.app",
+     "createDate": "2020-04-09",
+     "expiryDate": "2027-04-09",
+     "lastSeen": "2026-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.biz",
+     "createDate": "2010-11-10",
+     "expiryDate": "2022-11-09",
+     "lastSeen": "2022-04-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.center",
+     "createDate": "2017-10-23",
+     "expiryDate": "2021-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.club",
+     "createDate": "2022-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.cn",
+     "createDate": "2023-01-07",
+     "expiryDate": "2029-01-07",
+     "lastSeen": "2026-06-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.co",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.co.uk",
+     "createDate": "2005-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.co.za",
+     "createDate": "2019-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.com",
+     "createDate": "2002-05-28",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.com.br",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.com.mx",
+     "createDate": "2010-12-13",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.company",
+     "createDate": "2020-04-09",
+     "expiryDate": "2025-04-09",
+     "lastSeen": "2024-05-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.de",
+     "createDate": "2021-03-11",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.dev",
+     "createDate": "2026-10-25",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.es",
+     "lastSeen": "2025-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.eu",
+     "createDate": "2025-07-02",
+     "lastSeen": "2026-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.eu.cc",
+     "createDate": "2026-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.fans",
+     "createDate": "2022-11-29",
+     "expiryDate": "2027-11-29",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.fr",
+     "createDate": "2025-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.fun",
+     "createDate": "2026-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.in",
+     "createDate": "2019-08-15",
+     "expiryDate": "2026-08-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.info",
+     "createDate": "2019-04-16",
+     "expiryDate": "2020-04-16",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.io",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.kr",
+     "createDate": "2020-11-03",
+     "expiryDate": "2024-11-03",
+     "lastSeen": "2024-02-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.live",
+     "createDate": "2024-09-12",
+     "expiryDate": "2026-09-12",
+     "lastSeen": "2025-09-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.me",
+     "createDate": "2018-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.mx",
+     "createDate": "2010-12-13",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-07-15",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 3,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZXJjZWxsLmNvbS50ciIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "supercall.net",
+     "createDate": "2012-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.one",
+     "createDate": "2023-04-20",
+     "expiryDate": "2025-04-20",
+     "lastSeen": "2025-06-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.online",
+     "createDate": "2025-03-13",
+     "expiryDate": "2026-03-13",
+     "lastSeen": "2026-05-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.org",
+     "createDate": "2024-10-14",
+     "expiryDate": "2027-10-14",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.pro",
+     "createDate": "2025-10-24",
+     "expiryDate": "2027-10-24",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.ru",
+     "createDate": "2010-12-28",
+     "expiryDate": "2026-12-28",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.shop",
+     "createDate": "2023-10-18",
+     "expiryDate": "2024-10-18",
+     "lastSeen": "2024-11-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.si",
+     "createDate": "2026-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.tn",
+     "createDate": "2019-02-20",
+     "lastSeen": "2024-01-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.uk",
+     "createDate": "2019-06-12",
+     "expiryDate": "2020-06-12",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.us",
+     "createDate": "2024-03-27",
+     "expiryDate": "2025-03-27",
+     "lastSeen": "2025-06-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercall.xxx",
+     "createDate": "2011-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercall.xyz",
+     "createDate": "2026-11-14",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "superccell.com",
+     "createDate": "2010-09-09",
+     "expiryDate": "2014-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "superce1l.com",
+     "createDate": "2020-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceall.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "superceel.com",
+     "createDate": "2023-09-15",
+     "expiryDate": "2026-09-15",
+     "lastSeen": "2026-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "superceel.org",
+     "createDate": "2015-07-19",
+     "expiryDate": "2016-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceell.com",
+     "createDate": "2015-06-21",
+     "expiryDate": "2016-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceil.com",
+     "createDate": "2020-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceil.site",
+     "createDate": "2025-04-10",
+     "expiryDate": "2026-04-10",
+     "lastSeen": "2026-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceil.store",
+     "createDate": "2025-06-11",
+     "expiryDate": "2026-06-11",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.ai",
+     "createDate": "2026-10-14",
+     "expiryDate": "2028-10-14",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.cn",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercel.co.za",
+     "createDate": "2026-09-01",
+     "expiryDate": "2027-09-01",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.com",
+     "createDate": "2005-12-27",
+     "expiryDate": "2033-12-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.com.br",
+     "createDate": "2026-08-17",
+     "expiryDate": "2028-08-17",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.com.mx",
+     "createDate": "2015-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.eu",
+     "createDate": "2006-04-07",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.info",
+     "createDate": "2018-07-06",
+     "expiryDate": "2019-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.it",
+     "createDate": "2026-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.live",
+     "createDate": "2020-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.mx",
+     "createDate": "2026-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.net",
+     "createDate": "2013-03-29",
+     "expiryDate": "2025-03-29",
+     "lastSeen": "2024-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercel.net.br",
+     "createDate": "2019-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.nl",
+     "createDate": "2012-07-16",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.nyc",
+     "createDate": "2016-07-18",
+     "expiryDate": "2023-07-17",
+     "lastSeen": "2023-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.org",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercel.pl",
+     "createDate": "2021-02-01",
+     "expiryDate": "2027-02-01",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.shop",
+     "createDate": "2024-12-20",
+     "expiryDate": "2025-12-20",
+     "lastSeen": "2026-02-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercel.site",
+     "createDate": "2025-10-16",
+     "expiryDate": "2026-10-16",
+     "lastSeen": "2025-10-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercel.space",
+     "createDate": "2026-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.store",
+     "createDate": "2024-05-27",
+     "expiryDate": "2027-05-27",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.xyz",
+     "createDate": "2018-01-07",
+     "expiryDate": "2019-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel.za.com",
+     "createDate": "2025-08-10",
+     "expiryDate": "2026-08-10",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercel1.com",
+     "createDate": "2020-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercela.com",
+     "createDate": "2012-12-14",
+     "expiryDate": "2022-12-14",
+     "lastSeen": "2022-12-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercela.cz",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercele.info",
+     "createDate": "2022-04-14",
+     "expiryDate": "2023-04-14",
+     "lastSeen": "2023-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelg.co",
+     "createDate": "2025-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceli.com",
+     "createDate": "2020-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "superceli.com.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "superceli.ir",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ad",
+     "createDate": "2025-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ai",
+     "createDate": "2017-12-16",
+     "expiryDate": "2027-08-12",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.app",
+     "createDate": "2018-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ar",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.army",
+     "createDate": "2015-11-19",
+     "expiryDate": "2016-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.asia",
+     "createDate": "2018-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.au",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.band",
+     "createDate": "2022-10-16",
+     "expiryDate": "2024-10-16",
+     "lastSeen": "2023-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.bet",
+     "createDate": "2026-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.bio",
+     "createDate": "2024-11-14",
+     "expiryDate": "2025-11-14",
+     "lastSeen": "2025-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.biz",
+     "createDate": "2018-05-12",
+     "expiryDate": "2019-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.biz.id",
+     "createDate": "2025-11-15",
+     "expiryDate": "2027-11-15",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.blog",
+     "createDate": "2024-11-08",
+     "expiryDate": "2025-11-08",
+     "lastSeen": "2026-01-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.blue",
+     "createDate": "2024-11-13",
+     "expiryDate": "2025-11-13",
+     "lastSeen": "2026-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.business",
+     "createDate": "2021-02-02",
+     "expiryDate": "2024-02-02",
+     "lastSeen": "2024-03-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.ca",
+     "createDate": "2026-09-06",
+     "expiryDate": "2027-09-06",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cam",
+     "createDate": "2025-02-10",
+     "expiryDate": "2026-02-10",
+     "lastSeen": "2026-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cc",
+     "createDate": "2003-12-29",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cd",
+     "createDate": "2021-01-15",
+     "expiryDate": "2024-06-30",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.center",
+     "createDate": "2025-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ch",
+     "createDate": "2005-09-26",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.chat",
+     "createDate": "2022-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cl",
+     "createDate": "2016-12-16",
+     "expiryDate": "2026-12-16",
+     "lastSeen": "2025-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.click",
+     "createDate": "2026-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.clinic",
+     "createDate": "2026-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cloud",
+     "createDate": "2022-05-08",
+     "expiryDate": "2023-05-08",
+     "lastSeen": "2023-06-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.club",
+     "createDate": "2019-01-16",
+     "expiryDate": "2020-01-16",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cn",
+     "createDate": "2011-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co",
+     "createDate": "2014-05-30",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.id",
+     "createDate": "2021-01-19",
+     "expiryDate": "2027-01-19",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.il",
+     "createDate": "2023-07-05",
+     "expiryDate": "2025-07-05",
+     "lastSeen": "2025-08-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.co.in",
+     "createDate": "2014-04-25",
+     "expiryDate": "2025-04-25",
+     "lastSeen": "2025-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.co.jp",
+     "createDate": "2014-03-18",
+     "expiryDate": "2027-03-31",
+     "lastSeen": "2026-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.kr",
+     "createDate": "2013-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.nz",
+     "createDate": "2013-09-24",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.uk",
+     "createDate": "2013-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.co.za",
+     "createDate": "2026-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.codes",
+     "createDate": "2022-03-29",
+     "expiryDate": "2023-03-29",
+     "lastSeen": "2023-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com",
+     "createDate": "1999-01-31",
+     "expiryDate": "2028-01-31",
+     "lastSeen": "2026-10-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.ar",
+     "createDate": "2025-03-02",
+     "expiryDate": "2027-03-02",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.au",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.br",
+     "createDate": "2009-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.co",
+     "createDate": "2012-04-11",
+     "expiryDate": "2027-04-10",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.mx",
+     "createDate": "2024-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.my",
+     "createDate": "2021-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-04-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.ru",
+     "createDate": "2024-04-11",
+     "expiryDate": "2027-04-11",
+     "lastSeen": "2026-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.com.tr",
+     "createDate": "2021-01-21",
+     "expiryDate": "2028-01-20",
+     "lastSeen": "2026-03-04",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 4,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZXJjZWxsLnNlIiwiY3VycmVudFBhZ2UiOjR9",
+   "domains": [
+    {
+     "domainName": "supercell.com.tw",
+     "createDate": "2013-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.community",
+     "createDate": "2015-07-12",
+     "expiryDate": "2016-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.company",
+     "createDate": "2022-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.cz",
+     "createDate": "2025-12-06",
+     "expiryDate": "2026-12-06",
+     "lastSeen": "2026-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.de",
+     "createDate": "2000-11-06",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.deals",
+     "createDate": "2025-11-19",
+     "expiryDate": "2026-11-19",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.dev",
+     "createDate": "2019-02-28",
+     "expiryDate": "2027-02-28",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.discount",
+     "createDate": "2025-11-21",
+     "expiryDate": "2026-11-21",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ee",
+     "createDate": "2025-12-28",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-09-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.email",
+     "createDate": "2016-02-09",
+     "expiryDate": "2017-02-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.energy",
+     "createDate": "2017-05-26",
+     "expiryDate": "2018-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.es",
+     "lastSeen": "2024-06-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.eu",
+     "createDate": "2006-04-07",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.eu.org",
+     "lastSeen": "2025-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.events",
+     "createDate": "2015-06-22",
+     "expiryDate": "2016-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.express",
+     "createDate": "2024-11-19",
+     "expiryDate": "2025-11-19",
+     "lastSeen": "2025-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.fi",
+     "createDate": "2013-01-09",
+     "expiryDate": "2027-01-09",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.fit",
+     "createDate": "2026-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.fitness",
+     "createDate": "2015-10-27",
+     "expiryDate": "2016-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.forum",
+     "createDate": "2026-07-09",
+     "expiryDate": "2027-07-09",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.fr",
+     "createDate": "2018-07-13",
+     "expiryDate": "2027-07-13",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.fun",
+     "createDate": "2025-11-24",
+     "expiryDate": "2027-11-24",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.game",
+     "createDate": "2016-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.games",
+     "createDate": "2017-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.gg",
+     "createDate": "2021-04-08",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.gift",
+     "createDate": "2025-06-07",
+     "expiryDate": "2026-06-07",
+     "lastSeen": "2026-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.gifts",
+     "createDate": "2026-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.gives",
+     "createDate": "2017-01-06",
+     "expiryDate": "2018-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.gold",
+     "createDate": "2015-11-05",
+     "expiryDate": "2016-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.group",
+     "createDate": "2024-11-23",
+     "expiryDate": "2025-11-23",
+     "lastSeen": "2026-01-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.health",
+     "createDate": "2024-11-04",
+     "expiryDate": "2027-11-04",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.help",
+     "createDate": "2026-05-30",
+     "expiryDate": "2027-05-30",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.hk",
+     "createDate": "2013-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.host",
+     "createDate": "2025-06-03",
+     "expiryDate": "2026-06-03",
+     "lastSeen": "2026-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.hr",
+     "createDate": "2016-02-17",
+     "expiryDate": "2020-12-11",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.icu",
+     "createDate": "2019-02-16",
+     "expiryDate": "2024-02-16",
+     "lastSeen": "2024-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.id",
+     "createDate": "2018-07-18",
+     "expiryDate": "2027-07-18",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ie",
+     "createDate": "2026-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.im",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.in",
+     "createDate": "2025-07-11",
+     "expiryDate": "2027-07-11",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.info",
+     "createDate": "2025-08-12",
+     "expiryDate": "2026-08-12",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ink",
+     "createDate": "2019-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-05-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.io",
+     "createDate": "2018-06-28",
+     "expiryDate": "2027-06-28",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.iq",
+     "createDate": "2024-03-11",
+     "expiryDate": "2027-03-11",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ir",
+     "lastSeen": "2024-02-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.istanbul",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.it",
+     "createDate": "2001-07-16",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2026-08-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.it.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.jp",
+     "createDate": "2008-08-14",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.kim",
+     "createDate": "2018-05-12",
+     "expiryDate": "2019-05-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.kr",
+     "createDate": "2022-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.land",
+     "createDate": "2022-01-03",
+     "expiryDate": "2023-01-03",
+     "lastSeen": "2023-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.lat",
+     "createDate": "2026-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.legal",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.life",
+     "createDate": "2025-12-12",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.link",
+     "createDate": "2021-01-03",
+     "expiryDate": "2022-01-03",
+     "lastSeen": "2022-02-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.live",
+     "createDate": "2016-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.lol",
+     "createDate": "2026-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ltd",
+     "createDate": "2023-12-21",
+     "expiryDate": "2024-12-21",
+     "lastSeen": "2024-12-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.market",
+     "createDate": "2026-01-10",
+     "expiryDate": "2027-01-10",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.me",
+     "createDate": "2010-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.media",
+     "createDate": "2026-05-10",
+     "expiryDate": "2027-05-10",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.menu",
+     "createDate": "2015-11-28",
+     "expiryDate": "2016-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.mobi",
+     "createDate": "2015-05-24",
+     "expiryDate": "2028-05-24",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.mx",
+     "createDate": "2018-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.my",
+     "createDate": "2021-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.my.id",
+     "createDate": "2026-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.net",
+     "createDate": "2002-05-28",
+     "expiryDate": "2028-05-28",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.net.au",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.network",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.news",
+     "createDate": "2025-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.nl",
+     "createDate": "2003-10-23",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.nyc",
+     "createDate": "2014-10-16",
+     "expiryDate": "2027-10-15",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.nz",
+     "createDate": "2017-05-28",
+     "lastSeen": "2026-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.one",
+     "createDate": "2026-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.online",
+     "createDate": "2017-11-18",
+     "expiryDate": "2026-11-18",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.org",
+     "createDate": "2002-04-24",
+     "expiryDate": "2027-04-24",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.org.cn",
+     "createDate": "2013-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ph",
+     "createDate": "2018-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.photo",
+     "createDate": "2016-06-28",
+     "expiryDate": "2017-06-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.pl",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.press",
+     "createDate": "2016-03-26",
+     "expiryDate": "2017-03-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.pro",
+     "createDate": "2026-05-10",
+     "expiryDate": "2027-05-10",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.pub",
+     "createDate": "2022-05-24",
+     "expiryDate": "2023-05-24",
+     "lastSeen": "2023-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.quest",
+     "createDate": "2025-04-05",
+     "expiryDate": "2026-04-05",
+     "lastSeen": "2026-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.qzz.io",
+     "createDate": "2026-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.red",
+     "createDate": "2016-06-22",
+     "expiryDate": "2018-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ren",
+     "createDate": "2016-06-22",
+     "expiryDate": "2017-06-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.rest",
+     "createDate": "2026-06-02",
+     "expiryDate": "2027-06-02",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.rip",
+     "createDate": "2022-10-27",
+     "expiryDate": "2023-10-27",
+     "lastSeen": "2024-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ro",
+     "createDate": "2021-12-04",
+     "expiryDate": "2024-12-03",
+     "lastSeen": "2024-01-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.rs",
+     "createDate": "2024-10-11",
+     "expiryDate": "2025-10-11",
+     "lastSeen": "2025-10-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.ru",
+     "createDate": "2017-07-25",
+     "expiryDate": "2027-07-25",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.ru.com",
+     "createDate": "2025-08-18",
+     "expiryDate": "2026-08-18",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.run",
+     "createDate": "2022-02-08",
+     "expiryDate": "2023-02-08",
+     "lastSeen": "2023-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.sa",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.sa.com",
+     "createDate": "2025-08-26",
+     "expiryDate": "2026-08-26",
+     "lastSeen": "2025-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.sale",
+     "createDate": "2023-03-21",
+     "expiryDate": "2024-03-21",
+     "lastSeen": "2023-03-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.sc",
+     "createDate": "2008-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.se",
+     "createDate": "2023-02-10",
+     "expiryDate": "2026-02-10",
+     "lastSeen": "2026-03-01",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 5,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZXJjZWxsei5vcmciLCJjdXJyZW50UGFnZSI6NX0=",
+   "domains": [
+    {
+     "domainName": "supercell.sg",
+     "createDate": "2018-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.shop",
+     "createDate": "2026-03-09",
+     "expiryDate": "2027-03-09",
+     "lastSeen": "2026-03-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.si",
+     "createDate": "2026-09-25",
+     "expiryDate": "2027-09-25",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.site",
+     "createDate": "2026-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.social",
+     "createDate": "2015-06-21",
+     "expiryDate": "2018-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.solutions",
+     "createDate": "2020-05-31",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.space",
+     "createDate": "2026-09-04",
+     "expiryDate": "2027-09-04",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.store",
+     "createDate": "2026-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.studio",
+     "createDate": "2019-08-20",
+     "expiryDate": "2028-08-20",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.su",
+     "createDate": "2014-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.support",
+     "createDate": "2014-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.systems",
+     "createDate": "2015-08-21",
+     "expiryDate": "2016-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.team",
+     "createDate": "2025-04-01",
+     "expiryDate": "2026-04-01",
+     "lastSeen": "2026-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.tech",
+     "createDate": "2022-05-12",
+     "expiryDate": "2032-05-12",
+     "lastSeen": "2025-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.technology",
+     "createDate": "2015-08-21",
+     "expiryDate": "2016-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.tel",
+     "createDate": "2016-03-17",
+     "expiryDate": "2021-03-16",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.today",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.top",
+     "createDate": "2016-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.tw",
+     "createDate": "2013-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.uk",
+     "createDate": "2019-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.us",
+     "createDate": "2002-04-24",
+     "expiryDate": "2027-04-23",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.us.com",
+     "createDate": "2025-02-18",
+     "expiryDate": "2026-02-18",
+     "lastSeen": "2026-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.us.kg",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.uz",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.vc",
+     "createDate": "2026-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.vet",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.video",
+     "createDate": "2024-04-18",
+     "expiryDate": "2025-04-18",
+     "lastSeen": "2025-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.vip",
+     "createDate": "2023-08-02",
+     "expiryDate": "2026-08-02",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.wang",
+     "createDate": "2020-03-20",
+     "expiryDate": "2021-03-20",
+     "lastSeen": "2020-04-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.web.id",
+     "createDate": "2025-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.web.za",
+     "createDate": "2021-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-11-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.website",
+     "createDate": "2024-11-26",
+     "expiryDate": "2025-11-26",
+     "lastSeen": "2026-01-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.wiki",
+     "createDate": "2025-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.work",
+     "createDate": "2024-06-29",
+     "expiryDate": "2026-06-29",
+     "lastSeen": "2026-09-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercell.workers.dev",
+     "lastSeen": "2025-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.works",
+     "createDate": "2026-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.world",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.wtf",
+     "createDate": "2024-06-04",
+     "expiryDate": "2025-06-04",
+     "lastSeen": "2025-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.xin",
+     "createDate": "2025-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell.xyz",
+     "createDate": "2021-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell2.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell2.site",
+     "createDate": "2018-10-09",
+     "expiryDate": "2019-10-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell3.com",
+     "createDate": "2017-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell5.com",
+     "createDate": "2017-12-13",
+     "expiryDate": "2018-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercell9.com",
+     "createDate": "2019-08-10",
+     "expiryDate": "2020-08-10",
+     "lastSeen": "2019-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercella.com",
+     "createDate": "2022-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercella.it",
+     "createDate": "2022-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercella.net",
+     "createDate": "2014-12-14",
+     "expiryDate": "2015-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelle.com",
+     "createDate": "2024-05-14",
+     "expiryDate": "2027-05-14",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelle.store",
+     "createDate": "2026-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellg.co",
+     "createDate": "2023-07-10",
+     "expiryDate": "2024-07-10",
+     "lastSeen": "2024-07-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercellg.com",
+     "createDate": "2017-04-17",
+     "expiryDate": "2018-04-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellh.cn",
+     "createDate": "2025-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelli.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercelll.biz",
+     "createDate": "2018-12-26",
+     "expiryDate": "2019-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.com",
+     "createDate": "2014-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.info",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercelll.net",
+     "createDate": "2018-12-24",
+     "expiryDate": "2019-12-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.online",
+     "createDate": "2026-07-26",
+     "expiryDate": "2027-07-26",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.shop",
+     "createDate": "2026-10-06",
+     "expiryDate": "2027-10-06",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.site",
+     "createDate": "2025-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelll.store",
+     "createDate": "2025-10-03",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercello.com",
+     "createDate": "2017-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.biz",
+     "createDate": "2024-10-14",
+     "expiryDate": "2025-10-14",
+     "lastSeen": "2025-12-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercells.ca",
+     "createDate": "2026-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.cloud",
+     "createDate": "2025-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.club",
+     "createDate": "2015-07-01",
+     "expiryDate": "2016-06-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.co",
+     "createDate": "2024-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.co.il",
+     "createDate": "2026-11-17",
+     "expiryDate": "2031-11-17",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.co.uk",
+     "createDate": "2022-04-13",
+     "expiryDate": "2024-04-13",
+     "lastSeen": "2024-05-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercells.co.za",
+     "createDate": "2020-08-13",
+     "expiryDate": "2027-08-13",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.com",
+     "createDate": "2002-07-07",
+     "expiryDate": "2027-07-07",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.de",
+     "createDate": "2015-03-22",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.health",
+     "createDate": "2018-07-02",
+     "expiryDate": "2020-07-02",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.host",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercells.inc",
+     "createDate": "2022-12-05",
+     "expiryDate": "2023-12-05",
+     "lastSeen": "2024-01-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercells.info",
+     "createDate": "2022-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.io",
+     "createDate": "2026-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.jp",
+     "createDate": "2022-12-05",
+     "expiryDate": "2026-12-31",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.my.id",
+     "createDate": "2026-08-08",
+     "expiryDate": "2027-08-08",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.net",
+     "createDate": "2022-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.org",
+     "createDate": "2022-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.pro",
+     "createDate": "2022-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.ru",
+     "createDate": "2026-06-16",
+     "expiryDate": "2027-06-16",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.store",
+     "createDate": "2026-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.tech",
+     "createDate": "2025-08-29",
+     "expiryDate": "2028-08-29",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.uk",
+     "createDate": "2019-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-02-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercells.us",
+     "createDate": "2024-07-12",
+     "expiryDate": "2025-07-12",
+     "lastSeen": "2025-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.vip",
+     "createDate": "2022-12-13",
+     "expiryDate": "2026-12-13",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.work",
+     "createDate": "2015-06-19",
+     "expiryDate": "2016-06-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.world",
+     "createDate": "2026-04-01",
+     "expiryDate": "2027-04-01",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercells.xyz",
+     "createDate": "2015-10-16",
+     "expiryDate": "2016-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellu.com",
+     "createDate": "2026-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellv.xyz",
+     "createDate": "2026-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellx.ae",
+     "lastSeen": "2024-02-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercellx.com",
+     "createDate": "2025-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelly.com",
+     "createDate": "2015-06-14",
+     "expiryDate": "2027-06-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellz.com",
+     "createDate": "2015-09-08",
+     "expiryDate": "2016-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercellz.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercellz.org",
+     "createDate": "2015-09-29",
+     "expiryDate": "2016-09-29",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 6,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VwZXJ0Y2VsbC5jb20iLCJjdXJyZW50UGFnZSI6Nn0=",
+   "domains": [
+    {
+     "domainName": "supercellz.xyz",
+     "createDate": "2015-10-23",
+     "expiryDate": "2016-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelnl.net",
+     "createDate": "2013-03-06",
+     "expiryDate": "2015-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelo.com",
+     "createDate": "2020-11-27",
+     "expiryDate": "2021-11-27",
+     "lastSeen": "2020-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelo.live",
+     "createDate": "2020-05-20",
+     "expiryDate": "2025-05-20",
+     "lastSeen": "2025-07-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelo.xyz",
+     "createDate": "2025-09-27",
+     "expiryDate": "2026-09-27",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelr.xyz",
+     "createDate": "2025-09-27",
+     "expiryDate": "2026-09-27",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercels.com",
+     "createDate": "2020-09-08",
+     "expiryDate": "2022-09-08",
+     "lastSeen": "2022-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelt.ru",
+     "createDate": "2025-08-01",
+     "expiryDate": "2027-08-01",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercelu.com",
+     "createDate": "2025-09-22",
+     "expiryDate": "2026-09-22",
+     "lastSeen": "2025-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercely.com",
+     "createDate": "2021-06-22",
+     "expiryDate": "2022-06-22",
+     "lastSeen": "2021-06-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercerll.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "superchell.net",
+     "createDate": "2017-01-26",
+     "expiryDate": "2018-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercll.com",
+     "createDate": "2024-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-07-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercoll.com",
+     "createDate": "2021-10-27",
+     "expiryDate": "2026-10-27",
+     "lastSeen": "2026-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercoll.xyz",
+     "createDate": "2023-08-22",
+     "expiryDate": "2024-08-22",
+     "lastSeen": "2024-10-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercrll.com",
+     "createDate": "2022-09-02",
+     "expiryDate": "2024-09-02",
+     "lastSeen": "2023-09-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "supercull.com",
+     "createDate": "2025-10-27",
+     "expiryDate": "2026-10-27",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "supercwll.com",
+     "createDate": "2014-12-04",
+     "expiryDate": "2015-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superdell.com",
+     "createDate": "1997-07-03",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superdell.cz",
+     "createDate": "2019-10-30",
+     "expiryDate": "2027-10-30",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superdell.pl",
+     "createDate": "2017-11-21",
+     "expiryDate": "2027-11-21",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "superell.com",
+     "createDate": "2013-06-27",
+     "expiryDate": "2027-06-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superell.net",
+     "createDate": "2014-04-02",
+     "expiryDate": "2028-04-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superell.org",
+     "createDate": "2015-11-03",
+     "expiryDate": "2016-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "superfell.com",
+     "createDate": "2005-11-10",
+     "expiryDate": "2027-11-10",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.club",
+     "createDate": "2018-05-17",
+     "expiryDate": "2024-05-17",
+     "lastSeen": "2024-06-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "superhell.com",
+     "createDate": "2009-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.de",
+     "lastSeen": "2022-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "superhell.gg",
+     "createDate": "2026-12-08",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.info",
+     "createDate": "2012-01-15",
+     "expiryDate": "2015-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.lol",
+     "createDate": "2016-03-21",
+     "expiryDate": "2017-03-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.net",
+     "createDate": "2012-01-15",
+     "expiryDate": "2015-01-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.org",
+     "createDate": "2026-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superhell.video",
+     "createDate": "2016-03-21",
+     "expiryDate": "2017-03-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supericell.com",
+     "createDate": "2025-05-27",
+     "expiryDate": "2028-05-27",
+     "lastSeen": "2025-12-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "superjell.com",
+     "createDate": "2022-02-15",
+     "expiryDate": "2027-02-15",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superocell.com",
+     "createDate": "2024-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superpell.info",
+     "createDate": "2001-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "superrcell.com",
+     "createDate": "2020-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superscell.com",
+     "createDate": "2024-08-22",
+     "expiryDate": "2027-08-22",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.ai",
+     "createDate": "2025-09-30",
+     "expiryDate": "2027-09-30",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.app",
+     "createDate": "2023-01-15",
+     "expiryDate": "2027-01-15",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.asia",
+     "createDate": "2013-10-29",
+     "expiryDate": "2016-10-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.bg",
+     "lastSeen": "2025-04-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.biz",
+     "createDate": "2024-11-06",
+     "expiryDate": "2025-11-06",
+     "lastSeen": "2026-01-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.ca",
+     "createDate": "2025-01-28",
+     "expiryDate": "2026-01-28",
+     "lastSeen": "2026-04-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.club",
+     "createDate": "2025-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.cn",
+     "createDate": "2014-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.co",
+     "createDate": "2025-05-19",
+     "expiryDate": "2026-05-19",
+     "lastSeen": "2026-06-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.co.in",
+     "createDate": "2023-05-12",
+     "expiryDate": "2024-05-12",
+     "lastSeen": "2024-07-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.co.nz",
+     "createDate": "2023-12-03",
+     "expiryDate": "2027-12-03",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.co.uk",
+     "createDate": "2024-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.com",
+     "createDate": "2002-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.com.au",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.com.br",
+     "createDate": "2021-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.com.ng",
+     "createDate": "2022-09-05",
+     "expiryDate": "2024-09-05",
+     "lastSeen": "2024-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.com.sg",
+     "createDate": "2019-11-27",
+     "expiryDate": "2020-11-27",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.com.tw",
+     "createDate": "2025-05-03",
+     "expiryDate": "2029-05-03",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.de",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.directory",
+     "createDate": "2018-06-12",
+     "expiryDate": "2019-06-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.eu",
+     "lastSeen": "2026-03-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.fi",
+     "createDate": "2023-06-03",
+     "expiryDate": "2024-06-03",
+     "lastSeen": "2024-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.fr",
+     "createDate": "2026-04-28",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.fun",
+     "createDate": "2022-01-11",
+     "expiryDate": "2023-01-11",
+     "lastSeen": "2023-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.id",
+     "createDate": "2025-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.in",
+     "createDate": "2025-11-12",
+     "expiryDate": "2028-11-12",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.info",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-03-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.io",
+     "createDate": "2023-05-17",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.ir",
+     "lastSeen": "2022-11-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.it",
+     "createDate": "2021-12-27",
+     "expiryDate": "2023-12-27",
+     "lastSeen": "2024-02-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.kr",
+     "createDate": "2018-08-23",
+     "expiryDate": "2029-08-23",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.live",
+     "createDate": "2026-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.me",
+     "createDate": "2024-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.net",
+     "createDate": "2004-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.net.br",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.network",
+     "createDate": "2018-06-11",
+     "expiryDate": "2019-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.nl",
+     "createDate": "2014-08-22",
+     "lastSeen": "2023-09-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.online",
+     "createDate": "2026-06-13",
+     "expiryDate": "2027-06-13",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.org",
+     "createDate": "2024-11-06",
+     "expiryDate": "2027-11-06",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.pl",
+     "createDate": "2024-11-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2025-11-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.pro",
+     "createDate": "2026-05-18",
+     "expiryDate": "2027-05-18",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.pt",
+     "createDate": "2021-01-01",
+     "expiryDate": "2023-01-01",
+     "lastSeen": "2023-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.ru",
+     "createDate": "2009-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.sale",
+     "createDate": "2024-01-09",
+     "expiryDate": "2025-01-09",
+     "lastSeen": "2025-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.sg",
+     "createDate": "2019-11-27",
+     "expiryDate": "2020-11-27",
+     "lastSeen": "2020-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.shop",
+     "createDate": "2025-08-15",
+     "expiryDate": "2026-08-15",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.si",
+     "createDate": "2026-10-10",
+     "expiryDate": "2027-10-10",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.site",
+     "createDate": "2025-11-22",
+     "expiryDate": "2027-11-22",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.space",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.store",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.tech",
+     "createDate": "2026-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.top",
+     "createDate": "2018-06-09",
+     "expiryDate": "2028-06-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.tw",
+     "createDate": "2026-11-05",
+     "expiryDate": "2027-11-05",
+     "lastSeen": "2026-11-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.uno",
+     "createDate": "2023-01-22",
+     "expiryDate": "2024-01-22",
+     "lastSeen": "2024-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.us",
+     "createDate": "2026-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "supersell.uz",
+     "createDate": "2023-11-08",
+     "expiryDate": "2024-11-10",
+     "lastSeen": "2024-11-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.vip",
+     "createDate": "2017-09-06",
+     "expiryDate": "2025-09-06",
+     "lastSeen": "2025-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.website",
+     "createDate": "2023-12-26",
+     "expiryDate": "2024-12-26",
+     "lastSeen": "2025-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "supersell.xyz",
+     "createDate": "2026-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "supertcell.com",
+     "createDate": "2024-04-02",
+     "expiryDate": "2025-04-02",
+     "lastSeen": "2024-04-03",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 7,
+   "totalPages": 8,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoic3VycGVyY2VsbC5jb20iLCJjdXJyZW50UGFnZSI6N30=",
+   "domains": [
+    {
+     "domainName": "supertell.com",
+     "createDate": "2004-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supertell.fun",
+     "createDate": "2024-10-03",
+     "expiryDate": "2025-10-03",
+     "lastSeen": "2025-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "supertell.net",
+     "createDate": "2019-07-22",
+     "expiryDate": "2020-07-22",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "supertell.org",
+     "createDate": "2026-09-26",
+     "expiryDate": "2027-09-26",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "supervell.com",
+     "createDate": "2024-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "supervell.store",
+     "createDate": "2026-11-20",
+     "expiryDate": "2027-11-20",
+     "lastSeen": "2026-11-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.academy",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.agency",
+     "createDate": "2026-07-06",
+     "expiryDate": "2031-07-06",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.ai",
+     "createDate": "2025-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.app",
+     "createDate": "2024-01-13",
+     "expiryDate": "2027-01-13",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.asia",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.au",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.biz",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.cc",
+     "createDate": "2024-07-30",
+     "expiryDate": "2025-07-30",
+     "lastSeen": "2025-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.ch",
+     "createDate": "2000-11-22",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.clinic",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.cloud",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "superwell.club",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.cn",
+     "createDate": "2006-11-12",
+     "expiryDate": "2027-11-12",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.co",
+     "createDate": "2019-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-02-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.co.uk",
+     "createDate": "2016-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.com",
+     "createDate": "2005-08-12",
+     "expiryDate": "2035-08-12",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.com.au",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.com.br",
+     "createDate": "2025-03-21",
+     "expiryDate": "2028-03-21",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.com.cn",
+     "createDate": "2025-07-11",
+     "expiryDate": "2026-07-11",
+     "lastSeen": "2026-05-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.com.ng",
+     "createDate": "2023-02-26",
+     "expiryDate": "2024-02-26",
+     "lastSeen": "2024-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.cooking",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.de",
+     "createDate": "2019-06-01",
+     "lastSeen": "2026-09-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.design",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "superwell.digital",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.eu",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.fit",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.guru",
+     "isDropped": true
+    },
+    {
+     "domainName": "superwell.health",
+     "createDate": "2025-03-20",
+     "expiryDate": "2027-03-20",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.hu",
+     "createDate": "2021-02-03",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-03-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.in",
+     "createDate": "2005-07-08",
+     "expiryDate": "2027-07-08",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.info",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.io",
+     "createDate": "2019-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.it",
+     "createDate": "2021-03-15",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-05-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.life",
+     "createDate": "2023-10-19",
+     "expiryDate": "2024-10-19",
+     "lastSeen": "2024-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.live",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.living",
+     "createDate": "2026-07-21",
+     "expiryDate": "2029-07-21",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.ltd",
+     "createDate": "2020-01-15",
+     "expiryDate": "2023-01-15",
+     "lastSeen": "2023-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.marketing",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.me",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.net",
+     "createDate": "2004-03-20",
+     "expiryDate": "2027-03-20",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.online",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.org",
+     "createDate": "2016-02-06",
+     "expiryDate": "2027-02-06",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.pics",
+     "createDate": "2026-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.press",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.pro",
+     "createDate": "2024-12-12",
+     "expiryDate": "2026-12-12",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.ru",
+     "createDate": "2018-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.shop",
+     "createDate": "2025-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.si",
+     "createDate": "2026-10-09",
+     "expiryDate": "2027-10-09",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.site",
+     "createDate": "2026-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.solutions",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.space",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-07-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "superwell.store",
+     "createDate": "2025-05-28",
+     "expiryDate": "2026-05-28",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.studio",
+     "createDate": "2023-01-30",
+     "expiryDate": "2027-01-30",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.tech",
+     "createDate": "2020-01-15",
+     "expiryDate": "2030-01-15",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.top",
+     "createDate": "2025-01-08",
+     "expiryDate": "2027-01-08",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.tv",
+     "createDate": "2023-01-30",
+     "expiryDate": "2024-01-30",
+     "lastSeen": "2024-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "superwell.us",
+     "createDate": "2018-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.works",
+     "createDate": "2026-07-27",
+     "expiryDate": "2027-07-27",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.world",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.xxx",
+     "createDate": "2011-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.xyz",
+     "createDate": "2026-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "superwell.zone",
+     "createDate": "2024-05-15",
+     "expiryDate": "2025-05-15",
+     "lastSeen": "2025-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "superxcell.com",
+     "createDate": "2024-09-08",
+     "expiryDate": "2025-09-08",
+     "lastSeen": "2024-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "superxell.com",
+     "createDate": "2026-11-23",
+     "expiryDate": "2027-11-23",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "superyell.co.uk",
+     "createDate": "2012-05-04",
+     "expiryDate": "2028-05-04",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "superyell.com",
+     "createDate": "2012-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "superzell.com",
+     "createDate": "2013-08-29",
+     "expiryDate": "2014-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superzell.de",
+     "createDate": "2013-03-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "superzell.eus",
+     "createDate": "2020-12-01",
+     "expiryDate": "2021-12-01",
+     "lastSeen": "2020-12-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "superzell.fr",
+     "createDate": "2007-06-12",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "supetcell.org",
+     "createDate": "2017-11-07",
+     "expiryDate": "2018-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "supexcell.com",
+     "createDate": "2023-04-26",
+     "expiryDate": "2029-04-26",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "supmrcell.com",
+     "createDate": "2022-11-18",
+     "expiryDate": "2023-11-18",
+     "lastSeen": "2023-12-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.cn",
+     "createDate": "2024-12-22",
+     "expiryDate": "2026-12-22",
+     "lastSeen": "2026-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.com",
+     "createDate": "2018-12-23",
+     "expiryDate": "2026-12-23",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.com.br",
+     "createDate": "2023-07-14",
+     "expiryDate": "2025-07-14",
+     "lastSeen": "2025-08-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "suppercell.net",
+     "createDate": "2013-03-28",
+     "expiryDate": "2015-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.shop",
+     "createDate": "2026-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.store",
+     "createDate": "2026-09-14",
+     "expiryDate": "2027-09-14",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "suppercell.xyz",
+     "createDate": "2017-04-07",
+     "expiryDate": "2018-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.club",
+     "createDate": "2017-01-09",
+     "expiryDate": "2018-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.co",
+     "createDate": "2023-02-01",
+     "expiryDate": "2028-02-01",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.com",
+     "createDate": "2014-08-21",
+     "expiryDate": "2027-08-21",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.info",
+     "createDate": "2015-05-15",
+     "expiryDate": "2016-05-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "suprcell.solutions",
+     "createDate": "2020-05-29",
+     "expiryDate": "2027-05-29",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprcell.store",
+     "createDate": "2025-04-13",
+     "expiryDate": "2027-04-13",
+     "lastSeen": "2026-10-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "suprecell.com",
+     "createDate": "2023-12-12",
+     "expiryDate": "2025-12-12",
+     "lastSeen": "2026-01-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "suprecell.store",
+     "createDate": "2026-05-15",
+     "expiryDate": "2027-05-15",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "supurcell.com",
+     "createDate": "2025-05-07",
+     "expiryDate": "2027-05-07",
+     "lastSeen": "2026-09-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "supurcell.org",
+     "createDate": "2001-02-27",
+     "expiryDate": "2027-02-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "supwrcell.com",
+     "createDate": "2024-06-14",
+     "expiryDate": "2025-06-14",
+     "lastSeen": "2025-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "suqercell.com",
+     "createDate": "2018-03-03",
+     "expiryDate": "2019-03-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "surpercell.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2025-12-02",
+     "lastSeen": "2026-01-15",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 703,
+   "currentPage": 8,
+   "totalPages": 8,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "svpercell.com",
+     "createDate": "2015-06-20",
+     "expiryDate": "2016-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "sypercell.com",
+     "createDate": "2023-08-22",
+     "expiryDate": "2024-08-22",
+     "lastSeen": "2023-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "szupercell.com",
+     "createDate": "2013-07-03",
+     "expiryDate": "2014-07-03",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

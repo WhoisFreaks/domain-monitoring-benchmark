@@ -1,0 +1,8 @@
+fuzzer,domain,dns_a,dns_aaaa,dns_mx,dns_ns
+*original,datadoghq.com,18.161.69.115,,alt1.aspmx.l.google.com,ns-1169.awsdns-18.org
+bitsquatting,datafoghq.com,188.114.96.6,2a06:98c1:3120::6,smtp.google.com,damon.ns.cloudflare.com
+homoglyph,datad0ghq.com,162.255.119.75,,eforward1.registrar-servers.com,dns1.registrar-servers.com
+homoglyph,datadoqhq.com,192.64.119.47,,eforward1.registrar-servers.com,dns1.registrar-servers.com
+hyphenation,datadog-hq.com,16.15.162.128,,smtp.google.com,ns-1202.awsdns-22.org
+replacement,datadognq.com,192.64.119.226,,eforward1.registrar-servers.com,dns1.registrar-servers.com
+subdomain,data.doghq.com,13.248.169.48,,,ns3.afternic.com

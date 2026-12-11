@@ -1,0 +1,3 @@
+dnspython==2.9.2
+dnstwist==20250130
+tld==0.13.2

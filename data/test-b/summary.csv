@@ -1,0 +1,4 @@
+tool,reported_rule_match,registered_found,truth_set,share_of_truth,only_this_tool,tld_swap,typo_homoglyph,combo,hosted_subdomains
+whoisfreaks,7841,4726,6466,73%,1908,2403,2317,6,172
+dnstwist,991,983,6466,15%,78,0,979,4,0
+haveibeensquatted,4502,4417,6466,68%,1347,2334,957,1126,62

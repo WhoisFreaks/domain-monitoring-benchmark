@@ -1,0 +1,3880 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 1,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWVkaWFmYWlyZS5zaXRlIiwiY3VycmVudFBhZ2UiOjF9",
+   "domains": [
+    {
+     "domainName": "m-diafire.com",
+     "createDate": "2013-04-24",
+     "expiryDate": "2014-04-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "m-ediafire.com",
+     "createDate": "2022-12-09",
+     "expiryDate": "2025-12-09",
+     "lastSeen": "2026-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "m3diafire.com",
+     "createDate": "2026-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "m3diafire.my.id",
+     "createDate": "2023-09-29",
+     "expiryDate": "2024-09-29",
+     "lastSeen": "2024-01-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "m4diafire.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "madiafire.club",
+     "createDate": "2025-06-16",
+     "expiryDate": "2026-06-16",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "madiafire.com",
+     "createDate": "2007-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "madiafire.it",
+     "createDate": "2016-06-01",
+     "expiryDate": "2027-07-01",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "madiafire.ml",
+     "lastSeen": "2023-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "madiafire.net",
+     "createDate": "2012-06-08",
+     "expiryDate": "2014-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "madiafire.site",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "maediafire.com",
+     "createDate": "2024-07-22",
+     "expiryDate": "2025-07-22",
+     "lastSeen": "2025-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mcdiafire.com",
+     "createDate": "2018-02-28",
+     "expiryDate": "2019-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mddiafire.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mdediafire.com",
+     "createDate": "2023-01-26",
+     "expiryDate": "2024-01-26",
+     "lastSeen": "2024-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mdeiafire.com",
+     "createDate": "2016-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "me-diafire.com",
+     "createDate": "2023-11-09",
+     "expiryDate": "2024-11-09",
+     "lastSeen": "2024-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "meadiafire.com",
+     "createDate": "2007-06-08",
+     "expiryDate": "2027-06-08",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "meaiafire.com",
+     "createDate": "2012-03-01",
+     "expiryDate": "2015-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mebiafire.com",
+     "createDate": "2012-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "med-afire.com",
+     "createDate": "2025-07-09",
+     "expiryDate": "2026-07-09",
+     "lastSeen": "2025-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "med-iafire.com",
+     "createDate": "2018-03-31",
+     "expiryDate": "2019-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "med1afire.cf",
+     "lastSeen": "2023-04-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "med1afire.com",
+     "createDate": "2015-05-30",
+     "expiryDate": "2025-05-30",
+     "lastSeen": "2025-07-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "med1afire.my.id",
+     "createDate": "2022-10-29",
+     "expiryDate": "2023-10-29",
+     "lastSeen": "2024-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "med8afire.com",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2023-07-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "medaiafire.com",
+     "createDate": "2018-11-01",
+     "expiryDate": "2023-11-01",
+     "lastSeen": "2024-01-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "medaiafire.tk",
+     "lastSeen": "2023-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "medaifire.com",
+     "createDate": "2007-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "medaifire.net",
+     "createDate": "2010-12-26",
+     "expiryDate": "2014-12-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "medciafire.com",
+     "createDate": "2023-01-17",
+     "expiryDate": "2024-01-17",
+     "lastSeen": "2023-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "meddiafire.biz.id",
+     "createDate": "2024-03-04",
+     "expiryDate": "2025-03-04",
+     "lastSeen": "2025-05-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "meddiafire.com",
+     "createDate": "2023-01-06",
+     "expiryDate": "2025-01-06",
+     "lastSeen": "2024-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "meddiafire.my.id",
+     "lastSeen": "2025-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "meddiafire.top",
+     "createDate": "2025-07-06",
+     "expiryDate": "2026-07-06",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "medeafire.cf",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "medeafire.com",
+     "createDate": "2008-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "medeiafire.com",
+     "createDate": "2025-07-27",
+     "expiryDate": "2026-07-27",
+     "lastSeen": "2026-09-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "medfiafire.com",
+     "createDate": "2024-11-18",
+     "expiryDate": "2025-11-18",
+     "lastSeen": "2024-11-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "medi-afire.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "medi-afire.org",
+     "createDate": "2017-05-04",
+     "expiryDate": "2018-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "medi-fire.cam",
+     "createDate": "2026-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2026-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "medi-fire.com",
+     "createDate": "2018-07-19",
+     "expiryDate": "2024-07-19",
+     "lastSeen": "2024-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "medi2afire.shop",
+     "createDate": "2026-05-21",
+     "expiryDate": "2027-05-21",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "medi4fire.biz.id",
+     "createDate": "2024-01-16",
+     "expiryDate": "2026-01-16",
+     "lastSeen": "2025-02-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "medi4fire.com",
+     "createDate": "2022-06-23",
+     "expiryDate": "2023-06-23",
+     "lastSeen": "2023-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "medi4fire.my.id",
+     "lastSeen": "2025-05-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.biz.id",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.cfd",
+     "createDate": "2025-03-31",
+     "expiryDate": "2026-03-31",
+     "lastSeen": "2026-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.co",
+     "createDate": "2019-02-05",
+     "expiryDate": "2024-02-05",
+     "lastSeen": "2024-04-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.com",
+     "createDate": "2005-02-20",
+     "expiryDate": "2027-02-20",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.de",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.gq",
+     "lastSeen": "2023-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.host",
+     "createDate": "2016-06-23",
+     "expiryDate": "2017-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.icu",
+     "createDate": "2025-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.me",
+     "createDate": "2023-03-17",
+     "expiryDate": "2024-03-17",
+     "lastSeen": "2024-05-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.my.id",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.net",
+     "createDate": "2005-08-16",
+     "expiryDate": "2027-08-16",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.online",
+     "createDate": "2024-02-13",
+     "expiryDate": "2025-02-13",
+     "lastSeen": "2025-03-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.org",
+     "createDate": "2026-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.ru",
+     "createDate": "2021-01-14",
+     "expiryDate": "2024-02-14",
+     "lastSeen": "2023-12-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.sbs",
+     "createDate": "2023-02-22",
+     "expiryDate": "2024-02-22",
+     "lastSeen": "2024-04-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.site",
+     "createDate": "2024-04-05",
+     "expiryDate": "2025-04-05",
+     "lastSeen": "2025-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.tech",
+     "createDate": "2023-01-21",
+     "expiryDate": "2024-01-21",
+     "lastSeen": "2024-03-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "media-fire.web.id",
+     "createDate": "2026-07-16",
+     "expiryDate": "2027-07-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.website",
+     "createDate": "2021-06-10",
+     "expiryDate": "2022-06-10",
+     "lastSeen": "2022-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-fire.xyz",
+     "createDate": "2021-08-17",
+     "expiryDate": "2022-08-17",
+     "lastSeen": "2022-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "media-ire.fr",
+     "createDate": "2018-06-11",
+     "expiryDate": "2022-06-11",
+     "lastSeen": "2022-02-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "media0fire.com",
+     "createDate": "2018-04-30",
+     "expiryDate": "2019-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "media1fire.com",
+     "createDate": "2012-12-13",
+     "expiryDate": "2027-12-13",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "media1fire.ml",
+     "lastSeen": "2023-03-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "media1fire.net",
+     "createDate": "2014-01-26",
+     "expiryDate": "2015-01-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "media2fire.com",
+     "createDate": "2025-09-01",
+     "expiryDate": "2026-09-01",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "media2fire.my.id",
+     "createDate": "2024-02-05",
+     "expiryDate": "2025-02-05",
+     "lastSeen": "2025-04-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "media4fire.com",
+     "createDate": "2013-11-28",
+     "expiryDate": "2014-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "media5fire.com",
+     "createDate": "2024-10-08",
+     "expiryDate": "2025-10-08",
+     "lastSeen": "2025-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaafire.biz.id",
+     "createDate": "2026-08-20",
+     "expiryDate": "2027-08-20",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaafire.com",
+     "createDate": "2007-07-29",
+     "expiryDate": "2027-07-29",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaafire.ml",
+     "lastSeen": "2023-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaafire.my.id",
+     "createDate": "2026-02-13",
+     "expiryDate": "2027-02-13",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaaire.com",
+     "createDate": "2026-03-04",
+     "expiryDate": "2027-03-04",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediacfire.com",
+     "createDate": "2025-01-03",
+     "expiryDate": "2026-01-03",
+     "lastSeen": "2025-01-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediacire.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2025-05-28",
+     "lastSeen": "2025-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediadfire.com",
+     "createDate": "2020-08-18",
+     "expiryDate": "2026-08-18",
+     "lastSeen": "2026-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediadire.com",
+     "createDate": "2007-05-21",
+     "expiryDate": "2028-05-21",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaefire.com",
+     "createDate": "2013-03-02",
+     "expiryDate": "2015-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaeire.com",
+     "createDate": "2024-09-24",
+     "expiryDate": "2025-09-24",
+     "lastSeen": "2025-08-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaeire.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaf-ire.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaf1re.com",
+     "createDate": "2023-07-08",
+     "expiryDate": "2024-07-08",
+     "lastSeen": "2024-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaf1re.web.id",
+     "createDate": "2026-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaf8re.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaf9re.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafaire.com",
+     "createDate": "2006-10-20",
+     "expiryDate": "2027-10-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafaire.ga",
+     "lastSeen": "2023-07-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafaire.io",
+     "createDate": "2026-03-16",
+     "expiryDate": "2027-03-16",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafaire.net",
+     "createDate": "2024-09-05",
+     "expiryDate": "2027-09-05",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafaire.online",
+     "createDate": "2023-09-30",
+     "expiryDate": "2024-09-30",
+     "lastSeen": "2024-11-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafaire.org",
+     "createDate": "2024-06-24",
+     "expiryDate": "2026-06-24",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafaire.site",
+     "createDate": "2023-09-24",
+     "expiryDate": "2024-09-24",
+     "lastSeen": "2024-10-31",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 2,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWVkaWFmaWxlLnNob3AiLCJjdXJyZW50UGFnZSI6Mn0=",
+   "domains": [
+    {
+     "domainName": "mediafaire.xyz",
+     "createDate": "2026-12-02",
+     "expiryDate": "2027-12-02",
+     "lastSeen": "2026-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.biz",
+     "createDate": "2023-08-11",
+     "expiryDate": "2024-08-11",
+     "lastSeen": "2024-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafare.cf",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.com",
+     "createDate": "2006-10-03",
+     "expiryDate": "2028-10-03",
+     "lastSeen": "2026-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.com.au",
+     "lastSeen": "2025-06-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafare.net",
+     "createDate": "2019-06-21",
+     "expiryDate": "2027-06-21",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.online",
+     "createDate": "2026-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.org",
+     "createDate": "2025-12-11",
+     "expiryDate": "2026-12-11",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafare.tv",
+     "createDate": "2025-05-08",
+     "expiryDate": "2026-05-08",
+     "lastSeen": "2026-07-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafare.xyz",
+     "createDate": "2025-05-20",
+     "expiryDate": "2026-05-20",
+     "lastSeen": "2026-07-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafdire.com",
+     "createDate": "2023-01-17",
+     "expiryDate": "2024-01-17",
+     "lastSeen": "2023-01-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafeire.com",
+     "createDate": "2021-07-14",
+     "expiryDate": "2022-07-14",
+     "lastSeen": "2022-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafere.com",
+     "createDate": "2007-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-09-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafere.ga",
+     "lastSeen": "2022-07-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaffire.biz.id",
+     "createDate": "2023-09-24",
+     "expiryDate": "2024-09-24",
+     "lastSeen": "2024-03-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaffire.cf",
+     "lastSeen": "2023-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaffire.com",
+     "createDate": "2007-10-19",
+     "expiryDate": "2027-10-19",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaffire.my.id",
+     "createDate": "2023-06-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2025-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediaffire.sa.com",
+     "createDate": "2025-05-17",
+     "expiryDate": "2027-05-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafi4e.com",
+     "createDate": "2021-07-26",
+     "expiryDate": "2022-07-26",
+     "lastSeen": "2021-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafi5e.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2019-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiare.com",
+     "createDate": "2021-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiare.ml",
+     "lastSeen": "2023-04-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafibe.com",
+     "createDate": "2023-07-25",
+     "expiryDate": "2024-07-25",
+     "lastSeen": "2024-09-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafibre.biz",
+     "createDate": "2021-10-13",
+     "expiryDate": "2022-10-13",
+     "lastSeen": "2022-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafibre.com",
+     "createDate": "2012-04-18",
+     "expiryDate": "2027-04-18",
+     "lastSeen": "2026-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafibre.fr",
+     "createDate": "2008-01-16",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafibre.tv",
+     "createDate": "2015-02-24",
+     "expiryDate": "2022-02-24",
+     "lastSeen": "2022-04-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafice.com",
+     "createDate": "2023-09-12",
+     "expiryDate": "2026-09-12",
+     "lastSeen": "2025-10-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafide.com",
+     "createDate": "2026-03-30",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiee.com",
+     "createDate": "2020-03-07",
+     "expiryDate": "2027-03-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.ai",
+     "createDate": "2025-07-21",
+     "expiryDate": "2027-07-21",
+     "lastSeen": "2026-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.co",
+     "createDate": "2025-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.com",
+     "createDate": "2006-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.io",
+     "createDate": "2025-06-24",
+     "expiryDate": "2027-06-24",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.net",
+     "createDate": "2019-05-28",
+     "expiryDate": "2020-05-28",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafier.online",
+     "createDate": "2024-04-23",
+     "expiryDate": "2025-04-23",
+     "lastSeen": "2025-06-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiere.com",
+     "createDate": "2007-09-01",
+     "expiryDate": "2026-09-01",
+     "lastSeen": "2026-10-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafife.com",
+     "createDate": "2024-07-23",
+     "expiryDate": "2025-07-23",
+     "lastSeen": "2025-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafige.com",
+     "createDate": "2022-11-24",
+     "expiryDate": "2023-11-24",
+     "lastSeen": "2024-01-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.biz.id",
+     "createDate": "2026-09-03",
+     "expiryDate": "2027-09-03",
+     "lastSeen": "2026-09-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiire.cf",
+     "lastSeen": "2023-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiire.com",
+     "createDate": "2025-02-24",
+     "expiryDate": "2026-02-24",
+     "lastSeen": "2026-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.me",
+     "createDate": "2024-05-19",
+     "expiryDate": "2025-05-19",
+     "lastSeen": "2025-07-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.ml",
+     "lastSeen": "2023-08-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.my.id",
+     "createDate": "2025-03-03",
+     "expiryDate": "2026-03-03",
+     "lastSeen": "2026-05-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.net",
+     "createDate": "2023-02-26",
+     "expiryDate": "2024-02-26",
+     "lastSeen": "2024-04-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.org",
+     "createDate": "2021-04-19",
+     "expiryDate": "2023-04-19",
+     "lastSeen": "2022-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiire.pw",
+     "createDate": "2022-09-24",
+     "expiryDate": "2025-09-24",
+     "lastSeen": "2025-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.us",
+     "createDate": "2022-09-20",
+     "expiryDate": "2025-09-20",
+     "lastSeen": "2025-12-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.web.id",
+     "createDate": "2024-11-28",
+     "expiryDate": "2025-11-28",
+     "lastSeen": "2026-02-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiire.xyz",
+     "createDate": "2024-08-09",
+     "expiryDate": "2025-08-09",
+     "lastSeen": "2025-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafike.com",
+     "createDate": "2013-07-31",
+     "expiryDate": "2014-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.app",
+     "createDate": "2022-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.be",
+     "createDate": "2008-11-03",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.biz",
+     "createDate": "2017-09-25",
+     "expiryDate": "2018-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.biz.id",
+     "createDate": "2025-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-03-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.ca",
+     "createDate": "2021-03-24",
+     "expiryDate": "2025-03-24",
+     "lastSeen": "2025-05-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.cc",
+     "createDate": "2021-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.cfd",
+     "createDate": "2022-05-27",
+     "expiryDate": "2023-05-27",
+     "lastSeen": "2023-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.ch",
+     "createDate": "2000-12-18",
+     "lastSeen": "2024-03-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.click",
+     "createDate": "2021-12-25",
+     "expiryDate": "2022-12-25",
+     "lastSeen": "2023-02-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.cloud",
+     "createDate": "2025-10-19",
+     "expiryDate": "2026-10-19",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.club",
+     "createDate": "2019-07-16",
+     "expiryDate": "2024-07-16",
+     "lastSeen": "2024-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.co",
+     "createDate": "2026-05-19",
+     "expiryDate": "2027-05-19",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.co.uk",
+     "createDate": "2011-10-27",
+     "expiryDate": "2027-10-27",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.com",
+     "createDate": "1995-11-15",
+     "expiryDate": "2027-11-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.com.br",
+     "createDate": "2026-11-03",
+     "expiryDate": "2027-11-03",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.cyou",
+     "createDate": "2026-11-13",
+     "expiryDate": "2027-11-13",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.de",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.dev",
+     "createDate": "2023-11-27",
+     "expiryDate": "2026-11-27",
+     "lastSeen": "2025-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.dk",
+     "createDate": "2003-05-23",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.eu",
+     "createDate": "2025-08-26",
+     "expiryDate": "2026-10-05",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.eu.org",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.fi",
+     "createDate": "2018-10-09",
+     "expiryDate": "2028-10-09",
+     "lastSeen": "2026-02-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.host",
+     "createDate": "2022-10-25",
+     "expiryDate": "2023-10-25",
+     "lastSeen": "2023-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.in",
+     "createDate": "2023-07-05",
+     "expiryDate": "2029-07-05",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.info",
+     "createDate": "2025-02-20",
+     "expiryDate": "2026-02-20",
+     "lastSeen": "2026-03-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.io",
+     "createDate": "2026-10-31",
+     "expiryDate": "2027-10-31",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.it",
+     "createDate": "2024-10-18",
+     "expiryDate": "2025-10-18",
+     "lastSeen": "2025-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.life",
+     "createDate": "2025-03-18",
+     "expiryDate": "2026-03-18",
+     "lastSeen": "2026-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.link",
+     "createDate": "2016-09-02",
+     "expiryDate": "2024-09-02",
+     "lastSeen": "2024-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.live",
+     "createDate": "2025-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-11-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.lol",
+     "createDate": "2022-10-27",
+     "expiryDate": "2023-10-27",
+     "lastSeen": "2023-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.me",
+     "createDate": "2023-02-05",
+     "expiryDate": "2025-02-05",
+     "lastSeen": "2024-03-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.ml",
+     "lastSeen": "2023-08-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.monster",
+     "createDate": "2022-10-21",
+     "expiryDate": "2023-10-21",
+     "lastSeen": "2023-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.my.id",
+     "createDate": "2026-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.net",
+     "createDate": "1999-09-21",
+     "expiryDate": "2027-09-21",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.news",
+     "createDate": "2024-12-21",
+     "expiryDate": "2025-12-21",
+     "lastSeen": "2026-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.ninja",
+     "createDate": "2015-08-07",
+     "expiryDate": "2016-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.online",
+     "createDate": "2026-03-06",
+     "expiryDate": "2027-03-06",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.org",
+     "createDate": "2002-01-01",
+     "expiryDate": "2035-01-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.pl",
+     "createDate": "2016-04-25",
+     "expiryDate": "2026-05-25",
+     "lastSeen": "2026-04-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.pro",
+     "createDate": "2023-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.ro",
+     "createDate": "2026-06-12",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.ru",
+     "createDate": "2020-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.sbs",
+     "createDate": "2022-05-05",
+     "expiryDate": "2023-05-05",
+     "lastSeen": "2023-06-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.se",
+     "createDate": "2010-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.shop",
+     "createDate": "2023-12-31",
+     "expiryDate": "2024-12-31",
+     "lastSeen": "2024-09-26",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 3,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWVkaWFmaXJlLmZpdCIsImN1cnJlbnRQYWdlIjozfQ==",
+   "domains": [
+    {
+     "domainName": "mediafile.site",
+     "createDate": "2025-10-29",
+     "expiryDate": "2027-10-29",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.space",
+     "createDate": "2025-06-22",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2026-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.tk",
+     "lastSeen": "2023-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.top",
+     "createDate": "2026-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.us",
+     "createDate": "2008-05-02",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.vip",
+     "createDate": "2022-03-04",
+     "expiryDate": "2023-03-04",
+     "lastSeen": "2023-04-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.web.id",
+     "createDate": "2024-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2025-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafile.website",
+     "createDate": "2016-02-08",
+     "expiryDate": "2017-02-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafile.xyz",
+     "createDate": "2025-02-14",
+     "expiryDate": "2026-02-14",
+     "lastSeen": "2026-03-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafilre.com",
+     "createDate": "2018-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafilre.net",
+     "createDate": "2026-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafilre.online",
+     "createDate": "2025-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.club",
+     "createDate": "2022-10-28",
+     "expiryDate": "2023-10-28",
+     "lastSeen": "2024-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.co.kr",
+     "createDate": "2014-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-01-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.com",
+     "createDate": "2007-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.de",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.info",
+     "createDate": "2019-03-17",
+     "expiryDate": "2021-03-17",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.net",
+     "createDate": "2014-06-29",
+     "expiryDate": "2027-06-29",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafine.xyz",
+     "createDate": "2025-12-10",
+     "expiryDate": "2026-12-10",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiore.com",
+     "createDate": "2009-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafir-e.com",
+     "createDate": "2024-09-13",
+     "expiryDate": "2025-09-13",
+     "lastSeen": "2025-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafir0e.com",
+     "createDate": "2024-12-13",
+     "expiryDate": "2025-12-13",
+     "lastSeen": "2024-12-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafir3.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2024-05-28",
+     "lastSeen": "2024-07-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafir3.my.id",
+     "createDate": "2022-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafir4.com",
+     "createDate": "2023-08-08",
+     "expiryDate": "2024-08-08",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafir5e.com",
+     "createDate": "2024-10-21",
+     "expiryDate": "2025-10-21",
+     "lastSeen": "2024-10-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafir8.com",
+     "createDate": "2014-08-15",
+     "expiryDate": "2023-08-15",
+     "lastSeen": "2023-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafira.com",
+     "createDate": "2007-08-02",
+     "expiryDate": "2027-08-02",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafira.net",
+     "createDate": "2026-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafira.news",
+     "createDate": "2024-12-21",
+     "expiryDate": "2025-12-21",
+     "lastSeen": "2026-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafira.sa.com",
+     "createDate": "2026-05-01",
+     "expiryDate": "2027-05-01",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirae.com",
+     "createDate": "2023-01-17",
+     "expiryDate": "2024-01-17",
+     "lastSeen": "2024-02-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirbe.com",
+     "createDate": "2022-10-06",
+     "expiryDate": "2023-10-06",
+     "lastSeen": "2022-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirc.biz.id",
+     "createDate": "2023-02-25",
+     "expiryDate": "2025-02-25",
+     "lastSeen": "2024-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafird.com",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.32-b.it",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.academy",
+     "createDate": "2022-07-21",
+     "expiryDate": "2023-07-21",
+     "lastSeen": "2023-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.africa",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2023-06-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.agency",
+     "createDate": "2023-06-02",
+     "expiryDate": "2024-06-02",
+     "lastSeen": "2024-07-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.ai",
+     "createDate": "2026-02-10",
+     "expiryDate": "2028-02-10",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.app",
+     "createDate": "2019-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.asia",
+     "createDate": "2021-02-28",
+     "expiryDate": "2023-02-28",
+     "lastSeen": "2022-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.at",
+     "lastSeen": "2023-10-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.au",
+     "lastSeen": "2025-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.baby",
+     "createDate": "2023-11-02",
+     "expiryDate": "2024-11-02",
+     "lastSeen": "2024-12-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.bar",
+     "createDate": "2021-10-03",
+     "expiryDate": "2022-10-03",
+     "lastSeen": "2022-06-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.be",
+     "createDate": "2008-08-19",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.best",
+     "createDate": "2023-05-11",
+     "expiryDate": "2024-05-11",
+     "lastSeen": "2024-06-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.bet",
+     "createDate": "2023-05-11",
+     "expiryDate": "2024-05-11",
+     "lastSeen": "2024-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.bio",
+     "createDate": "2024-07-14",
+     "expiryDate": "2025-07-14",
+     "lastSeen": "2025-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.biz",
+     "createDate": "2020-08-23",
+     "expiryDate": "2027-08-23",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.biz.id",
+     "createDate": "2026-09-20",
+     "expiryDate": "2027-09-20",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.blog",
+     "createDate": "2026-01-23",
+     "expiryDate": "2027-01-23",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.bond",
+     "createDate": "2023-06-09",
+     "expiryDate": "2024-06-09",
+     "lastSeen": "2024-07-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.buzz",
+     "createDate": "2024-10-13",
+     "expiryDate": "2026-10-13",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.bz",
+     "createDate": "2023-02-14",
+     "expiryDate": "2027-02-14",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ca",
+     "createDate": "2010-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.cam",
+     "createDate": "2024-10-09",
+     "expiryDate": "2025-10-09",
+     "lastSeen": "2025-12-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.casa",
+     "createDate": "2015-06-02",
+     "expiryDate": "2016-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.cc",
+     "createDate": "2026-06-30",
+     "expiryDate": "2027-06-30",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.center",
+     "createDate": "2021-03-03",
+     "expiryDate": "2023-03-03",
+     "lastSeen": "2023-04-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.cfd",
+     "createDate": "2025-04-18",
+     "expiryDate": "2026-04-18",
+     "lastSeen": "2026-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.ch",
+     "expiryDate": "2026-10-07",
+     "lastSeen": "2026-10-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.cl",
+     "createDate": "2021-12-18",
+     "expiryDate": "2022-12-18",
+     "lastSeen": "2022-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.click",
+     "createDate": "2026-06-19",
+     "expiryDate": "2027-06-19",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.cloud",
+     "createDate": "2020-07-11",
+     "expiryDate": "2027-07-11",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.club",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.cm",
+     "createDate": "2025-06-04",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.cn",
+     "createDate": "2006-11-26",
+     "expiryDate": "2028-11-26",
+     "lastSeen": "2026-07-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.co",
+     "createDate": "2010-08-31",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.co.com",
+     "createDate": "2026-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.co.id",
+     "createDate": "2021-04-21",
+     "expiryDate": "2024-04-21",
+     "lastSeen": "2024-06-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.co.in",
+     "createDate": "2023-04-12",
+     "expiryDate": "2025-04-12",
+     "lastSeen": "2025-06-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.co.kr",
+     "createDate": "2010-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.co.uk",
+     "createDate": "2006-12-27",
+     "expiryDate": "2026-12-27",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.co.za",
+     "createDate": "2009-11-02",
+     "expiryDate": "2026-11-02",
+     "lastSeen": "2026-11-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com",
+     "createDate": "2002-08-11",
+     "expiryDate": "2031-08-11",
+     "lastSeen": "2026-08-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.ar",
+     "createDate": "2021-12-18",
+     "expiryDate": "2022-12-18",
+     "lastSeen": "2022-07-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.com.au",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.br",
+     "createDate": "2026-06-22",
+     "expiryDate": "2027-06-22",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.cn",
+     "createDate": "2026-09-17",
+     "expiryDate": "2027-09-17",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.co",
+     "createDate": "2026-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.de",
+     "createDate": "2025-10-15",
+     "expiryDate": "2026-10-15",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.com.mx",
+     "createDate": "2020-06-26",
+     "expiryDate": "2025-06-26",
+     "lastSeen": "2024-08-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.com.tr",
+     "createDate": "2009-06-05",
+     "expiryDate": "2027-06-04",
+     "lastSeen": "2026-01-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.company",
+     "createDate": "2023-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-08-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.contact",
+     "createDate": "2023-06-07",
+     "expiryDate": "2024-06-07",
+     "lastSeen": "2024-07-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.cyou",
+     "createDate": "2025-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.day",
+     "createDate": "2024-05-26",
+     "expiryDate": "2026-05-26",
+     "lastSeen": "2025-06-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.de",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.desi",
+     "createDate": "2023-06-07",
+     "expiryDate": "2024-06-07",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.dev",
+     "createDate": "2021-03-25",
+     "expiryDate": "2027-03-25",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.digital",
+     "createDate": "2022-04-14",
+     "expiryDate": "2023-04-14",
+     "lastSeen": "2023-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.direct",
+     "createDate": "2024-08-22",
+     "expiryDate": "2025-08-22",
+     "lastSeen": "2024-08-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.durban",
+     "createDate": "2022-06-01",
+     "expiryDate": "2023-06-01",
+     "lastSeen": "2022-07-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ec",
+     "createDate": "2022-06-28",
+     "expiryDate": "2026-06-28",
+     "lastSeen": "2025-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.es",
+     "createDate": "2019-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.eu",
+     "createDate": "2026-03-21",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.expert",
+     "createDate": "2023-07-14",
+     "expiryDate": "2024-07-14",
+     "lastSeen": "2024-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.fit",
+     "createDate": "2025-10-24",
+     "expiryDate": "2026-10-24",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 4,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWVkaWFmaXJlMi50ayIsImN1cnJlbnRQYWdlIjo0fQ==",
+   "domains": [
+    {
+     "domainName": "mediafire.forum",
+     "createDate": "2023-11-24",
+     "expiryDate": "2024-11-24",
+     "lastSeen": "2025-01-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.fr",
+     "createDate": "2019-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.fun",
+     "createDate": "2026-07-12",
+     "expiryDate": "2027-07-12",
+     "lastSeen": "2026-07-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ga",
+     "lastSeen": "2023-08-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.gay",
+     "createDate": "2022-11-11",
+     "expiryDate": "2023-11-11",
+     "lastSeen": "2023-12-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.gdn",
+     "createDate": "2016-04-28",
+     "expiryDate": "2026-04-28",
+     "lastSeen": "2026-05-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.gq",
+     "lastSeen": "2023-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.hair",
+     "createDate": "2024-07-25",
+     "expiryDate": "2026-07-25",
+     "lastSeen": "2025-08-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.help",
+     "createDate": "2023-09-12",
+     "expiryDate": "2024-09-12",
+     "lastSeen": "2024-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.host",
+     "createDate": "2025-11-14",
+     "expiryDate": "2026-11-14",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.icu",
+     "createDate": "2024-08-05",
+     "expiryDate": "2025-08-05",
+     "lastSeen": "2025-09-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.id",
+     "createDate": "2026-11-17",
+     "expiryDate": "2027-11-17",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.im",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.in",
+     "createDate": "2018-06-12",
+     "expiryDate": "2027-06-12",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.in.net",
+     "createDate": "2025-11-10",
+     "expiryDate": "2026-11-10",
+     "lastSeen": "2026-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.info",
+     "createDate": "2022-06-04",
+     "expiryDate": "2025-06-04",
+     "lastSeen": "2025-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ink",
+     "createDate": "2026-10-11",
+     "expiryDate": "2027-10-11",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.io",
+     "createDate": "2021-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ir",
+     "lastSeen": "2023-09-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.it",
+     "createDate": "2021-04-20",
+     "expiryDate": "2027-04-20",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.kim",
+     "createDate": "2023-08-15",
+     "expiryDate": "2024-08-15",
+     "lastSeen": "2024-10-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.kr",
+     "createDate": "2010-11-27",
+     "expiryDate": "2027-11-27",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.la",
+     "createDate": "2026-10-28",
+     "expiryDate": "2027-10-28",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.lat",
+     "createDate": "2023-06-30",
+     "expiryDate": "2026-06-30",
+     "lastSeen": "2026-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.li",
+     "lastSeen": "2023-12-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.life",
+     "createDate": "2024-04-14",
+     "expiryDate": "2025-04-14",
+     "lastSeen": "2025-05-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.live",
+     "createDate": "2026-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.lk",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.lol",
+     "createDate": "2024-10-09",
+     "expiryDate": "2025-10-09",
+     "lastSeen": "2025-12-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.love",
+     "createDate": "2023-06-15",
+     "expiryDate": "2024-06-15",
+     "lastSeen": "2024-07-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.lt",
+     "lastSeen": "2026-09-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.ma",
+     "createDate": "2024-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.marketing",
+     "createDate": "2023-06-12",
+     "expiryDate": "2024-06-12",
+     "lastSeen": "2024-07-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.me",
+     "createDate": "2026-05-12",
+     "expiryDate": "2027-05-12",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.media",
+     "createDate": "2021-11-25",
+     "expiryDate": "2027-11-25",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ml",
+     "lastSeen": "2023-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.mobi",
+     "createDate": "2024-08-25",
+     "expiryDate": "2025-08-25",
+     "lastSeen": "2025-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.mom",
+     "createDate": "2022-11-27",
+     "expiryDate": "2023-11-27",
+     "lastSeen": "2024-01-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.my",
+     "createDate": "2026-04-03",
+     "expiryDate": "2027-04-03",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.my.id",
+     "createDate": "2026-10-04",
+     "expiryDate": "2027-10-04",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.name",
+     "createDate": "2016-09-16",
+     "expiryDate": "2026-09-15",
+     "lastSeen": "2025-09-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.net",
+     "createDate": "2004-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.network",
+     "createDate": "2021-10-26",
+     "expiryDate": "2027-10-26",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ninja",
+     "createDate": "2023-03-07",
+     "expiryDate": "2024-03-07",
+     "lastSeen": "2024-05-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.nl",
+     "createDate": "2008-01-06",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.one",
+     "createDate": "2023-11-21",
+     "expiryDate": "2024-11-21",
+     "lastSeen": "2025-01-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.online",
+     "createDate": "2025-08-31",
+     "expiryDate": "2026-08-31",
+     "lastSeen": "2026-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.org",
+     "createDate": "2004-04-29",
+     "expiryDate": "2027-04-29",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ovh",
+     "createDate": "2014-11-24",
+     "expiryDate": "2020-11-24",
+     "lastSeen": "2020-04-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.pages.dev",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.pics",
+     "createDate": "2026-01-14",
+     "expiryDate": "2027-01-14",
+     "lastSeen": "2026-11-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.pl",
+     "createDate": "2024-04-19",
+     "expiryDate": "2025-05-19",
+     "lastSeen": "2025-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.pro",
+     "createDate": "2025-09-12",
+     "expiryDate": "2027-09-12",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.pub",
+     "createDate": "2023-09-04",
+     "expiryDate": "2024-09-04",
+     "lastSeen": "2024-11-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.pw",
+     "createDate": "2024-12-17",
+     "expiryDate": "2026-12-17",
+     "lastSeen": "2026-01-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.re",
+     "createDate": "2022-05-31",
+     "expiryDate": "2024-05-31",
+     "lastSeen": "2023-06-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.rsvp",
+     "createDate": "2023-08-18",
+     "expiryDate": "2024-08-18",
+     "lastSeen": "2024-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.ru",
+     "createDate": "2013-07-19",
+     "expiryDate": "2027-07-19",
+     "lastSeen": "2026-11-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ru.com",
+     "createDate": "2025-02-08",
+     "expiryDate": "2026-02-08",
+     "lastSeen": "2026-03-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.sa.com",
+     "createDate": "2025-01-19",
+     "expiryDate": "2026-01-19",
+     "lastSeen": "2026-04-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.sbs",
+     "createDate": "2025-09-11",
+     "expiryDate": "2026-09-11",
+     "lastSeen": "2026-11-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.se",
+     "createDate": "2015-02-14",
+     "expiryDate": "2021-02-14",
+     "lastSeen": "2020-04-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.shop",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.si",
+     "createDate": "2026-10-08",
+     "expiryDate": "2027-10-08",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.site",
+     "createDate": "2026-03-29",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.social",
+     "createDate": "2023-01-29",
+     "expiryDate": "2024-01-29",
+     "lastSeen": "2024-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.software",
+     "createDate": "2024-08-23",
+     "expiryDate": "2025-08-23",
+     "lastSeen": "2024-08-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.space",
+     "createDate": "2025-09-29",
+     "expiryDate": "2026-09-29",
+     "lastSeen": "2026-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.store",
+     "createDate": "2025-08-03",
+     "expiryDate": "2026-08-03",
+     "lastSeen": "2026-10-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.su",
+     "createDate": "2022-01-22",
+     "expiryDate": "2023-01-22",
+     "lastSeen": "2022-11-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.tech",
+     "createDate": "2026-07-02",
+     "expiryDate": "2027-07-02",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.tel",
+     "createDate": "2025-03-17",
+     "expiryDate": "2026-03-17",
+     "lastSeen": "2026-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.tk",
+     "lastSeen": "2023-04-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.tm",
+     "createDate": "2026-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.tn",
+     "createDate": "2025-02-24",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.today",
+     "createDate": "2022-06-02",
+     "expiryDate": "2023-06-02",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.top",
+     "createDate": "2023-08-19",
+     "expiryDate": "2027-08-19",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.tv",
+     "lastSeen": "2025-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.uk",
+     "createDate": "2026-01-20",
+     "expiryDate": "2027-01-20",
+     "lastSeen": "2026-02-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.uno",
+     "createDate": "2022-03-06",
+     "expiryDate": "2023-03-06",
+     "lastSeen": "2023-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.us",
+     "createDate": "2025-04-17",
+     "expiryDate": "2027-04-17",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.us.com",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2025-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.vip",
+     "createDate": "2022-01-10",
+     "expiryDate": "2023-01-10",
+     "lastSeen": "2023-02-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.web.id",
+     "createDate": "2026-02-07",
+     "expiryDate": "2027-02-07",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.website",
+     "createDate": "2025-01-04",
+     "expiryDate": "2026-01-04",
+     "lastSeen": "2026-03-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.wiki",
+     "createDate": "2023-06-18",
+     "expiryDate": "2024-06-18",
+     "lastSeen": "2024-07-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.work",
+     "createDate": "2021-06-02",
+     "expiryDate": "2022-06-02",
+     "lastSeen": "2022-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.works",
+     "createDate": "2025-11-18",
+     "expiryDate": "2027-11-18",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.world",
+     "createDate": "2024-07-28",
+     "expiryDate": "2025-07-28",
+     "lastSeen": "2025-09-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.ws",
+     "createDate": "2023-09-17",
+     "expiryDate": "2025-09-17",
+     "lastSeen": "2024-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire.wtf",
+     "createDate": "2023-06-15",
+     "expiryDate": "2024-06-15",
+     "lastSeen": "2024-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.xyz",
+     "createDate": "2021-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.za.com",
+     "createDate": "2025-09-01",
+     "expiryDate": "2026-09-01",
+     "lastSeen": "2025-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire.zip",
+     "createDate": "2023-05-25",
+     "expiryDate": "2025-05-25",
+     "lastSeen": "2025-08-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire1.com",
+     "createDate": "2022-01-11",
+     "expiryDate": "2023-01-11",
+     "lastSeen": "2023-02-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire1.my.id",
+     "createDate": "2024-12-25",
+     "expiryDate": "2025-12-25",
+     "lastSeen": "2026-02-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire2.com",
+     "createDate": "2023-10-05",
+     "expiryDate": "2024-10-05",
+     "lastSeen": "2024-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire2.info",
+     "createDate": "2019-05-10",
+     "expiryDate": "2025-05-10",
+     "lastSeen": "2025-06-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire2.my.id",
+     "createDate": "2024-12-25",
+     "expiryDate": "2025-12-25",
+     "lastSeen": "2026-02-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire2.tk",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 5,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibWVkaWFmaXJldy5jb20iLCJjdXJyZW50UGFnZSI6NX0=",
+   "domains": [
+    {
+     "domainName": "mediafire3.my.id",
+     "createDate": "2024-12-25",
+     "expiryDate": "2025-12-25",
+     "lastSeen": "2026-01-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire4.com",
+     "createDate": "2011-01-13",
+     "expiryDate": "2015-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafire9.com",
+     "createDate": "2012-10-27",
+     "expiryDate": "2014-10-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafire9.net",
+     "createDate": "2012-01-04",
+     "expiryDate": "2015-01-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirea.com",
+     "createDate": "2024-10-06",
+     "expiryDate": "2026-10-06",
+     "lastSeen": "2026-11-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirea.icu",
+     "createDate": "2025-10-30",
+     "expiryDate": "2026-10-30",
+     "lastSeen": "2026-12-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirea.my.id",
+     "lastSeen": "2025-05-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirea.sa.com",
+     "createDate": "2024-11-20",
+     "expiryDate": "2025-11-20",
+     "lastSeen": "2026-01-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafireb.com",
+     "createDate": "2023-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2024-11-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirec.biz.id",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirec.com",
+     "createDate": "2023-08-09",
+     "expiryDate": "2024-08-09",
+     "lastSeen": "2023-08-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirec.tk",
+     "lastSeen": "2023-07-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafired.com",
+     "createDate": "2024-06-11",
+     "expiryDate": "2027-06-11",
+     "lastSeen": "2026-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafired.my.id",
+     "createDate": "2026-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafired.net",
+     "createDate": "2017-05-08",
+     "expiryDate": "2018-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafired.org",
+     "createDate": "2012-11-01",
+     "expiryDate": "2014-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafired.web.id",
+     "createDate": "2026-06-06",
+     "expiryDate": "2027-06-06",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.32-b.it",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.biz",
+     "createDate": "2016-08-13",
+     "expiryDate": "2017-08-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.biz.id",
+     "lastSeen": "2025-04-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.buzz",
+     "createDate": "2024-03-29",
+     "expiryDate": "2025-03-29",
+     "lastSeen": "2025-06-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.cf",
+     "lastSeen": "2023-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.cfd",
+     "createDate": "2022-12-09",
+     "expiryDate": "2023-12-09",
+     "lastSeen": "2023-12-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.cloud",
+     "createDate": "2023-10-12",
+     "expiryDate": "2024-10-12",
+     "lastSeen": "2023-11-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.com",
+     "createDate": "2025-05-18",
+     "expiryDate": "2026-05-18",
+     "lastSeen": "2026-07-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.cyou",
+     "createDate": "2023-01-10",
+     "expiryDate": "2024-01-10",
+     "lastSeen": "2024-03-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.eu.cc",
+     "createDate": "2026-05-14",
+     "expiryDate": "2027-05-14",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.fun",
+     "createDate": "2024-03-16",
+     "expiryDate": "2026-03-16",
+     "lastSeen": "2025-04-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.icu",
+     "createDate": "2025-04-30",
+     "expiryDate": "2027-04-30",
+     "lastSeen": "2026-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.lol",
+     "createDate": "2022-12-04",
+     "expiryDate": "2024-12-04",
+     "lastSeen": "2023-12-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.me",
+     "createDate": "2023-01-18",
+     "expiryDate": "2025-01-18",
+     "lastSeen": "2024-02-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.mom",
+     "createDate": "2022-12-06",
+     "expiryDate": "2023-12-06",
+     "lastSeen": "2024-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.my.id",
+     "createDate": "2026-10-22",
+     "expiryDate": "2027-10-22",
+     "lastSeen": "2026-10-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.net",
+     "createDate": "2021-09-14",
+     "expiryDate": "2024-09-14",
+     "lastSeen": "2024-10-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.news",
+     "createDate": "2024-12-21",
+     "expiryDate": "2025-12-21",
+     "lastSeen": "2026-02-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.online",
+     "createDate": "2023-04-29",
+     "expiryDate": "2024-04-29",
+     "lastSeen": "2024-06-06",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.org",
+     "createDate": "2024-08-19",
+     "expiryDate": "2025-08-19",
+     "lastSeen": "2025-06-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.pw",
+     "createDate": "2024-11-09",
+     "expiryDate": "2025-11-09",
+     "lastSeen": "2024-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.sa.com",
+     "createDate": "2025-12-26",
+     "expiryDate": "2026-12-26",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.sbs",
+     "createDate": "2024-08-06",
+     "expiryDate": "2025-08-06",
+     "lastSeen": "2025-09-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.store",
+     "createDate": "2023-04-24",
+     "expiryDate": "2025-04-24",
+     "lastSeen": "2024-05-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiree.top",
+     "createDate": "2022-12-01",
+     "expiryDate": "2023-12-01",
+     "lastSeen": "2024-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.uno",
+     "createDate": "2022-06-17",
+     "expiryDate": "2023-06-17",
+     "lastSeen": "2023-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.us.com",
+     "createDate": "2025-10-24",
+     "expiryDate": "2026-10-24",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.web.id",
+     "createDate": "2026-12-04",
+     "expiryDate": "2027-12-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiree.xyz",
+     "createDate": "2025-12-05",
+     "expiryDate": "2026-12-05",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiref.com",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirei.com",
+     "createDate": "2020-08-17",
+     "expiryDate": "2021-08-17",
+     "lastSeen": "2020-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirei.my.id",
+     "createDate": "2023-05-16",
+     "expiryDate": "2027-05-16",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirei.sa.com",
+     "createDate": "2025-01-17",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-02-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirej.xyz",
+     "createDate": "2022-01-27",
+     "expiryDate": "2023-01-27",
+     "lastSeen": "2023-03-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirek.sa.com",
+     "createDate": "2025-04-01",
+     "expiryDate": "2026-04-01",
+     "lastSeen": "2026-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirel.com",
+     "createDate": "2007-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirel.my.id",
+     "createDate": "2023-10-16",
+     "expiryDate": "2024-10-16",
+     "lastSeen": "2024-12-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiren.com",
+     "createDate": "2022-11-01",
+     "expiryDate": "2023-11-01",
+     "lastSeen": "2023-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafireo.blogspot.in",
+     "createDate": "2020-06-24",
+     "expiryDate": "2026-06-24",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafireo.blogspot.rs",
+     "createDate": "2008-03-10",
+     "expiryDate": "2026-03-10",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafireo.com",
+     "createDate": "2023-11-13",
+     "expiryDate": "2024-11-13",
+     "lastSeen": "2023-11-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafireo.tk",
+     "lastSeen": "2023-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafireo.xyz",
+     "createDate": "2023-05-20",
+     "expiryDate": "2024-05-20",
+     "lastSeen": "2024-06-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafireo.za.com",
+     "createDate": "2025-03-08",
+     "expiryDate": "2027-03-08",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirep.biz.id",
+     "createDate": "2023-02-08",
+     "expiryDate": "2024-02-08",
+     "lastSeen": "2024-04-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirep.my.id",
+     "createDate": "2023-05-16",
+     "expiryDate": "2026-05-16",
+     "lastSeen": "2026-07-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafireq.biz.id",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafireq.pw",
+     "createDate": "2024-11-09",
+     "expiryDate": "2025-11-09",
+     "lastSeen": "2026-01-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirer.co.uk",
+     "createDate": "2025-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-09-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirer.com",
+     "createDate": "2025-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-04-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirer.my.id",
+     "createDate": "2022-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirer.uk",
+     "createDate": "2025-01-26",
+     "expiryDate": "2026-01-26",
+     "lastSeen": "2026-09-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirer.xyz",
+     "createDate": "2022-05-25",
+     "expiryDate": "2023-05-25",
+     "lastSeen": "2023-07-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.biz",
+     "createDate": "2015-07-09",
+     "expiryDate": "2016-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.biz.id",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.cf",
+     "lastSeen": "2023-07-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.co",
+     "createDate": "2024-03-01",
+     "expiryDate": "2027-03-01",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.co.uk",
+     "createDate": "2023-09-11",
+     "expiryDate": "2024-09-11",
+     "lastSeen": "2024-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.college",
+     "createDate": "2024-05-14",
+     "expiryDate": "2025-05-14",
+     "lastSeen": "2025-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.com",
+     "createDate": "2006-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.com.tr",
+     "createDate": "2025-04-07",
+     "expiryDate": "2026-04-06",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.ga",
+     "lastSeen": "2023-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.hair",
+     "createDate": "2024-04-09",
+     "expiryDate": "2025-04-09",
+     "lastSeen": "2025-05-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.info",
+     "createDate": "2014-08-05",
+     "expiryDate": "2015-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.live",
+     "createDate": "2023-01-26",
+     "expiryDate": "2024-01-26",
+     "lastSeen": "2024-04-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.monster",
+     "createDate": "2024-04-17",
+     "expiryDate": "2025-04-17",
+     "lastSeen": "2025-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.my.id",
+     "createDate": "2024-11-30",
+     "expiryDate": "2025-11-30",
+     "lastSeen": "2026-01-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.net",
+     "createDate": "2022-04-13",
+     "expiryDate": "2025-04-13",
+     "lastSeen": "2025-06-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.online",
+     "createDate": "2022-01-06",
+     "expiryDate": "2023-01-06",
+     "lastSeen": "2023-02-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.org",
+     "createDate": "2011-07-25",
+     "expiryDate": "2014-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.pages.dev",
+     "lastSeen": "2025-07-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.quest",
+     "createDate": "2024-03-19",
+     "expiryDate": "2025-03-19",
+     "lastSeen": "2025-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.sa.com",
+     "createDate": "2024-12-03",
+     "expiryDate": "2026-12-03",
+     "lastSeen": "2026-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.tk",
+     "lastSeen": "2023-07-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.top",
+     "createDate": "2023-09-04",
+     "expiryDate": "2025-09-04",
+     "lastSeen": "2024-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.uk",
+     "createDate": "2023-09-11",
+     "expiryDate": "2024-09-11",
+     "lastSeen": "2024-10-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.us",
+     "createDate": "2013-07-27",
+     "expiryDate": "2014-07-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafires.website",
+     "createDate": "2022-08-07",
+     "expiryDate": "2023-08-07",
+     "lastSeen": "2023-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.work",
+     "createDate": "2015-06-05",
+     "expiryDate": "2016-06-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafires.xyz",
+     "createDate": "2026-06-10",
+     "expiryDate": "2027-06-10",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiret.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiret.info",
+     "createDate": "2025-06-04",
+     "expiryDate": "2026-06-04",
+     "lastSeen": "2026-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirew.com",
+     "createDate": "2023-07-09",
+     "expiryDate": "2026-07-09",
+     "lastSeen": "2025-07-16",
+     "isDropped": true
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 566,
+   "currentPage": 6,
+   "totalPages": 6,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "mediafirew.xyz",
+     "createDate": "2023-01-20",
+     "expiryDate": "2024-01-20",
+     "lastSeen": "2024-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.biz.id",
+     "createDate": "2023-02-24",
+     "expiryDate": "2025-02-24",
+     "lastSeen": "2024-03-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirex.com",
+     "createDate": "2026-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.cyou",
+     "createDate": "2023-02-20",
+     "expiryDate": "2025-02-20",
+     "lastSeen": "2024-03-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirex.ga",
+     "lastSeen": "2020-03-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.icu",
+     "createDate": "2025-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.my.id",
+     "createDate": "2023-02-23",
+     "expiryDate": "2025-02-23",
+     "lastSeen": "2024-03-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirex.org",
+     "createDate": "2023-01-02",
+     "expiryDate": "2024-01-02",
+     "lastSeen": "2024-02-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.sa.com",
+     "createDate": "2026-01-05",
+     "expiryDate": "2027-01-05",
+     "lastSeen": "2026-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.sbs",
+     "createDate": "2023-02-12",
+     "expiryDate": "2024-02-12",
+     "lastSeen": "2023-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.site",
+     "createDate": "2024-12-06",
+     "expiryDate": "2025-12-06",
+     "lastSeen": "2025-04-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirex.xyz",
+     "createDate": "2023-12-07",
+     "expiryDate": "2024-12-07",
+     "lastSeen": "2025-01-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirey.my.id",
+     "createDate": "2024-12-19",
+     "lastSeen": "2025-01-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirez.biz.id",
+     "createDate": "2023-04-05",
+     "expiryDate": "2024-04-05",
+     "lastSeen": "2024-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirez.com",
+     "createDate": "2013-04-03",
+     "expiryDate": "2024-04-03",
+     "lastSeen": "2024-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirez.my.id",
+     "createDate": "2023-07-03",
+     "expiryDate": "2024-07-03",
+     "lastSeen": "2024-09-14",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirez.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirez.org",
+     "createDate": "2011-08-13",
+     "expiryDate": "2014-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirez.xyz",
+     "createDate": "2022-08-31",
+     "expiryDate": "2023-08-31",
+     "lastSeen": "2023-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirfe.com",
+     "createDate": "2023-02-03",
+     "expiryDate": "2024-02-03",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirge.com",
+     "createDate": "2022-11-14",
+     "expiryDate": "2023-11-14",
+     "lastSeen": "2022-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirh.com",
+     "createDate": "2024-11-03",
+     "expiryDate": "2025-11-03",
+     "lastSeen": "2025-12-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafiri.com",
+     "createDate": "2026-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiri.net",
+     "createDate": "2021-06-27",
+     "expiryDate": "2022-06-27",
+     "lastSeen": "2021-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirie.co",
+     "createDate": "2023-07-17",
+     "expiryDate": "2024-07-17",
+     "lastSeen": "2024-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirje.com",
+     "createDate": "2023-07-01",
+     "expiryDate": "2024-07-01",
+     "lastSeen": "2024-01-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.biz",
+     "createDate": "2009-03-31",
+     "expiryDate": "2027-03-30",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.co",
+     "createDate": "2012-09-19",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.co.uk",
+     "createDate": "2022-07-19",
+     "expiryDate": "2023-07-19",
+     "lastSeen": "2023-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.com",
+     "createDate": "1997-09-13",
+     "expiryDate": "2026-09-12",
+     "lastSeen": "2025-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.de",
+     "createDate": "2022-11-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.fr",
+     "createDate": "1999-07-14",
+     "expiryDate": "2026-12-15",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.io",
+     "createDate": "2026-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.net",
+     "createDate": "1998-06-23",
+     "expiryDate": "2026-06-22",
+     "lastSeen": "2025-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.online",
+     "createDate": "2026-10-12",
+     "expiryDate": "2027-10-12",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.org",
+     "createDate": "2000-11-12",
+     "expiryDate": "2020-11-12",
+     "lastSeen": "2020-03-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.ru",
+     "createDate": "2023-01-24",
+     "expiryDate": "2027-01-24",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.store",
+     "createDate": "2023-01-24",
+     "expiryDate": "2024-01-24",
+     "lastSeen": "2023-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.us",
+     "createDate": "2023-09-09",
+     "expiryDate": "2029-09-09",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirm.xyz",
+     "createDate": "2025-12-09",
+     "expiryDate": "2026-12-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiro.com",
+     "createDate": "2025-06-09",
+     "expiryDate": "2027-06-09",
+     "lastSeen": "2026-06-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirr.com",
+     "createDate": "2019-06-05",
+     "expiryDate": "2027-06-05",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.biz.id",
+     "createDate": "2023-04-10",
+     "expiryDate": "2024-04-10",
+     "lastSeen": "2024-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.cfd",
+     "createDate": "2023-06-11",
+     "expiryDate": "2024-06-11",
+     "lastSeen": "2023-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.click",
+     "createDate": "2024-10-10",
+     "expiryDate": "2025-10-10",
+     "lastSeen": "2025-12-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.com",
+     "createDate": "2016-03-04",
+     "expiryDate": "2024-03-04",
+     "lastSeen": "2023-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.my.id",
+     "createDate": "2023-06-16",
+     "expiryDate": "2025-06-16",
+     "lastSeen": "2024-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.online",
+     "createDate": "2023-06-18",
+     "expiryDate": "2025-06-18",
+     "lastSeen": "2024-07-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirre.ru.com",
+     "createDate": "2026-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirre.web.id",
+     "createDate": "2025-01-29",
+     "expiryDate": "2026-01-29",
+     "lastSeen": "2026-04-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafirre.za.com",
+     "createDate": "2026-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirs.com",
+     "createDate": "2019-05-28",
+     "expiryDate": "2027-05-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirw.com",
+     "createDate": "2008-11-14",
+     "expiryDate": "2024-11-14",
+     "lastSeen": "2024-07-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirwe.com",
+     "createDate": "2023-07-09",
+     "expiryDate": "2024-07-09",
+     "lastSeen": "2024-03-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafiry.com",
+     "createDate": "2022-08-18",
+     "expiryDate": "2023-08-18",
+     "lastSeen": "2023-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafirz.sa.com",
+     "createDate": "2024-12-11",
+     "expiryDate": "2026-12-11",
+     "lastSeen": "2026-01-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafise.com",
+     "createDate": "2025-02-06",
+     "expiryDate": "2026-02-06",
+     "lastSeen": "2025-02-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "mediafite.my.id",
+     "createDate": "2023-05-25",
+     "expiryDate": "2024-05-25",
+     "lastSeen": "2023-09-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafite.xyz",
+     "createDate": "2022-12-23",
+     "expiryDate": "2023-12-23",
+     "lastSeen": "2022-12-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafive.co.uk",
+     "createDate": "2024-06-22",
+     "expiryDate": "2025-06-22",
+     "lastSeen": "2025-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafive.com",
+     "createDate": "2012-01-27",
+     "expiryDate": "2027-01-27",
+     "lastSeen": "2026-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafive.fr",
+     "createDate": "2026-08-17",
+     "expiryDate": "2027-08-17",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafive.it",
+     "createDate": "2004-02-11",
+     "expiryDate": "2027-04-28",
+     "lastSeen": "2026-08-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafive.org",
+     "createDate": "2024-10-20",
+     "expiryDate": "2026-10-20",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediafixe.com",
+     "createDate": "2023-05-17",
+     "expiryDate": "2024-05-17",
+     "lastSeen": "2023-10-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "mediaflire.com",
+     "createDate": "2025-06-25",
+     "expiryDate": "2026-06-25",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

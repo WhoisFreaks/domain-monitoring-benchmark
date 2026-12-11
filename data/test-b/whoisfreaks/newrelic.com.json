@@ -1,0 +1,3553 @@
+[
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 1,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibmV1cmFsaWMuY29kZXMiLCJjdXJyZW50UGFnZSI6MX0=",
+   "domains": [
+    {
+     "domainName": "nacrelic.com",
+     "createDate": "2023-04-01",
+     "expiryDate": "2024-04-01",
+     "lastSeen": "2024-05-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "nawrelic.com",
+     "createDate": "2016-03-15",
+     "expiryDate": "2017-03-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "nearclic.com",
+     "createDate": "2019-10-30",
+     "expiryDate": "2020-10-30",
+     "lastSeen": "2019-11-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "nearelec.fr",
+     "createDate": "2016-01-14",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "nearepic.com",
+     "createDate": "2012-05-04",
+     "expiryDate": "2014-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "nearepic.xyz",
+     "createDate": "2025-09-17",
+     "expiryDate": "2026-09-17",
+     "lastSeen": "2026-10-31",
+     "isDropped": true
+    },
+    {
+     "domainName": "nearrelic.com",
+     "createDate": "2013-02-20",
+     "expiryDate": "2015-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "nebrelec.com",
+     "createDate": "2005-05-18",
+     "expiryDate": "2027-05-18",
+     "lastSeen": "2026-07-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "necrolic.cn",
+     "createDate": "2024-12-08",
+     "expiryDate": "2026-12-08",
+     "lastSeen": "2026-01-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "necrolic.com",
+     "createDate": "2023-08-24",
+     "expiryDate": "2024-08-24",
+     "lastSeen": "2024-10-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "necrolic.net",
+     "createDate": "2023-08-24",
+     "expiryDate": "2024-08-24",
+     "lastSeen": "2024-10-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "necrolic.org",
+     "createDate": "2023-08-24",
+     "expiryDate": "2025-08-24",
+     "lastSeen": "2024-09-27",
+     "isDropped": true
+    },
+    {
+     "domainName": "necrolic.ru",
+     "createDate": "2025-05-13",
+     "expiryDate": "2027-05-13",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.biz",
+     "createDate": "2010-05-07",
+     "expiryDate": "2024-05-06",
+     "lastSeen": "2024-06-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.com",
+     "createDate": "2021-03-22",
+     "expiryDate": "2028-03-22",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.net",
+     "createDate": "2018-09-16",
+     "expiryDate": "2019-09-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.no",
+     "createDate": "2012-07-04",
+     "lastSeen": "2026-07-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.org",
+     "createDate": "2005-10-13",
+     "expiryDate": "2014-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "nedrelid.se",
+     "createDate": "2018-02-22",
+     "expiryDate": "2027-02-22",
+     "lastSeen": "2026-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "neeralic.com",
+     "createDate": "2021-12-08",
+     "expiryDate": "2027-12-08",
+     "lastSeen": "2025-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "neerelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "neewrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nehrelia.com",
+     "createDate": "2026-08-10",
+     "expiryDate": "2028-08-10",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neiretic.com",
+     "createDate": "2026-07-10",
+     "expiryDate": "2027-07-10",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "nemrelic.com",
+     "createDate": "2024-05-17",
+     "expiryDate": "2028-05-17",
+     "lastSeen": "2026-06-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "nenrelif.cf",
+     "lastSeen": "2024-03-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "neodelic.com",
+     "createDate": "2020-07-06",
+     "expiryDate": "2025-07-06",
+     "lastSeen": "2025-08-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "neonrelic.com",
+     "createDate": "1999-11-02",
+     "expiryDate": "2027-11-02",
+     "lastSeen": "2026-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "neonrelic.net",
+     "createDate": "2025-11-30",
+     "expiryDate": "2026-11-30",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neonrelic.online",
+     "createDate": "2025-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "neonrelic.pics",
+     "createDate": "2026-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-08-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "neonrelic.store",
+     "createDate": "2025-08-28",
+     "expiryDate": "2026-08-28",
+     "lastSeen": "2026-10-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelia.com",
+     "createDate": "2025-03-26",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelic.com",
+     "createDate": "2000-03-27",
+     "expiryDate": "2027-03-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelic.com.au",
+     "lastSeen": "2026-04-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelic.com.br",
+     "createDate": "2026-08-22",
+     "expiryDate": "2028-08-22",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelic.io",
+     "createDate": "2026-05-22",
+     "expiryDate": "2027-05-22",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelic.store",
+     "createDate": "2024-08-22",
+     "expiryDate": "2025-08-22",
+     "lastSeen": "2025-10-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelica.art",
+     "createDate": "2025-09-02",
+     "expiryDate": "2026-09-02",
+     "lastSeen": "2026-10-15",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelica.com",
+     "createDate": "2025-07-27",
+     "expiryDate": "2026-07-27",
+     "lastSeen": "2026-09-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelica.shop",
+     "createDate": "2025-07-27",
+     "expiryDate": "2026-07-27",
+     "lastSeen": "2026-09-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelics.com",
+     "createDate": "2024-07-11",
+     "expiryDate": "2025-07-11",
+     "lastSeen": "2025-07-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelics.shop",
+     "createDate": "2022-06-06",
+     "expiryDate": "2023-06-06",
+     "lastSeen": "2023-07-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelif.com",
+     "createDate": "2023-10-13",
+     "expiryDate": "2025-10-13",
+     "lastSeen": "2025-11-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelif.ru",
+     "lastSeen": "2020-10-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "neorelik.com",
+     "createDate": "2022-09-19",
+     "expiryDate": "2027-09-19",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelin.com",
+     "createDate": "2018-11-26",
+     "expiryDate": "2019-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelis.com",
+     "createDate": "2026-01-06",
+     "expiryDate": "2027-01-06",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelix.com",
+     "createDate": "2022-06-07",
+     "expiryDate": "2023-06-07",
+     "lastSeen": "2023-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorelix.net",
+     "createDate": "2014-10-13",
+     "expiryDate": "2020-10-13",
+     "lastSeen": "2020-04-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "neoreliz.net",
+     "createDate": "2012-06-26",
+     "expiryDate": "2014-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neorepic.net",
+     "createDate": "2020-02-25",
+     "expiryDate": "2022-02-25",
+     "lastSeen": "2021-03-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "neoretic.com",
+     "createDate": "2025-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neotelic.ai",
+     "createDate": "2026-09-21",
+     "expiryDate": "2028-09-21",
+     "lastSeen": "2026-10-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neotelic.com",
+     "createDate": "2025-12-26",
+     "expiryDate": "2026-12-26",
+     "lastSeen": "2026-07-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "nephelic.app",
+     "createDate": "2026-10-23",
+     "expiryDate": "2027-10-23",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "nephelic.com",
+     "createDate": "2026-08-05",
+     "expiryDate": "2027-08-05",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "neprellc.com",
+     "createDate": "2014-03-09",
+     "expiryDate": "2029-03-09",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neqrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerdrelic.com",
+     "createDate": "2026-01-12",
+     "expiryDate": "2028-01-12",
+     "lastSeen": "2026-01-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerdrelic.net",
+     "createDate": "2017-11-15",
+     "expiryDate": "2018-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerelic.com",
+     "createDate": "2022-01-30",
+     "expiryDate": "2023-01-30",
+     "lastSeen": "2023-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerelica.ga",
+     "lastSeen": "2023-05-08",
+     "isDropped": true
+    },
+    {
+     "domainName": "nerrelix.com",
+     "createDate": "2022-11-28",
+     "expiryDate": "2026-11-28",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerrelix.info",
+     "createDate": "2022-11-28",
+     "expiryDate": "2027-11-28",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerwelia.com",
+     "createDate": "2023-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerwelia.online",
+     "createDate": "2023-12-03",
+     "expiryDate": "2027-12-03",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "nerwelia.pl",
+     "createDate": "2023-12-25",
+     "expiryDate": "2026-01-24",
+     "lastSeen": "2026-01-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "nerwelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nesrelic.com",
+     "createDate": "2025-08-21",
+     "expiryDate": "2026-08-21",
+     "lastSeen": "2025-08-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "nesrelics.com",
+     "createDate": "2023-03-21",
+     "expiryDate": "2027-03-21",
+     "lastSeen": "2026-09-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "nestelic.com",
+     "createDate": "2024-08-20",
+     "expiryDate": "2026-08-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": true
+    },
+    {
+     "domainName": "nestrelic.shop",
+     "createDate": "2026-01-07",
+     "expiryDate": "2027-01-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "netdelic.com",
+     "createDate": "2021-09-13",
+     "expiryDate": "2022-09-13",
+     "lastSeen": "2022-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "nethelic.com",
+     "createDate": "2013-11-24",
+     "expiryDate": "2014-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "nethelic.website",
+     "createDate": "2024-03-09",
+     "expiryDate": "2025-03-09",
+     "lastSeen": "2025-04-09",
+     "isDropped": true
+    },
+    {
+     "domainName": "netr3lic.cl",
+     "createDate": "2023-10-18",
+     "expiryDate": "2027-10-18",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelic.app",
+     "createDate": "2026-02-24",
+     "expiryDate": "2027-02-24",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelic.com",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelic.net",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelic.org",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelic.site",
+     "createDate": "2025-04-21",
+     "expiryDate": "2026-04-21",
+     "lastSeen": "2026-06-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "netrelic.us",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelics.co.uk",
+     "createDate": "2014-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-05-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelics.com",
+     "createDate": "2025-10-26",
+     "expiryDate": "2027-10-26",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelics.net",
+     "createDate": "2014-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelics.shop",
+     "createDate": "2025-11-13",
+     "expiryDate": "2026-11-13",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelics.uk",
+     "createDate": "2014-12-14",
+     "expiryDate": "2026-12-14",
+     "lastSeen": "2026-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelim.com",
+     "createDate": "2026-03-12",
+     "expiryDate": "2027-03-12",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelis.com",
+     "createDate": "2026-09-18",
+     "expiryDate": "2027-09-18",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelix.com",
+     "createDate": "2021-03-18",
+     "expiryDate": "2027-03-18",
+     "lastSeen": "2026-01-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "netrelix.org",
+     "createDate": "2024-10-04",
+     "expiryDate": "2026-10-04",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "netretic.eu",
+     "createDate": "2023-12-29",
+     "lastSeen": "2026-02-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "netretic.hr",
+     "createDate": "2004-07-04",
+     "expiryDate": "2027-10-25",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "neudelic.com",
+     "createDate": "2021-11-01",
+     "expiryDate": "2027-11-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuerelic.com",
+     "createDate": "2022-02-17",
+     "expiryDate": "2023-02-17",
+     "lastSeen": "2022-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.ai",
+     "lastSeen": "2024-07-12",
+     "isDropped": true
+    },
+    {
+     "domainName": "neuralic.bar",
+     "createDate": "2025-11-29",
+     "expiryDate": "2026-11-29",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.co",
+     "createDate": "2021-11-07",
+     "expiryDate": "2027-11-07",
+     "lastSeen": "2026-10-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.codes",
+     "createDate": "2026-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 2,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibmV3LXJlbGljLm5ldCIsImN1cnJlbnRQYWdlIjoyfQ==",
+   "domains": [
+    {
+     "domainName": "neuralic.com",
+     "createDate": "2015-12-28",
+     "expiryDate": "2026-12-29",
+     "lastSeen": "2026-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.global",
+     "createDate": "2026-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.info",
+     "createDate": "2026-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.it",
+     "createDate": "2025-03-17",
+     "expiryDate": "2027-03-17",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.si",
+     "createDate": "2026-10-05",
+     "expiryDate": "2027-10-05",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.store",
+     "createDate": "2026-08-31",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.systems",
+     "createDate": "2026-08-30",
+     "expiryDate": "2027-08-30",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuralic.xyz",
+     "createDate": "2025-12-18",
+     "expiryDate": "2026-12-18",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.cn",
+     "createDate": "2012-11-12",
+     "expiryDate": "2027-11-12",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.com",
+     "createDate": "2005-02-21",
+     "expiryDate": "2027-02-21",
+     "lastSeen": "2026-10-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.com.br",
+     "createDate": "2012-01-31",
+     "expiryDate": "2027-01-31",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.eu",
+     "createDate": "2006-06-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.fr",
+     "createDate": "2009-12-31",
+     "expiryDate": "2027-03-29",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.net",
+     "createDate": "2008-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.org",
+     "createDate": "2008-09-16",
+     "expiryDate": "2027-09-16",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelec.ru",
+     "createDate": "2010-03-24",
+     "expiryDate": "2027-03-24",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.ai",
+     "createDate": "2025-05-26",
+     "expiryDate": "2027-05-26",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.ch",
+     "createDate": "2025-08-18",
+     "lastSeen": "2025-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.com",
+     "createDate": "2020-05-20",
+     "expiryDate": "2027-05-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.de",
+     "createDate": "2007-09-30",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.io",
+     "createDate": "2025-08-04",
+     "expiryDate": "2027-08-04",
+     "lastSeen": "2026-09-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelia.net",
+     "createDate": "2022-03-12",
+     "expiryDate": "2023-03-12",
+     "lastSeen": "2023-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.ai",
+     "createDate": "2024-02-27",
+     "expiryDate": "2026-02-27",
+     "lastSeen": "2026-04-11",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurelic.co",
+     "createDate": "2024-02-27",
+     "expiryDate": "2026-02-27",
+     "lastSeen": "2026-04-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurelic.com",
+     "createDate": "2020-07-22",
+     "expiryDate": "2027-07-22",
+     "lastSeen": "2026-09-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.info",
+     "createDate": "2020-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.net",
+     "createDate": "2020-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.org",
+     "createDate": "2020-07-23",
+     "expiryDate": "2027-07-23",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.site",
+     "createDate": "2026-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelic.space",
+     "createDate": "2026-11-11",
+     "expiryDate": "2027-11-11",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelica.com",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelica.net",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelica.org",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelica.se",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-10-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelica.xyz",
+     "createDate": "2025-10-17",
+     "expiryDate": "2027-10-17",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelics.com",
+     "createDate": "2025-07-03",
+     "expiryDate": "2027-07-03",
+     "lastSeen": "2026-08-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelio.com",
+     "createDate": "2023-07-31",
+     "expiryDate": "2027-07-31",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelio.store",
+     "createDate": "2025-05-02",
+     "expiryDate": "2026-05-02",
+     "lastSeen": "2026-06-13",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurelis.ch",
+     "lastSeen": "2026-05-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurelis.cn",
+     "createDate": "2021-03-11",
+     "expiryDate": "2028-03-11",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.com",
+     "createDate": "2007-06-15",
+     "expiryDate": "2030-06-15",
+     "lastSeen": "2026-02-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.de",
+     "createDate": "2025-12-22",
+     "lastSeen": "2026-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.info",
+     "createDate": "2014-04-08",
+     "expiryDate": "2027-04-08",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.net",
+     "createDate": "2007-06-15",
+     "expiryDate": "2030-06-15",
+     "lastSeen": "2026-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.online",
+     "createDate": "2022-10-07",
+     "expiryDate": "2027-10-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.org",
+     "createDate": "2007-06-15",
+     "expiryDate": "2030-06-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelis.site",
+     "createDate": "2019-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelit.fr",
+     "createDate": "2021-02-07",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelix.co.uk",
+     "createDate": "2025-06-24",
+     "expiryDate": "2030-06-24",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelix.com",
+     "createDate": "2025-07-04",
+     "expiryDate": "2027-07-04",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelix.com.br",
+     "createDate": "2025-06-07",
+     "expiryDate": "2027-06-07",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurelix.store",
+     "createDate": "2026-03-05",
+     "expiryDate": "2027-03-05",
+     "lastSeen": "2026-08-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurenic.org",
+     "createDate": "2022-01-20",
+     "expiryDate": "2024-01-20",
+     "lastSeen": "2023-04-20",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurepic.biz",
+     "createDate": "2024-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurepic.co",
+     "createDate": "2024-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurepic.com",
+     "createDate": "2024-12-07",
+     "expiryDate": "2027-12-07",
+     "lastSeen": "2026-12-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurepic.net",
+     "createDate": "2024-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurepic.shop",
+     "createDate": "2024-12-07",
+     "expiryDate": "2026-12-07",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuretic.com",
+     "createDate": "2022-05-02",
+     "expiryDate": "2027-05-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neuretic.net",
+     "createDate": "2025-06-10",
+     "expiryDate": "2026-06-10",
+     "lastSeen": "2026-07-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "neuretic.org",
+     "createDate": "2025-06-10",
+     "expiryDate": "2026-06-10",
+     "lastSeen": "2026-07-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurolic.com",
+     "createDate": "2012-10-02",
+     "expiryDate": "2027-10-02",
+     "lastSeen": "2026-10-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurolic.tech",
+     "createDate": "2026-04-16",
+     "expiryDate": "2027-04-16",
+     "lastSeen": "2026-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurrelic.ca",
+     "createDate": "2025-07-29",
+     "expiryDate": "2026-07-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": true
+    },
+    {
+     "domainName": "neurrelic.com",
+     "createDate": "2025-07-29",
+     "expiryDate": "2026-07-29",
+     "lastSeen": "2026-09-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurrelic.me",
+     "createDate": "2025-07-29",
+     "expiryDate": "2026-07-29",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "neurrelic.org",
+     "createDate": "2025-07-29",
+     "expiryDate": "2026-07-29",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "neverelic.com",
+     "createDate": "2024-09-25",
+     "expiryDate": "2027-09-24",
+     "lastSeen": "2026-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "nevrelic.com",
+     "createDate": "2018-08-22",
+     "expiryDate": "2019-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "nevrelis.com",
+     "createDate": "2026-08-28",
+     "expiryDate": "2027-08-28",
+     "lastSeen": "2026-08-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "nevvrelic.com",
+     "createDate": "2021-01-28",
+     "expiryDate": "2027-01-28",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-clic.com",
+     "createDate": "2014-09-02",
+     "expiryDate": "2027-09-02",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-clic.fr",
+     "createDate": "2022-11-16",
+     "expiryDate": "2027-11-16",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-ehic.org.uk",
+     "createDate": "2010-01-12",
+     "expiryDate": "2024-01-12",
+     "lastSeen": "2024-02-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-elec.com",
+     "createDate": "2013-04-12",
+     "expiryDate": "2028-04-12",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-elec.fr",
+     "createDate": "2023-09-28",
+     "expiryDate": "2027-09-28",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.biz",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.cfd",
+     "createDate": "2025-05-24",
+     "expiryDate": "2026-05-24",
+     "lastSeen": "2026-08-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "new-relic.ch",
+     "createDate": "2022-05-09",
+     "lastSeen": "2026-05-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.cn",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-07-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.co",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.co.il",
+     "createDate": "2022-06-06",
+     "expiryDate": "2028-06-06",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.co.in",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.co.kr",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.co.uk",
+     "createDate": "2022-05-09",
+     "expiryDate": "2028-05-09",
+     "lastSeen": "2026-07-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.com",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.com.ar",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-08-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.com.co",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.com.sg",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.de",
+     "createDate": "2022-05-11",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.dog",
+     "createDate": "2019-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.eu",
+     "createDate": "2022-05-11",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.id",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-10-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.in",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-08-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.info",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.io",
+     "createDate": "2019-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.jp",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-31",
+     "lastSeen": "2026-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.kr",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-08-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.live",
+     "createDate": "2020-08-12",
+     "expiryDate": "2021-08-12",
+     "lastSeen": "2020-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.net",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-05-07",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 3,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibmV3cmVsaWMuY29tLmJyIiwiY3VycmVudFBhZ2UiOjN9",
+   "domains": [
+    {
+     "domainName": "new-relic.no",
+     "createDate": "2022-05-11",
+     "lastSeen": "2026-08-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.one",
+     "createDate": "2019-10-01",
+     "expiryDate": "2027-10-01",
+     "lastSeen": "2026-10-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.org",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-18",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.pt",
+     "createDate": "2022-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-11-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.sg",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.uk",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.us",
+     "createDate": "2016-01-18",
+     "expiryDate": "2027-01-17",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relic.workers.dev",
+     "lastSeen": "2025-07-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relics.com",
+     "createDate": "2026-07-09",
+     "expiryDate": "2028-07-09",
+     "lastSeen": "2026-11-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "new-relics.us",
+     "createDate": "2026-07-09",
+     "expiryDate": "2028-07-09",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newbepic.com",
+     "createDate": "2024-10-01",
+     "expiryDate": "2025-10-01",
+     "lastSeen": "2024-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newbolic.com",
+     "createDate": "2024-07-21",
+     "expiryDate": "2025-07-21",
+     "lastSeen": "2025-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newceliac.com",
+     "createDate": "2006-10-23",
+     "expiryDate": "2014-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcelic.com",
+     "createDate": "2026-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcelica.com",
+     "createDate": "2002-01-22",
+     "expiryDate": "2027-01-22",
+     "lastSeen": "2026-05-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcelica.org",
+     "createDate": "2000-01-12",
+     "expiryDate": "2027-01-12",
+     "lastSeen": "2026-08-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcelik.com",
+     "createDate": "2024-07-26",
+     "expiryDate": "2025-07-26",
+     "lastSeen": "2024-07-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcelio.com",
+     "createDate": "2000-02-11",
+     "expiryDate": "2027-02-11",
+     "lastSeen": "2025-05-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newceltic.co.uk",
+     "createDate": "2004-04-22",
+     "expiryDate": "2028-04-22",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newceltic.com",
+     "createDate": "2010-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcetic.com",
+     "createDate": "2018-12-03",
+     "expiryDate": "2019-12-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcleic.com",
+     "createDate": "2024-04-21",
+     "expiryDate": "2027-04-21",
+     "lastSeen": "2024-09-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "newcleic.online",
+     "createDate": "2024-04-21",
+     "expiryDate": "2025-04-21",
+     "lastSeen": "2024-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdeclic.com",
+     "createDate": "2011-02-02",
+     "expiryDate": "2027-02-02",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdeli8.info",
+     "createDate": "2018-03-23",
+     "expiryDate": "2019-03-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelibc.com",
+     "createDate": "2014-08-10",
+     "expiryDate": "2015-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelic.com",
+     "createDate": "2023-06-25",
+     "expiryDate": "2027-06-25",
+     "lastSeen": "2026-09-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "newdelic.org",
+     "createDate": "2018-10-17",
+     "expiryDate": "2022-10-17",
+     "lastSeen": "2022-12-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelica.com",
+     "createDate": "2025-03-07",
+     "expiryDate": "2028-03-07",
+     "lastSeen": "2026-06-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelica.shop",
+     "createDate": "2022-06-16",
+     "expiryDate": "2024-06-16",
+     "lastSeen": "2023-07-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelice.com",
+     "createDate": "2015-04-27",
+     "expiryDate": "2025-04-27",
+     "lastSeen": "2024-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelice.fr",
+     "createDate": "2025-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelice.ru",
+     "createDate": "2012-07-18",
+     "expiryDate": "2026-08-18",
+     "lastSeen": "2025-07-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdelics.com",
+     "createDate": "2025-07-07",
+     "expiryDate": "2026-07-07",
+     "lastSeen": "2026-08-19",
+     "isDropped": true
+    },
+    {
+     "domainName": "newdelis.com",
+     "createDate": "2014-10-02",
+     "expiryDate": "2024-10-02",
+     "lastSeen": "2023-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdemic.com",
+     "createDate": "2021-02-25",
+     "expiryDate": "2027-02-25",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newdesic.com",
+     "createDate": "2001-10-28",
+     "expiryDate": "2030-10-28",
+     "lastSeen": "2023-12-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "neweelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newelic.com",
+     "createDate": "2024-04-18",
+     "expiryDate": "2025-04-18",
+     "lastSeen": "2025-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newelic.works",
+     "createDate": "2023-09-08",
+     "expiryDate": "2024-09-08",
+     "lastSeen": "2024-11-21",
+     "isDropped": true
+    },
+    {
+     "domainName": "newerelic.com",
+     "createDate": "2022-12-21",
+     "expiryDate": "2023-12-21",
+     "lastSeen": "2024-02-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "newerlic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2024-03-26",
+     "lastSeen": "2024-06-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "newerrelic.com",
+     "createDate": "2023-05-05",
+     "expiryDate": "2027-05-05",
+     "lastSeen": "2026-04-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "newfelix.top",
+     "createDate": "2024-01-13",
+     "expiryDate": "2025-01-13",
+     "lastSeen": "2025-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "newpelic.com",
+     "createDate": "2024-06-23",
+     "expiryDate": "2025-06-23",
+     "lastSeen": "2025-08-05",
+     "isDropped": true
+    },
+    {
+     "domainName": "newpelic.net",
+     "createDate": "2019-09-08",
+     "expiryDate": "2020-09-08",
+     "lastSeen": "2020-04-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newralic.com",
+     "createDate": "2019-08-21",
+     "expiryDate": "2020-08-21",
+     "lastSeen": "2019-08-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newre1ic.com",
+     "createDate": "2017-11-10",
+     "expiryDate": "2018-11-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreelic.com",
+     "createDate": "2023-12-04",
+     "expiryDate": "2024-12-04",
+     "lastSeen": "2025-01-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "newreic.com",
+     "createDate": "2021-12-09",
+     "expiryDate": "2022-12-09",
+     "lastSeen": "2023-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreiic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreilc.com",
+     "createDate": "2022-10-17",
+     "expiryDate": "2028-10-17",
+     "lastSeen": "2026-11-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreilic.com",
+     "createDate": "2024-03-26",
+     "expiryDate": "2025-03-26",
+     "lastSeen": "2025-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrekic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelc.com",
+     "createDate": "2017-08-10",
+     "expiryDate": "2028-08-10",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelc.net",
+     "createDate": "2022-04-18",
+     "expiryDate": "2024-04-18",
+     "lastSeen": "2024-05-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelc.org",
+     "createDate": "2022-05-11",
+     "expiryDate": "2024-05-11",
+     "lastSeen": "2024-07-22",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelci.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelec.com",
+     "createDate": "2023-10-31",
+     "expiryDate": "2024-10-31",
+     "lastSeen": "2024-12-16",
+     "isDropped": true
+    },
+    {
+     "domainName": "newreli.com",
+     "createDate": "2023-06-04",
+     "expiryDate": "2028-06-04",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelia.com",
+     "createDate": "2013-01-08",
+     "expiryDate": "2015-01-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ac",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-09-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.africa",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ai",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.app",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.aquila.it",
+     "lastSeen": "2025-11-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.asia",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-04-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.at",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.au",
+     "createDate": "2022-10-03",
+     "expiryDate": "2026-10-03",
+     "lastSeen": "2026-11-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.be",
+     "createDate": "2013-06-30",
+     "lastSeen": "2025-06-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.best",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.bio",
+     "createDate": "2023-03-13",
+     "expiryDate": "2024-03-13",
+     "lastSeen": "2024-05-26",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.biz",
+     "createDate": "2016-01-03",
+     "expiryDate": "2017-01-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.blog",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-04-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.br.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.bz",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ca",
+     "createDate": "2021-03-03",
+     "expiryDate": "2027-03-03",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.capital",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.careers",
+     "createDate": "2022-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.casa",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-05-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cc",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-01-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.city",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-08-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.click",
+     "createDate": "2022-06-08",
+     "expiryDate": "2023-06-08",
+     "lastSeen": "2023-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cloud",
+     "createDate": "2024-05-31",
+     "expiryDate": "2025-05-31",
+     "lastSeen": "2025-07-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.club",
+     "createDate": "2021-03-23",
+     "expiryDate": "2022-03-23",
+     "lastSeen": "2022-05-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cm",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-01-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cn",
+     "createDate": "2025-10-16",
+     "expiryDate": "2027-10-16",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cn.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co",
+     "createDate": "2024-12-09",
+     "expiryDate": "2027-12-09",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.com",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.il",
+     "createDate": "2021-10-07",
+     "expiryDate": "2026-10-07",
+     "lastSeen": "2026-11-18",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.co.in",
+     "createDate": "2013-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.jp",
+     "createDate": "2018-08-14",
+     "expiryDate": "2027-08-31",
+     "lastSeen": "2026-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.kr",
+     "createDate": "2024-03-20",
+     "expiryDate": "2027-03-20",
+     "lastSeen": "2026-03-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.nl",
+     "createDate": "2015-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-09-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.co.uk",
+     "createDate": "2012-11-14",
+     "expiryDate": "2028-11-14",
+     "lastSeen": "2026-11-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com",
+     "createDate": "2006-04-19",
+     "expiryDate": "2027-04-19",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.ar",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-07-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.au",
+     "lastSeen": "2026-10-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.com.br",
+     "createDate": "2014-12-01",
+     "expiryDate": "2027-12-01",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 4,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibmV3cmVsaWMucHQiLCJjdXJyZW50UGFnZSI6NH0=",
+   "domains": [
+    {
+     "domainName": "newrelic.com.co",
+     "createDate": "2022-05-09",
+     "expiryDate": "2027-05-09",
+     "lastSeen": "2026-07-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.de",
+     "createDate": "2012-11-14",
+     "expiryDate": "2026-11-14",
+     "lastSeen": "2026-08-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.es",
+     "lastSeen": "2025-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.mx",
+     "createDate": "2015-02-18",
+     "expiryDate": "2023-02-18",
+     "lastSeen": "2022-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.pe",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.com.pl",
+     "createDate": "2023-06-05",
+     "expiryDate": "2025-07-05",
+     "lastSeen": "2025-06-07",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.com.se",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.sg",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-05-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.tr",
+     "createDate": "2022-05-12",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.com.vc",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-01-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.company",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.consulting",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cool",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.cx",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.de",
+     "createDate": "2009-11-22",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.de.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.dev",
+     "createDate": "2023-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.digital",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.dog",
+     "createDate": "2016-03-15",
+     "expiryDate": "2027-03-15",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.email",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.es",
+     "lastSeen": "2025-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.eu",
+     "createDate": "2013-06-30",
+     "lastSeen": "2026-08-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.eu.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.events",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.fail",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.feedback",
+     "createDate": "2016-02-03",
+     "expiryDate": "2017-02-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.fm",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.fr",
+     "createDate": "2014-02-12",
+     "expiryDate": "2027-03-26",
+     "lastSeen": "2026-10-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.fun",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-12-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.gb.net",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.gg",
+     "createDate": "2019-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.gr.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.gripe",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.hamburg",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.host",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.id",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.in",
+     "createDate": "2013-02-05",
+     "expiryDate": "2027-02-05",
+     "lastSeen": "2026-08-09",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.in.net",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.inc",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.info",
+     "createDate": "2019-10-01",
+     "expiryDate": "2028-10-01",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.international",
+     "createDate": "2024-02-27",
+     "expiryDate": "2025-02-27",
+     "lastSeen": "2025-04-12",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.io",
+     "createDate": "2019-01-04",
+     "expiryDate": "2027-01-04",
+     "lastSeen": "2026-08-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ir",
+     "lastSeen": "2024-04-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.is",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.it",
+     "createDate": "2015-02-17",
+     "expiryDate": "2027-02-17",
+     "lastSeen": "2026-08-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.it.com",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.jobs",
+     "createDate": "2022-06-03",
+     "expiryDate": "2027-06-03",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.jp",
+     "createDate": "2014-11-18",
+     "expiryDate": "2027-11-30",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.jp.net",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.jpn.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.kim",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.kiwi",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.kr",
+     "createDate": "2015-02-18",
+     "expiryDate": "2027-02-18",
+     "lastSeen": "2026-02-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.la",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.lat",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.legal",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.li",
+     "createDate": "2019-12-20",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.life",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.link",
+     "createDate": "2020-10-02",
+     "expiryDate": "2022-10-02",
+     "lastSeen": "2022-04-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.live",
+     "createDate": "2024-11-04",
+     "expiryDate": "2025-11-04",
+     "lastSeen": "2025-12-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.lol",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.london",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ltd",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.marketing",
+     "createDate": "2022-04-15",
+     "expiryDate": "2023-04-15",
+     "lastSeen": "2023-05-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.me",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.me.uk",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.media",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.melbourne",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.mex.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.mobi",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.monster",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.mx",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2025-12-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.nagoya",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-07-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.net",
+     "createDate": "2003-08-26",
+     "expiryDate": "2027-08-26",
+     "lastSeen": "2026-06-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.net.vc",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.network",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.news",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-01",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.nl",
+     "createDate": "2021-05-01",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.no",
+     "createDate": "2022-05-11",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.nom.es",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.nu",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-02-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.nz",
+     "createDate": "2018-08-31",
+     "lastSeen": "2026-08-31",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.okinawa",
+     "createDate": "2019-12-24",
+     "expiryDate": "2024-12-24",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.one",
+     "createDate": "2019-04-12",
+     "expiryDate": "2027-04-12",
+     "lastSeen": "2026-08-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.online",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.org",
+     "createDate": "2014-09-23",
+     "expiryDate": "2028-09-23",
+     "lastSeen": "2026-11-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.org.pe",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.org.uk",
+     "createDate": "2019-12-20",
+     "expiryDate": "2027-12-20",
+     "lastSeen": "2025-12-16",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.org.vc",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.osaka",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.pages.dev",
+     "lastSeen": "2025-07-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.paris",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.pe",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ph",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.photography",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.pl",
+     "createDate": "2024-06-23",
+     "expiryDate": "2025-07-23",
+     "lastSeen": "2025-06-25",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.press",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.pro",
+     "createDate": "2024-03-09",
+     "expiryDate": "2025-03-09",
+     "lastSeen": "2025-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.pt",
+     "createDate": "2022-01-11",
+     "expiryDate": "2027-01-11",
+     "lastSeen": "2026-11-27",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 5,
+   "totalPages": 6,
+   "hasNextPage": true,
+   "nextPageToken": "eyJkb21haW5OYW1lIjoibmV3c3JlbGljLmNvbSIsImN1cnJlbnRQYWdlIjo1fQ==",
+   "domains": [
+    {
+     "domainName": "newrelic.rocks",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ru",
+     "createDate": "2022-07-20",
+     "expiryDate": "2027-07-20",
+     "lastSeen": "2026-11-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ru.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ryukyu",
+     "createDate": "2019-12-24",
+     "expiryDate": "2024-12-24",
+     "lastSeen": "2026-04-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.sa.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.se",
+     "createDate": "2015-02-23",
+     "expiryDate": "2027-02-23",
+     "lastSeen": "2026-11-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.se.net",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.services",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.sg",
+     "createDate": "2022-05-11",
+     "expiryDate": "2027-05-11",
+     "lastSeen": "2026-06-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.sh",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.shop",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-05-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.si",
+     "createDate": "2026-09-22",
+     "expiryDate": "2027-09-22",
+     "lastSeen": "2026-10-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.site",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.so",
+     "createDate": "2023-04-06",
+     "expiryDate": "2025-04-06",
+     "lastSeen": "2025-06-10",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelic.social",
+     "createDate": "2021-04-14",
+     "expiryDate": "2027-04-14",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.solutions",
+     "createDate": "2017-03-14",
+     "expiryDate": "2018-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.space",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.store",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.studio",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.sucks",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.support",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.surf",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.systems",
+     "createDate": "2025-12-23",
+     "expiryDate": "2026-12-23",
+     "lastSeen": "2026-09-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.team",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tech",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.technology",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tel",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tips",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.to",
+     "createDate": "2019-12-23",
+     "expiryDate": "2027-12-23",
+     "lastSeen": "2026-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tokyo",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-03-13",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tools",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.top",
+     "createDate": "2023-02-15",
+     "expiryDate": "2024-02-15",
+     "lastSeen": "2024-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.town",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tr",
+     "createDate": "2024-08-27",
+     "expiryDate": "2025-08-26",
+     "lastSeen": "2025-04-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.training",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.tv",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.uk",
+     "createDate": "2015-02-19",
+     "expiryDate": "2027-02-19",
+     "lastSeen": "2026-03-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.uk.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.uk.net",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.us",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-08-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.us.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.us.org",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.vc",
+     "createDate": "2019-12-21",
+     "expiryDate": "2026-12-21",
+     "lastSeen": "2026-08-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.vegas",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ventures",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.video",
+     "createDate": "2020-10-26",
+     "expiryDate": "2021-10-26",
+     "lastSeen": "2020-10-28",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.vn",
+     "createDate": "2020-05-04",
+     "expiryDate": "2027-05-04",
+     "lastSeen": "2026-06-26",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.wales",
+     "createDate": "2019-12-23",
+     "expiryDate": "2026-12-23",
+     "lastSeen": "2026-10-19",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.website",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.wiki",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-11-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.work",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-25",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.workers.dev",
+     "lastSeen": "2026-04-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.works",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-03",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.world",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.ws",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-02-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.wtf",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-10-04",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.xyz",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2025-12-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.yokohama",
+     "createDate": "2019-12-22",
+     "expiryDate": "2026-12-22",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelic.za.com",
+     "createDate": "2019-12-20",
+     "expiryDate": "2026-12-20",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelica.com",
+     "createDate": "2019-10-18",
+     "expiryDate": "2022-10-18",
+     "lastSeen": "2022-12-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelicc.co.uk",
+     "createDate": "2025-10-28",
+     "expiryDate": "2026-10-28",
+     "lastSeen": "2026-12-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelicc.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2024-03-26",
+     "lastSeen": "2024-05-02",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelicc.review",
+     "createDate": "2018-07-10",
+     "expiryDate": "2019-07-10",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelice.com",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-11-03",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelice.store",
+     "createDate": "2025-09-18",
+     "expiryDate": "2026-09-18",
+     "lastSeen": "2026-10-28",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelici.beer",
+     "createDate": "2026-08-24",
+     "expiryDate": "2027-08-24",
+     "lastSeen": "2026-10-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.com",
+     "createDate": "1999-01-21",
+     "expiryDate": "2005-01-21",
+     "lastSeen": "2026-11-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.eu",
+     "createDate": "2025-03-12",
+     "lastSeen": "2026-09-05",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.info",
+     "createDate": "2023-09-05",
+     "expiryDate": "2024-09-05",
+     "lastSeen": "2024-11-17",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrelics.net",
+     "createDate": "2022-04-15",
+     "expiryDate": "2027-04-15",
+     "lastSeen": "2026-09-29",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.nl",
+     "createDate": "2025-03-12",
+     "lastSeen": "2026-03-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.org",
+     "createDate": "2020-10-31",
+     "expiryDate": "2021-10-31",
+     "lastSeen": "2020-11-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelics.rocks",
+     "createDate": "2020-01-16",
+     "expiryDate": "2027-01-16",
+     "lastSeen": "2026-01-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelig.com",
+     "createDate": "2020-11-15",
+     "expiryDate": "2021-11-15",
+     "lastSeen": "2020-11-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreliic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelik.com",
+     "createDate": "2022-04-12",
+     "expiryDate": "2023-04-12",
+     "lastSeen": "2023-05-17",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelilc.com",
+     "createDate": "2025-12-04",
+     "expiryDate": "2026-12-04",
+     "lastSeen": "2026-12-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelio.com",
+     "createDate": "2022-04-09",
+     "expiryDate": "2023-04-09",
+     "lastSeen": "2023-05-23",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelisc.com",
+     "createDate": "2016-08-18",
+     "expiryDate": "2027-08-18",
+     "lastSeen": "2026-07-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreliv.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelix.com",
+     "createDate": "2026-05-16",
+     "expiryDate": "2026-09-10",
+     "lastSeen": "2026-10-21",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreliz.com",
+     "createDate": "2016-08-27",
+     "expiryDate": "2017-08-27",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrellc.com",
+     "createDate": "2024-12-02",
+     "expiryDate": "2026-12-02",
+     "lastSeen": "2026-05-18",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrellic.com",
+     "createDate": "2017-06-28",
+     "expiryDate": "2027-06-28",
+     "lastSeen": "2026-10-22",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrelnic.com",
+     "createDate": "2019-03-06",
+     "expiryDate": "2020-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreloc.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreluc.com",
+     "createDate": "2017-04-20",
+     "expiryDate": "2018-04-20",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreplic.cloud",
+     "createDate": "2018-06-15",
+     "expiryDate": "2019-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreplic.com",
+     "createDate": "2018-06-15",
+     "expiryDate": "2019-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newreplic.info",
+     "createDate": "2018-06-15",
+     "expiryDate": "2019-06-15",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrhelic.com",
+     "createDate": "2026-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-03-14",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrhelic.online",
+     "createDate": "2026-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-12-07",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrhelic.store",
+     "createDate": "2026-03-13",
+     "expiryDate": "2027-03-13",
+     "lastSeen": "2026-08-08",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrleic.com",
+     "createDate": "2024-08-23",
+     "expiryDate": "2025-08-23",
+     "lastSeen": "2025-10-04",
+     "isDropped": true
+    },
+    {
+     "domainName": "newrlic.com",
+     "createDate": "2022-08-08",
+     "expiryDate": "2023-08-08",
+     "lastSeen": "2023-09-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrrelic.com",
+     "createDate": "2015-02-10",
+     "expiryDate": "2027-02-10",
+     "lastSeen": "2026-06-24",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrrlic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newrwlic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "newsrelic.co.in",
+     "createDate": "2017-02-12",
+     "expiryDate": "2021-02-12",
+     "lastSeen": "2020-03-30",
+     "isDropped": true
+    },
+    {
+     "domainName": "newsrelic.com",
+     "createDate": "2020-03-28",
+     "expiryDate": "2028-03-28",
+     "lastSeen": "2026-05-13",
+     "isDropped": false
+    }
+   ]
+  }
+ },
+ {
+  "status": 200,
+  "data": {
+   "status": true,
+   "totalRecords": 510,
+   "currentPage": 6,
+   "totalPages": 6,
+   "hasNextPage": false,
+   "domains": [
+    {
+     "domainName": "newsrelic.in",
+     "createDate": "2020-05-04",
+     "expiryDate": "2028-05-04",
+     "lastSeen": "2026-04-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "newtelic.com",
+     "createDate": "2025-04-10",
+     "expiryDate": "2026-04-10",
+     "lastSeen": "2026-05-23",
+     "isDropped": true
+    },
+    {
+     "domainName": "newwrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nexrelic.com",
+     "createDate": "2026-08-14",
+     "expiryDate": "2027-08-14",
+     "lastSeen": "2026-11-30",
+     "isDropped": false
+    },
+    {
+     "domainName": "nnewrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nowrelic.com",
+     "createDate": "2021-08-01",
+     "expiryDate": "2022-08-01",
+     "lastSeen": "2022-06-11",
+     "isDropped": false
+    },
+    {
+     "domainName": "nrwrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    },
+    {
+     "domainName": "nwerelic.com",
+     "createDate": "2023-09-16",
+     "expiryDate": "2024-09-16",
+     "lastSeen": "2024-10-24",
+     "isDropped": true
+    },
+    {
+     "domainName": "nwrelic.com",
+     "createDate": "2022-01-30",
+     "expiryDate": "2023-01-30",
+     "lastSeen": "2023-03-06",
+     "isDropped": false
+    },
+    {
+     "domainName": "nwwrelic.com",
+     "createDate": "2022-03-26",
+     "expiryDate": "2023-03-26",
+     "lastSeen": "2023-05-02",
+     "isDropped": false
+    }
+   ]
+  }
+ }
+]

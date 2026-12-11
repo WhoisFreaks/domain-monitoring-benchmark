@@ -1,0 +1,12 @@
+t-online 200 5 {'status': True, 'totalRecords': 438, 'currentPage': 1, 'totalPages': 5, 'hasNextPage': True, 'nextPageToken': 'eyJkb21haW5OYW1lIjoidC1vbmxpbWUudXMiLCJjdXJyZW50UGFnZSI6MX0='}
+Traceback (most recent call last):
+  File "/home/leo/JFreaks/domain-monitoring-benchmark/scripts/run_typosquats.py", line 61, in <module>
+    main()
+    ~~~~^^
+  File "/home/leo/JFreaks/domain-monitoring-benchmark/scripts/run_typosquats.py", line 50, in main
+    status, data = get(params)
+                   ~~~^^^^^^^^
+  File "/home/leo/JFreaks/domain-monitoring-benchmark/scripts/run_typosquats.py", line 34, in get
+    return 0, {"error": err}
+                        ^^^
+UnboundLocalError: cannot access local variable 'err' where it is not associated with a value

@@ -39,9 +39,16 @@ def whoisfreaks(domain):
     return found
 
 
+def brand_protection(domain):
+    path = ROOT / "data/test-b/brand-protection/matches-all.csv"
+    if not path.exists():
+        return set()
+    return {r["domain"].lower() for r in csv.DictReader(open(path)) if r["prospect"] == domain}
+
+
 def main():
     out = ROOT / "data/test-b/candidates.csv"
-    tools = {"whoisfreaks": whoisfreaks, "dnstwist": dnstwist, "haveibeensquatted": hibs}
+    tools = {"brand_protection": brand_protection, "whoisfreaks": whoisfreaks, "dnstwist": dnstwist, "haveibeensquatted": hibs}
     with open(out, "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["prospect", "brand", "domain", "match"] + list(tools))

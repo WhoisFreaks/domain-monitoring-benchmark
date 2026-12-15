@@ -11,7 +11,7 @@ It is the data behind the WhoisFreaks blog post "Best Domain Monitoring Services
 | Test | Question | Window | Tools |
 |---|---|---|---|
 | A: new lookalikes | Which services report the lookalikes registered in one week? | Created 3 to 10 December 2026 | WhoisFreaks Brand Protection (25 brands), WhoisXML API Brand Alert (5 brands) |
-| B: existing lookalikes | Which tools find the lookalikes that are already registered, however old? | Checked 11 December 2026 | WhoisFreaks Domain Typosquats API, haveibeensquatted, dnstwist (25 brands each) |
+| B: existing lookalikes | Which tools find the lookalikes that are already registered, however old? | Checked 11 December 2026, Brand Protection added 15 December | WhoisFreaks Brand Protection, WhoisFreaks Domain Typosquats API, haveibeensquatted, dnstwist (25 brands each) |
 
 The 25 brands were drawn with a fixed seed from the top 1,000 of Tranco list 648YX (`data/brands.csv`). A reported domain counts only when it passes the match rule (TLD swap, typo or homoglyph, or combo; see METHOD.md) and the registry confirms it: the creation date for Test A, registration for Test B.
 
@@ -31,17 +31,20 @@ The 25 brands were drawn with a fixed seed from the top 1,000 of Tranco list 648
 
 Files: `data/test-a/summary.csv`, `data/test-a/scored.csv`.
 
-### Test B: existing lookalikes, 11 December 2026
+### Test B: existing lookalikes, 11 and 15 December 2026
 
-Truth set: 6,466 registered lookalikes (2,747 typo or homoglyph, 2,588 TLD swap, 1,131 combo), out of 9,656 rule-matching candidates. 234 hosted subdomains were left out.
+Truth set: 15,999 registered lookalikes (3,968 typo or homoglyph, 2,593 TLD swap, 9,438 combo), out of 20,598 candidates. 369 hosted subdomains were left out.
 
-| Tool | Found | Share | Only this tool | Typo or homoglyph | TLD swap | Combo |
-|---|---|---|---|---|---|---|
-| WhoisFreaks Domain Typosquats API | 4,726 | 73% | 1,908 | 2,317 | 2,403 | 6 |
-| haveibeensquatted | 4,417 | 68% | 1,347 | 957 | 2,334 | 1,126 |
-| dnstwist 20250130 | 983 | 15% | 78 | 979 | 0 | 4 |
+| Tool | Reported, rule match | Found | Share | Only this tool | Typo or homoglyph | TLD swap | Combo |
+|---|---|---|---|---|---|---|---|
+| WhoisFreaks Brand Protection | 16,179 | 14,420 | 90% | 9,533 | 2,899 | 2,276 | 9,245 |
+| WhoisFreaks Domain Typosquats API | 7,841 | 4,726 | 30% | 855 | 2,317 | 2,403 | 6 |
+| haveibeensquatted | 4,502 | 4,417 | 28% | 406 | 957 | 2,334 | 1,126 |
+| dnstwist 20250130 | 991 | 983 | 6% | 20 | 979 | 0 | 4 |
 
-527 domains were found by all three tools.
+- 473 domains were found by all four tools.
+- Brand Protection was added on 15 December. The first run (11 December, three tools) had a truth set of 6,466; Brand Protection found 4,887 (76%) of those, the Typosquats API 4,726 (73%). The other tools' counts did not change; their shares fell because the truth set grew, mostly with combos only Brand Protection reported.
+- Brand Protection ran 4 days later, so 33 of its domains, created 11 to 15 December, could not have been found by the others. For t-online and huawei its contains list stops at 10,000 names (`list_is_minimum` in its file), so those counts are a minimum.
 
 Files: `data/test-b/summary.csv`, `data/test-b/candidates.csv`, `data/test-b/rdap.csv`.
 
@@ -49,7 +52,7 @@ Files: `data/test-b/summary.csv`, `data/test-b/candidates.csv`, `data/test-b/rda
 
 - `data/brands.csv`: the 25 brands, with the Tranco list (`data/tranco-648YX-top1000.csv`) and the homepage check used to draw them.
 - Test A: `data/test-a/whoisfreaks/matches-7d.csv` (every domain WhoisFreaks reported), `data/test-a/whoisxml/domains.txt` (every domain WhoisXML API reported), creation dates from RDAP and WHOIS (`rdap.csv`, `rdap-whoisxml.csv`, `whois.csv`), and the scored list `scored.csv`.
-- Test B: the raw WhoisFreaks API responses and dnstwist output, `candidates.csv` (every candidate domain, which tools reported it and its match type), and the registration check `rdap.csv`.
+- Test B: every domain WhoisFreaks Brand Protection reported (`data/test-b/brand-protection/matches-all.csv`), the raw WhoisFreaks API responses and dnstwist output, `candidates.csv` (every candidate domain, which tools reported it and its match type), and the registration check `rdap.csv`.
 
 **Not published:** the raw WhoisXML API responses and the haveibeensquatted CSV exports. Vendor terms do not allow republishing their data, so only the domain names each tool reported and our own checks of them are here. To rebuild those files, rerun the tools with your own accounts.
 
@@ -81,7 +84,7 @@ Then, from the repository root:
 | Test B, registration | `.venv/bin/python scripts/rdap_check.py data/test-b/candidates.txt data/test-b/rdap.csv` |
 | Test B, score | `.venv/bin/python scripts/score_test_b.py` |
 
-The WhoisFreaks Brand Protection list (Test A) comes from its Prospect report ("Download all domains") and haveibeensquatted from its web lookup export; neither has a script here. Without those files, `score_test_b.py` still runs on the published `candidates.csv`.
+The WhoisFreaks Brand Protection lists come from its Prospect report, "Download all domains" (7 days for Test A, All time for Test B), and haveibeensquatted from its web lookup export; neither has a script here. Without those files, `score_test_b.py` still runs on the published `candidates.csv`.
 
 ## Limits
 

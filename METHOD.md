@@ -28,16 +28,18 @@ The owner's own domain never counts.
 
 ## Test B: lookalikes that already exist
 
-- WhoisFreaks: Domain Typosquats API v3.0, one keyword per brand, every result page fetched (100 domains a page), domains marked `isDropped` removed. Files: `data/test-b/whoisfreaks/`.
+- WhoisFreaks Brand Protection (added 2026-12-15): Prospect report, All time, "Download all domains". It matches every domain in the WhoisFreaks database, not one week's new registrations, with the same exact, contains and typo matching used for customer brands. Domains marked dropped, or whose expiry date is more than 90 days in the past, are left out. For t-online and huawei the contains list stops at 10,000 names (`list_is_minimum`). File: `data/test-b/brand-protection/matches-all.csv`.
+- WhoisFreaks Domain Typosquats API: v3.0, one keyword per brand, every result page fetched (100 domains a page), domains marked `isDropped` removed. Files: `data/test-b/whoisfreaks/`.
 - haveibeensquatted: the web lookup tool, one domain per brand, CSV export. The exports are not published (its terms do not allow republishing site content); which domains it reported is in the `haveibeensquatted` column of `data/test-b/candidates.csv`.
 - dnstwist 20250130: `dnstwist --registered --format csv --threads 48`, one domain per brand, default settings. Without the `--tld` option it does not try other extensions, so it finds no TLD swaps. Files: `data/test-b/dnstwist/`.
-- Hosted subdomains removed: names under a suffix in the private section of the Public Suffix List (for example `t-online.duckdns.org` or `t-online.pages.dev`) are subdomains of a hosting service, not registered domains. They are left out for every tool (234 names). Script: `scripts/suffixes.py`, list: `data/public_suffix_list.dat`.
-- Truth set: every domain any tool reported that passes the match rule and is registered. Registered means RDAP returns the domain, or, for TLDs without RDAP, the domain has NS records. Checked on 2026-12-11 with `scripts/rdap_check.py`; results in `data/test-b/rdap.csv`.
+- Hosted subdomains removed: names under a suffix in the private section of the Public Suffix List (for example `t-online.duckdns.org` or `t-online.pages.dev`) are subdomains of a hosting service, not registered domains. They are left out for every tool (369 names). Script: `scripts/suffixes.py`, list: `data/public_suffix_list.dat`.
+- Truth set: every domain any tool reported that passes the match rule and is registered. Registered means RDAP returns the domain, or, for TLDs without RDAP, the domain has NS records. Checked on 2026-12-11, and on 2026-12-15 for domains only Brand Protection reported, with `scripts/rdap_check.py`; results in `data/test-b/rdap.csv`.
 - Scoring: `scripts/build_test_b.py` builds `data/test-b/candidates.csv` (one row per domain, which tools reported it, its match type); `scripts/score_test_b.py` writes `data/test-b/summary.csv`.
 
 ## Limits
 
 - One 7-day window, one run per tool, 25 brands.
+- In Test B, Brand Protection ran 4 days after the other tools, so domains created from 11 to 15 December (33 in the truth set) count only for it.
 - WhoisXML covered 5 brands only, with its typo option off.
 - The truth set is the union of what the tools found. A lookalike none of them found is not counted.
 - The match rule is ours. It is published here so anyone can change it and rerun the scoring.

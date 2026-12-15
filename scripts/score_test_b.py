@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from suffixes import is_hosted_subdomain
 
-TOOLS = ["whoisfreaks", "dnstwist", "haveibeensquatted"]
+TOOLS = ["brand_protection", "whoisfreaks", "dnstwist", "haveibeensquatted"]
 REGISTERED = {"registered", "registered_dns"}
 
 

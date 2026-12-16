@@ -1,0 +1,5 @@
+match,domains,mail_servers_count,mail_servers_share,spf_allows_sending_count,spf_allows_sending_share,resolves_count,resolves_share,valid_tls_count,valid_tls_share,own_live_site_count,own_live_site_share,parked_count,parked_share,redirects_to_brand_count,redirects_to_brand_share,redirects_elsewhere_count,redirects_elsewhere_share,mail_and_live_site_count,mail_and_live_site_share,mail_not_parked_not_brand_count,mail_not_parked_not_brand_share
+all,15999,4274,27%,3133,20%,10861,68%,6998,44%,4815,30%,983,6%,1563,10%,1019,6%,1831,11%,3600,23%
+combo,9438,2136,23%,1658,18%,5739,61%,3798,40%,2728,29%,289,3%,564,6%,484,5%,831,9%,1809,19%
+typo_homoglyph,3968,1547,39%,1171,30%,3081,78%,1967,50%,1454,37%,516,13%,109,3%,416,10%,767,19%,1359,34%
+tld_swap,2593,591,23%,304,12%,2041,79%,1233,48%,633,24%,178,7%,890,34%,119,5%,233,9%,432,17%

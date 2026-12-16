@@ -11,6 +11,7 @@ It is the data behind the WhoisFreaks blog post "Best Domain Monitoring Services
 | Test | Question | Window | Tools |
 |---|---|---|---|
 | A: new lookalikes | Which services report the lookalikes registered in one week? | Created 3 to 10 December 2026 | WhoisFreaks Brand Protection (25 brands), WhoisXML API Brand Alert (5 brands) |
+| C: lookalikes set up to be used | Of the registered lookalikes from Test B, how many have mail servers, a live site, a trusted certificate, or point to the brand? | Checked 16 December 2026 | Public DNS and HTTP, no vendor tools |
 | B: existing lookalikes | Which tools find the lookalikes that are already registered, however old? | Checked 11 December 2026, Brand Protection added 15 December | WhoisFreaks Brand Protection, WhoisFreaks Domain Typosquats API, haveibeensquatted, dnstwist (25 brands each) |
 
 The 25 brands were drawn with a fixed seed from the top 1,000 of Tranco list 648YX (`data/brands.csv`). A reported domain counts only when it passes the match rule (TLD swap, typo or homoglyph, or combo; see METHOD.md) and the registry confirms it: the creation date for Test A, registration for Test B.
@@ -48,6 +49,19 @@ Truth set: 15,999 registered lookalikes (3,968 typo or homoglyph, 2,593 TLD swap
 
 Files: `data/test-b/summary.csv`, `data/test-b/candidates.csv`, `data/test-b/rdap.csv`.
 
+### Test C: lookalikes set up to be used, 16 December 2026
+
+The 15,999 registered lookalikes of Test B, checked in public DNS and over HTTP.
+
+| Match type | Domains | Mail servers | Own live site | Valid TLS | Redirects to the brand | Parked (at least) |
+|---|---|---|---|---|---|---|
+| Typo or homoglyph | 3,968 | 39% | 37% | 50% | 3% | 13% |
+| Combo | 9,438 | 23% | 29% | 40% | 6% | 3% |
+| TLD swap | 2,593 | 23% | 24% | 48% | 34% | 7% |
+| All | 15,999 | 27% | 30% | 44% | 10% | 6% |
+
+Files: `data/test-c/exposure.csv` (one row per domain), `data/test-c/summary.csv`.
+
 ## What is published
 
 - `data/brands.csv`: the 25 brands, with the Tranco list (`data/tranco-648YX-top1000.csv`) and the homepage check used to draw them.
@@ -83,6 +97,8 @@ Then, from the repository root:
 | Test B, candidates | `.venv/bin/python scripts/build_test_b.py` |
 | Test B, registration | `.venv/bin/python scripts/rdap_check.py data/test-b/candidates.txt data/test-b/rdap.csv` |
 | Test B, score | `.venv/bin/python scripts/score_test_b.py` |
+| Test C, checks | `.venv/bin/python scripts/test_c_exposure.py 64` (resumable) |
+| Test C, score | `.venv/bin/python scripts/score_test_c.py` |
 
 The WhoisFreaks Brand Protection lists come from its Prospect report, "Download all domains" (7 days for Test A, All time for Test B), and haveibeensquatted from its web lookup export; neither has a script here. Without those files, `score_test_b.py` still runs on the published `candidates.csv`.
 

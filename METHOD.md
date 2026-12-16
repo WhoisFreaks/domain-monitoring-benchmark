@@ -36,6 +36,17 @@ The owner's own domain never counts.
 - Truth set: every domain any tool reported that passes the match rule and is registered. Registered means RDAP returns the domain, or, for TLDs without RDAP, the domain has NS records. Checked on 2026-12-11, and on 2026-12-15 for domains only Brand Protection reported, with `scripts/rdap_check.py`; results in `data/test-b/rdap.csv`.
 - Scoring: `scripts/build_test_b.py` builds `data/test-b/candidates.csv` (one row per domain, which tools reported it, its match type); `scripts/score_test_b.py` writes `data/test-b/summary.csv`.
 
+## Test C: lookalikes set up to be used
+
+- Domains: every domain in the Test B truth set (registered, passes the match rule, not a hosted subdomain): 15,999. List: `data/test-c/domains.txt`.
+- Checked on 2026-12-16 with `scripts/test_c_exposure.py`, resolvers 1.1.1.1 and 8.8.8.8.
+- Mail servers: at least one MX record that is not the null MX (`.`). SPF: a `v=spf1` TXT record other than `v=spf1 -all`.
+- Live site: the homepage over HTTPS, then HTTP, answers 2xx on the same domain (or a subdomain of it), is not parked and does not redirect elsewhere. Only the first 64 KB are read; no forms, no sign-in.
+- Valid TLS: a TLS handshake on port 443 with certificate and hostname verification succeeds.
+- Parked: a name server of a known parking service, or parking text on the homepage. This is a minimum.
+- Redirects to the brand: the final host after redirects is the brand's own domain or a subdomain of it.
+- Scoring: `scripts/score_test_c.py` writes `data/test-c/summary.csv`.
+
 ## Limits
 
 - One 7-day window, one run per tool, 25 brands.

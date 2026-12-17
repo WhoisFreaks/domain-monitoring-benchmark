@@ -22,7 +22,7 @@ def get(params):
     err = "rate_limited"
     for attempt in range(6):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "domain-monitoring-benchmark/1.0"}), timeout=150) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "lookalike-domain-benchmark/1.0"}), timeout=150) as r:
                 return r.status, json.load(r)
         except urllib.error.HTTPError as e:
             if e.code == 429:

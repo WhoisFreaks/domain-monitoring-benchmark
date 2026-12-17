@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 BOOTSTRAP = "https://data.iana.org/rdap/dns.json"
-UA = "domain-monitoring-benchmark/1.0"
+UA = "lookalike-domain-benchmark/1.0"
 
 
 def fetch(url, timeout=20):

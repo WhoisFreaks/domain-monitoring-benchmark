@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from suffixes import is_hosted_subdomain
 
-UA = "Mozilla/5.0 (compatible; domain-monitoring-benchmark/1.0)"
+UA = "Mozilla/5.0 (compatible; lookalike-domain-benchmark/1.0)"
 FIELDS = ["domain", "ns", "mx", "spf", "address", "tls_valid", "http_status", "final_host",
           "redirects_off_domain", "parked", "checked_utc", "error"]
 PARKING_NS = ("sedoparking.com", "parkingcrew.net", "bodis.com", "above.com", "dan.com",

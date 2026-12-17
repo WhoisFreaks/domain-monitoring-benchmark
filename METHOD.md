@@ -1,6 +1,6 @@
 # Method
 
-This repository holds the data and scripts behind the WhoisFreaks blog post "Best domain monitoring services in 2026". Every number in the post comes from the files here.
+This repository holds the data and scripts behind the WhoisFreaks blog posts "Best domain monitoring services in 2026" (Tests A and B) and "Best brand protection software in 2026" (Test C). Every number in the posts comes from the files here.
 
 ## Brands
 

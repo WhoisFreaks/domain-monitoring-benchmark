@@ -1,10 +1,10 @@
-# Domain Monitoring Benchmark
+# Lookalike Domain Benchmark
 
 An open, rerunnable test of lookalike domain monitoring: which services report the lookalike domains of a brand, both the new ones registered this week and the ones that already exist.
 
 **Who runs it:** WhoisFreaks, which is also one of the services tested. The brand list, the match rule, the scripts and the scored domain lists are public so anyone can check the setup, change the rule and rerun it.
 
-It is the data behind the WhoisFreaks blog post "Best Domain Monitoring Services in 2026". The full method is in [METHOD.md](METHOD.md).
+It is the data behind the WhoisFreaks blog posts "Best Domain Monitoring Services in 2026" (Tests A and B) and "Best Brand Protection Software in 2026" (Test C). The full method is in [METHOD.md](METHOD.md).
 
 ## Two tests
 

@@ -2,5 +2,4 @@
 .venv/
 __pycache__/
 *.err
-data/test-a/whoisxml/*.json
 data/test-b/haveibeensquatted/

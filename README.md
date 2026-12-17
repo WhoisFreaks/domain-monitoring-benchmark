@@ -6,13 +6,13 @@ An open, rerunnable test of lookalike domain monitoring: which services report t
 
 It is the data behind the WhoisFreaks blog posts "Best Domain Monitoring Services in 2026" (Tests A and B) and "Best Brand Protection Software in 2026" (Test C). The full method is in [METHOD.md](METHOD.md).
 
-## Two tests
+## Three tests
 
 | Test | Question | Window | Tools |
 |---|---|---|---|
-| A: new lookalikes | Which services report the lookalikes registered in one week? | Created 3 to 10 December 2026 | WhoisFreaks Brand Protection (25 brands), WhoisXML API Brand Alert (5 brands) |
-| C: lookalikes set up to be used | Of the registered lookalikes from Test B, how many have mail servers, a live site, a trusted certificate, or point to the brand? | Checked 16 December 2026 | Public DNS and HTTP, no vendor tools |
+| A: new lookalikes | What lookalikes are registered in one week, and of which types? | Created 3 to 10 December 2026 | WhoisFreaks Brand Protection (25 brands) |
 | B: existing lookalikes | Which tools find the lookalikes that are already registered, however old? | Checked 11 December 2026, Brand Protection added 15 December | WhoisFreaks Brand Protection, WhoisFreaks Domain Typosquats API, haveibeensquatted, dnstwist (25 brands each) |
+| C: lookalikes set up to be used | Of the registered lookalikes from Test B, how many have mail servers, a live site, a trusted certificate, or point to the brand? | Checked 16 December 2026 | Public DNS and HTTP, no vendor tools |
 
 The 25 brands were drawn with a fixed seed from the top 1,000 of Tranco list 648YX (`data/brands.csv`). A reported domain counts only when it passes the match rule (TLD swap, typo or homoglyph, or combo; see METHOD.md) and the registry confirms it: the creation date for Test A, registration for Test B.
 
@@ -23,11 +23,9 @@ The 25 brands were drawn with a fixed seed from the top 1,000 of Tranco list 648
 | Tool | Brands | Reported | Valid | Truth set | Found | Precision |
 |---|---|---|---|---|---|---|
 | WhoisFreaks Brand Protection | 25 | 258 | 107 | 107 | 100% | 41% |
-| WhoisXML API Brand Alert | 5 | 175 | 3 | 5 | 60% | 2% |
-| WhoisFreaks Brand Protection, same 5 brands | 5 | 153 | 5 | 5 | 100% | 3% |
 
-- On 20 of the 25 brands only WhoisFreaks ran, so the truth set there is what it found. The comparison is the last two rows.
-- Of the reported rows that did not count, 148 of WhoisFreaks' 151 and 170 of WhoisXML API's 172 were t-online names that contain the letters but fail the match rule (for example `1xbet-online.net`). Two WhoisXML API domains were created on 2 December, before the window.
+- Only WhoisFreaks ran in Test A, so the truth set is what it found and the 100% is not a comparison. Test A shows how many new lookalikes appear in a week and of which types; Test B compares tools.
+- Of the reported rows that did not count, 148 of 151 were t-online names that contain the letters but fail the match rule (for example `1xbet-online.net`).
 - The 107 valid domains by type: 83 combo, 20 typo or homoglyph, 4 TLD swap.
 
 Files: `data/test-a/summary.csv`, `data/test-a/scored.csv`.
@@ -65,10 +63,10 @@ Files: `data/test-c/exposure.csv` (one row per domain), `data/test-c/summary.csv
 ## What is published
 
 - `data/brands.csv`: the 25 brands, with the Tranco list (`data/tranco-648YX-top1000.csv`) and the homepage check used to draw them.
-- Test A: `data/test-a/whoisfreaks/matches-7d.csv` (every domain WhoisFreaks reported), `data/test-a/whoisxml/domains.txt` (every domain WhoisXML API reported), creation dates from RDAP and WHOIS (`rdap.csv`, `rdap-whoisxml.csv`, `whois.csv`), and the scored list `scored.csv`.
+- Test A: `data/test-a/whoisfreaks/matches-7d.csv` (every domain WhoisFreaks reported), creation dates from RDAP and WHOIS (`rdap.csv`, `whois.csv`), and the scored list `scored.csv`.
 - Test B: every domain WhoisFreaks Brand Protection reported (`data/test-b/brand-protection/matches-all.csv`), the raw WhoisFreaks API responses and dnstwist output, `candidates.csv` (every candidate domain, which tools reported it and its match type), and the registration check `rdap.csv`.
 
-**Not published:** the raw WhoisXML API responses and the haveibeensquatted CSV exports. Vendor terms do not allow republishing their data, so only the domain names each tool reported and our own checks of them are here. To rebuild those files, rerun the tools with your own accounts.
+**Not published:** the haveibeensquatted CSV exports. Its terms do not allow republishing its data, so only the domain names it reported and our own checks of them are here. To rebuild those files, rerun its lookup yourself.
 
 ## Rerun it
 
@@ -81,7 +79,6 @@ Put your own keys in a `.env` file (git-ignored):
 
 ```
 WHOISFREAKS_API_KEY=...
-WHOISXML_API_KEY=...
 ```
 
 Then, from the repository root:
@@ -89,8 +86,7 @@ Then, from the repository root:
 | Step | Command |
 |---|---|
 | Match rule tests | `.venv/bin/python scripts/test_match_rule.py` |
-| Test A, WhoisXML API | `.venv/bin/python scripts/run_whoisxml.py preview 2026-12-03`, then `... purchase 2026-12-03` |
-| Test A, creation dates | `.venv/bin/python scripts/rdap_check.py data/test-a/whoisfreaks/domains.txt data/test-a/rdap.csv`, the same for `data/test-a/whoisxml/domains.txt` into `rdap-whoisxml.csv`, then `scripts/whois_dates.py data/test-a/whois-todo.txt data/test-a/whois.csv` for TLDs without RDAP |
+| Test A, creation dates | `.venv/bin/python scripts/rdap_check.py data/test-a/whoisfreaks/domains.txt data/test-a/rdap.csv`, then `scripts/whois_dates.py data/test-a/whois-todo.txt data/test-a/whois.csv` for TLDs without RDAP |
 | Test A, score | `.venv/bin/python scripts/score_test_a.py` |
 | Test B, WhoisFreaks | `.venv/bin/python scripts/run_typosquats.py` |
 | Test B, dnstwist | `scripts/run_dnstwist.sh` |
@@ -105,7 +101,6 @@ The WhoisFreaks Brand Protection lists come from its Prospect report, "Download 
 ## Limits
 
 - One 7-day window and one run per tool, on 25 brands.
-- WhoisXML API ran on 5 brands with its typo option off.
 - The truth set is the union of what the tools found; a lookalike none of them found is not counted.
 - The match rule is ours. Change it in `scripts/match_rule.py` and rerun the scoring to see how the numbers move.
 

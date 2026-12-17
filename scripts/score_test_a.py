@@ -1,5 +1,4 @@
 import csv
-import json
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -9,16 +8,13 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from match_rule import classify
 
 WINDOW = ("2026-12-03", "2026-12-10")
-XML_BRANDS = {"t-online", "hcaptcha", "criteo", "datadoghq", "launchdarkly"}
 
 
 def registry_dates():
     dates = {}
-    for path in [ROOT / "data/test-a/rdap.csv", ROOT / "data/test-a/rdap-whoisxml.csv"]:
-        if path.exists():
-            for r in csv.DictReader(open(path)):
-                if r["created"]:
-                    dates[r["domain"]] = (r["created"], "rdap")
+    for r in csv.DictReader(open(ROOT / "data/test-a/rdap.csv")):
+        if r["created"]:
+            dates[r["domain"]] = (r["created"], "rdap")
     path = ROOT / "data/test-a/whois.csv"
     if path.exists():
         for r in csv.DictReader(open(path)):
@@ -32,11 +28,6 @@ def main():
     reported = defaultdict(lambda: defaultdict(set))
     for r in csv.DictReader(open(ROOT / "data/test-a/whoisfreaks/matches-7d.csv")):
         reported["whoisfreaks"][r["brand"]].add(r["domain"].lower())
-    for b in XML_BRANDS:
-        data = json.load(open(ROOT / f"data/test-a/whoisxml/purchase-{b}.json"))
-        for x in data.get("domainsList", []):
-            if x["action"] in ("added", "discovered"):
-                reported["whoisxml"][b].add(x["domainName"].lower())
     dates = registry_dates()
     rows, truth = [], defaultdict(set)
     for tool, per in reported.items():
@@ -54,8 +45,8 @@ def main():
         w.writerow(["tool", "brand", "domain", "match", "created", "date_source", "in_window", "valid"])
         w.writerows(sorted(rows))
     summary = []
-    for tool, scope in [("whoisfreaks", set(brands)), ("whoisxml", XML_BRANDS), ("whoisfreaks_on_5", XML_BRANDS)]:
-        name = tool.replace("_on_5", "")
+    for tool, scope in [("whoisfreaks", set(brands))]:
+        name = tool
         rep = sum(len(reported[name][b]) for b in scope)
         val = sum(len({d for d in reported[name][b] if d in truth[b]}) for b in scope)
         tru = sum(len(truth[b]) for b in scope)

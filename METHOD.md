@@ -22,9 +22,8 @@ The owner's own domain never counts.
 
 - Window: domains created from 2026-12-03 to 2026-12-10 (UTC).
 - WhoisFreaks: Prospect report in WhoisFreaks Brand Protection, 7 days, "Download all domains". File: `data/test-a/whoisfreaks/matches-7d.csv`.
-- WhoisXML API: Brand Alert API v2, `sinceDate=2026-12-03`, `withTypos=false`, one search term per brand, actions `added` and `discovered` kept. Run on 5 of the 25 brands: t-online, hcaptcha, criteo, datadoghq, launchdarkly. The domains it reported are in `data/test-a/whoisxml/domains.txt` and `data/test-a/scored.csv`; its raw API responses are not published (see README).
-- Truth set: every domain either tool reported that passes the match rule and whose creation date, read from the registry, falls inside the window. Creation dates come from RDAP (`scripts/rdap_check.py`, IANA bootstrap). For TLDs without RDAP, port-43 WHOIS (`scripts/whois_dates.py`). DENIC (.de) WHOIS shows no creation date, so .de domains without RDAP stay "unknown" and do not count for any tool.
-- Recall can only be compared on the 5 brands both tools covered. On the other 20, only WhoisFreaks contributes to the truth set.
+- Truth set: every domain WhoisFreaks reported that passes the match rule and whose creation date, read from the registry, falls inside the window. Creation dates come from RDAP (`scripts/rdap_check.py`, IANA bootstrap). For TLDs without RDAP, port-43 WHOIS (`scripts/whois_dates.py`). DENIC (.de) WHOIS shows no creation date, so .de domains without RDAP stay "unknown" and do not count for any tool.
+- Only WhoisFreaks ran in Test A, so its recall there is not a comparison. Test A measures how many new lookalikes appear and of which types; Test B compares tools.
 
 ## Test B: lookalikes that already exist
 
@@ -51,6 +50,5 @@ The owner's own domain never counts.
 
 - One 7-day window, one run per tool, 25 brands.
 - In Test B, Brand Protection ran 4 days after the other tools, so domains created from 11 to 15 December (33 in the truth set) count only for it.
-- WhoisXML covered 5 brands only, with its typo option off.
 - The truth set is the union of what the tools found. A lookalike none of them found is not counted.
 - The match rule is ours. It is published here so anyone can change it and rerun the scoring.
